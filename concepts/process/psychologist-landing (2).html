@@ -1,0 +1,1119 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Илья Ставров — клинический психолог, психодинамическая терапия. Москва и онлайн</title>
+<meta name="description" content="Психодинамическая терапия для взрослых: повторяющиеся сценарии в отношениях и работе, кризис середины жизни, трудности с близостью. Очно у Чистых прудов и онлайн, 50 минут.">
+<meta name="theme-color" content="#F4EEE4">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400..500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --c-bg:#F4EEE4;
+  --c-bg-alt:#ECE3D5;
+  --c-surface:#FBF8F2;
+  --c-ph:#E4D8C8;
+  --c-ink:#2A2724;
+  --c-ink-soft:#5B544C;
+  --c-wood:#8A5A3B;
+  --c-wood-deep:#6B4429;
+  --c-wood-light:#C99E7B;
+  --c-dark:#2B2826;
+  --c-on-dark:#F2EBE0;
+  --c-on-dark-soft:#BEB4A7;
+  --c-line:rgba(42,39,36,.14);
+  --c-line-strong:#8A8075;
+  --c-line-dark:rgba(242,235,224,.18);
+  --c-error:#A3341F;
+  --c-error-bg:#FAEFEB;
+
+  --seg-1:#E6DCCD;
+  --seg-2:#C99E7B;
+  --seg-3:#B4886A;
+  --seg-4:#D8C6AE;
+
+  --font-serif:'Literata', Georgia, 'Times New Roman', serif;
+  --font-sans:'Golos Text', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --fs-1:clamp(2.5rem, 1.55rem + 4.2vw, 4.5rem);
+  --fs-2:clamp(2rem, 1.55rem + 1.9vw, 3rem);
+  --fs-3:clamp(1.375rem, 1.22rem + .65vw, 1.75rem);
+  --fs-4:clamp(1.0625rem, 1.03rem + .15vw, 1.125rem);
+  --fs-5:.9375rem;
+
+  --r-s:6px;
+  --r-m:14px;
+  --r-l:24px;
+  --r-pill:999px;
+
+  --container:1180px;
+  --gutter:20px;
+  --space-section:clamp(72px, 10vw, 128px);
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+@media (min-width:720px){:root{--gutter:32px}}
+
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;overflow-x:clip}
+body{margin:0;background:var(--c-bg);color:var(--c-ink);font-family:var(--font-sans);font-size:var(--fs-4);line-height:1.6;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:var(--font-serif);font-weight:450;line-height:1.12;margin:0;letter-spacing:-.015em;text-wrap:balance;overflow-wrap:break-word}
+h1{font-size:var(--fs-1)}
+h2{font-size:var(--fs-2)}
+h3{font-size:var(--fs-3);line-height:1.25}
+p,ul,ol,dl,dd,figure,blockquote{margin:0}
+a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
+[id]{scroll-margin-top:84px}
+:focus-visible{outline:2px solid var(--c-wood);outline-offset:3px;border-radius:4px}
+::selection{background:var(--c-wood);color:var(--c-surface)}
+.container{width:100%;max-width:var(--container);margin-inline:auto;padding-inline:var(--gutter)}
+.section{padding-block:var(--space-section)}
+.muted{color:var(--c-ink-soft)}
+.small{font-size:var(--fs-5)}
+
+.skip{position:absolute;left:12px;top:-80px;z-index:100;background:var(--c-ink);color:var(--c-surface);padding:12px 18px;border-radius:var(--r-m);text-decoration:none;transition:top .25s var(--ease)}
+.skip:focus{top:12px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:14px 26px;border-radius:var(--r-pill);font:500 var(--fs-4)/1.2 var(--font-sans);text-decoration:none;border:1px solid transparent;cursor:pointer;transition:background-color .3s var(--ease),color .3s var(--ease),border-color .3s var(--ease),transform .3s var(--ease),opacity .3s}
+.btn .arrow{transition:transform .35s var(--ease);flex:none}
+.btn:hover .arrow{transform:translateX(4px)}
+.btn:active{transform:translateY(1px)}
+.btn--primary{background:var(--c-ink);color:var(--c-surface)}
+.btn--primary:hover{background:var(--c-wood-deep)}
+.btn--ghost{border-color:var(--c-line-strong);color:var(--c-ink);background:transparent}
+.btn--ghost:hover{border-color:var(--c-ink);background:var(--c-surface)}
+.btn--sm{min-height:44px;padding:10px 20px;font-size:var(--fs-5)}
+.btn--block{width:100%}
+.btn:disabled{opacity:.4;cursor:not-allowed;transform:none}
+.btn.is-loading{opacity:.75;cursor:progress}
+.link-btn{background:none;border:0;padding:8px 0;font:inherit;font-size:var(--fs-5);color:var(--c-ink-soft);cursor:pointer;display:inline-flex;align-items:center;gap:8px;text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--c-line-strong);transition:color .25s,text-decoration-color .25s}
+.link-btn:hover{color:var(--c-ink);text-decoration-color:var(--c-ink)}
+
+.header{position:sticky;top:0;z-index:50;background:var(--c-bg);background:color-mix(in srgb,var(--c-bg) 90%,transparent);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .3s}
+.header.is-scrolled{border-bottom-color:var(--c-line)}
+.header__in{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
+.brand{text-decoration:none;display:flex;flex-direction:column;line-height:1.25}
+.brand__name{font-family:var(--font-serif);font-weight:500;font-size:var(--fs-4)}
+.brand__role{font-size:var(--fs-5);color:var(--c-ink-soft)}
+.header__right{display:flex;align-items:center;gap:12px}
+.header__cta{display:none}
+@media (min-width:560px){.header__cta{display:inline-flex}}
+.burger{width:44px;height:44px;border:1px solid var(--c-line-strong);border-radius:50%;background:transparent;cursor:pointer;display:grid;place-items:center;padding:0;transition:border-color .25s,background .25s}
+.burger:hover{background:var(--c-surface)}
+.burger__lines{display:grid;gap:6px}
+.burger__lines span{display:block;width:18px;height:1.5px;background:var(--c-ink);transition:transform .35s var(--ease)}
+.burger[aria-expanded="true"] .burger__lines span:first-child{transform:translateY(3.75px) rotate(45deg)}
+.burger[aria-expanded="true"] .burger__lines span:last-child{transform:translateY(-3.75px) rotate(-45deg)}
+.nav{position:absolute;inset:100% 0 auto 0;background:var(--c-bg);border-bottom:1px solid var(--c-line);padding:4px var(--gutter) 24px;display:grid;opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .3s var(--ease),transform .3s var(--ease),visibility .3s}
+.nav.is-open{opacity:1;visibility:visible;transform:none}
+.nav a{padding:14px 0;text-decoration:none;border-bottom:1px solid var(--c-line)}
+.nav a:last-child{border-bottom:0;font-weight:500;color:var(--c-wood)}
+@media (min-width:980px){
+  .burger{display:none}
+  .nav{position:static;opacity:1;visibility:visible;transform:none;display:flex;gap:28px;padding:0;background:none;border:0}
+  .nav a{border:0;padding:6px 0;font-size:var(--fs-5);background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .35s var(--ease)}
+  .nav a:hover{background-size:100% 1px}
+  .nav a:last-child{display:none}
+}
+
+.hero{padding-block:clamp(36px,7vw,96px) clamp(72px,9vw,120px)}
+.hero__grid{display:grid;gap:48px}
+@media (min-width:900px){.hero__grid{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-items:center;gap:72px}}
+.eyebrow{display:flex;align-items:center;gap:12px;font-size:var(--fs-5);font-weight:500;color:var(--c-wood);margin-bottom:22px}
+.eyebrow::before{content:"";width:28px;height:1px;background:currentColor}
+.hero h1 em{font-style:italic;color:var(--c-wood)}
+.hero__lead{margin-top:26px;max-width:34em;color:var(--c-ink-soft)}
+.hero__actions{margin-top:36px;display:flex;flex-wrap:wrap;gap:12px}
+.facts{margin-top:56px;padding-top:24px;border-top:1px solid var(--c-line);display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:24px 20px}
+.fact__num{font-family:var(--font-serif);font-size:var(--fs-3);line-height:1.1}
+.fact__txt{margin-top:6px;font-size:var(--fs-5);color:var(--c-ink-soft)}
+.rise{animation:rise 1s var(--ease) both;animation-delay:calc(var(--d,0) * 110ms)}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+
+.hero__media{position:relative}
+.ph{position:relative;margin:0}
+.ph__frame{position:relative;aspect-ratio:var(--ar,4/5);border-radius:var(--r-l);overflow:hidden;background:var(--c-ph);display:grid;place-items:center;color:var(--c-wood)}
+.ph__frame::after{content:"";position:absolute;inset:14px;border:1px solid rgba(42,39,36,.14);border-radius:calc(var(--r-l) - 10px);pointer-events:none}
+.ph__art{width:62%;height:auto;opacity:.55}
+.ph__mono{width:70%;height:auto}
+.ph__mono text{font-family:var(--font-serif);font-style:italic;font-weight:400;fill:var(--c-wood);opacity:.32}
+.ph__cap{position:absolute;left:28px;top:26px;font-size:var(--fs-5);color:var(--c-ink-soft)}
+.ph__frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:3}
+.hero__note{position:absolute;left:16px;right:16px;bottom:16px;z-index:4;display:flex;gap:12px;align-items:flex-start;padding:14px 18px;background:var(--c-surface);border-radius:var(--r-m);font-size:var(--fs-5);line-height:1.45;box-shadow:0 14px 34px -12px rgba(42,39,36,.22)}
+.hero__note .dot{flex:none;width:8px;height:8px;margin-top:7px;border-radius:50%;background:var(--c-wood);animation:pulse 2.6s ease-in-out infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(138,90,59,.45)}60%{box-shadow:0 0 0 7px rgba(138,90,59,0)}}
+@media (min-width:900px){.hero__note{left:-44px;right:auto;bottom:44px;max-width:290px}}
+
+.js .reveal{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:calc(var(--d,0) * 90ms)}
+.js .reveal.is-in{opacity:1;transform:none}
+
+.section-head{max-width:720px;margin-bottom:clamp(40px,6vw,72px)}
+.section-head p{margin-top:20px;color:var(--c-ink-soft)}
+
+.voices{list-style:none;padding:0;display:grid;column-gap:64px}
+@media (min-width:760px){.voices{grid-template-columns:1fr 1fr}}
+.voice{border-top:1px solid var(--c-line);padding-block:30px 36px}
+.voice__tag{font-size:var(--fs-5);font-weight:500;color:var(--c-wood)}
+.voice__quote{margin-top:12px;font-family:var(--font-serif);font-style:italic;font-size:var(--fs-3);line-height:1.32;transition:transform .5s var(--ease)}
+.voice:hover .voice__quote{transform:translateX(6px)}
+.voice__note{margin-top:14px;color:var(--c-ink-soft);max-width:34em}
+.limits{margin-top:40px;padding:22px 24px;border-left:2px solid var(--c-wood);background:var(--c-surface);border-radius:0 var(--r-m) var(--r-m) 0;max-width:760px;color:var(--c-ink-soft)}
+.limits strong{color:var(--c-ink);font-weight:600}
+
+.about{background:var(--c-bg-alt)}
+.about__grid{display:grid;gap:56px}
+@media (min-width:980px){.about__grid{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:88px;align-items:start}}
+.prose{margin-top:28px;max-width:36em}
+.prose p+p{margin-top:1.1em}
+.pull{margin-top:40px;padding-left:24px;border-left:2px solid var(--c-wood);font-family:var(--font-serif);font-size:var(--fs-3);line-height:1.38;max-width:30em}
+.about__side .ph{--ar:3/2}
+.edu-title{margin-top:44px}
+.edu{list-style:none;padding:0;margin-top:20px}
+.edu li{display:grid;grid-template-columns:96px minmax(0,1fr);gap:16px;padding-block:16px;border-top:1px solid var(--c-line)}
+.edu li:last-child{border-bottom:1px solid var(--c-line)}
+.edu__year{font-family:var(--font-serif);color:var(--c-wood);line-height:1.5}
+.edu__what{line-height:1.5}
+.edu__what span{display:block;margin-top:4px;font-size:var(--fs-5);color:var(--c-ink-soft)}
+.docs{margin-top:16px}
+
+.work{background:var(--c-dark);color:var(--c-on-dark)}
+.work .section-head p,.work .soft{color:var(--c-on-dark-soft)}
+.ruler{margin-top:8px}
+.ruler__track{display:flex;gap:3px;height:58px}
+.ruler__seg{flex:var(--w) 1 0;min-width:0;display:flex;align-items:center;padding-left:12px;border-radius:var(--r-s);background:var(--seg);color:var(--c-dark);font-weight:600;font-size:var(--fs-5);transform:scaleX(0);transform-origin:left center;transition:transform 1s var(--ease);transition-delay:calc(.25s + var(--i) * .22s)}
+.ruler.is-in .ruler__seg{transform:none}
+.ruler__ticks{height:12px;margin-top:10px;border-right:1px solid var(--c-on-dark-soft);background:linear-gradient(to right,var(--c-on-dark-soft) 1px,transparent 1px) 0 0/10% 100% repeat-x,linear-gradient(to right,var(--c-line-dark) 1px,transparent 1px) 0 0/2% 50% repeat-x}
+.ruler__labels{position:relative;height:26px;margin-top:6px;font-size:var(--fs-5);color:var(--c-on-dark-soft)}
+.ruler__labels span{position:absolute;left:calc(var(--at) * 1%);transform:translateX(-50%);white-space:nowrap}
+.ruler__labels span:first-child{transform:none}
+.ruler__labels span:last-child{transform:translateX(-100%)}
+.ruler__labels .minor{display:none}
+@media (min-width:560px){.ruler__labels .minor{display:inline}}
+.steps{list-style:none;padding:0;margin-top:44px;display:grid;gap:32px}
+@media (min-width:760px){.steps{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 48px}}
+@media (min-width:1100px){.steps{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.step__head{display:flex;align-items:center;gap:12px}
+.step__num{width:32px;height:32px;flex:none;display:grid;place-items:center;border-radius:var(--r-s);background:var(--seg);color:var(--c-dark);font-weight:600;font-size:var(--fs-5)}
+.step__time{font-size:var(--fs-5);color:var(--c-on-dark-soft)}
+.step h3{margin-top:16px}
+.step p{margin-top:10px;color:var(--c-on-dark-soft)}
+.phases-title{margin-top:clamp(64px,8vw,104px)}
+.phases{list-style:none;padding:0;margin-top:28px;display:grid;gap:28px}
+@media (min-width:860px){.phases{grid-template-columns:repeat(3,minmax(0,1fr));gap:48px}}
+.phase{padding-top:20px;border-top:1px solid var(--c-line-dark)}
+.phase__title{font-weight:600;color:var(--c-wood-light)}
+.phase p{margin-top:10px;color:var(--c-on-dark-soft)}
+.honest{margin-top:clamp(56px,7vw,88px);padding:clamp(28px,4vw,48px);border-radius:var(--r-l);background:rgba(242,235,224,.05);border:1px solid var(--c-line-dark);display:grid;gap:20px}
+@media (min-width:980px){.honest{grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);gap:56px}}
+.honest__big{font-family:var(--font-serif);font-size:var(--fs-3);line-height:1.4}
+.honest__big+p{margin-top:16px}
+
+.plans{display:grid;gap:20px}
+@media (min-width:760px){.plans{grid-template-columns:1fr 1fr}}
+.plan{display:flex;flex-direction:column;gap:14px;padding:clamp(28px,4vw,40px);background:var(--c-surface);border:1px solid var(--c-line);border-radius:var(--r-l);transition:transform .45s var(--ease),box-shadow .45s var(--ease),border-color .45s}
+.plan:hover{transform:translateY(-4px);box-shadow:0 22px 48px -24px rgba(42,39,36,.28);border-color:rgba(42,39,36,.24)}
+.plan__price{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 12px;margin-top:6px}
+.plan__sum{font-family:var(--font-serif);font-size:var(--fs-2);line-height:1}
+.plan__per{font-size:var(--fs-5);color:var(--c-ink-soft)}
+.plan__desc{color:var(--c-ink-soft)}
+.plan .btn{margin-top:auto;align-self:flex-start}
+.plan__desc+.btn{margin-top:14px}
+.terms-title{margin-top:clamp(56px,7vw,80px)}
+.terms{margin-top:24px;display:grid;gap:0 48px}
+@media (min-width:760px){.terms{grid-template-columns:1fr 1fr}}
+.term{padding-block:18px;border-top:1px solid var(--c-line)}
+.term dt{font-weight:600}
+.term dd{margin-top:6px;color:var(--c-ink-soft)}
+
+.quiz-sec{background:var(--c-bg-alt)}
+.quiz-grid{display:grid;gap:40px}
+@media (min-width:980px){.quiz-grid{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:72px;align-items:start}}
+.quiz-intro p{margin-top:20px;color:var(--c-ink-soft);max-width:30em}
+.quiz-intro .small{padding-top:20px;border-top:1px solid var(--c-line)}
+.quiz{background:var(--c-surface);border-radius:var(--r-l);padding:clamp(24px,4vw,44px);box-shadow:0 30px 60px -36px rgba(42,39,36,.35);overflow:hidden}
+@media (min-width:980px){.quiz{min-height:560px}}
+.quiz__count{font-size:var(--fs-5);color:var(--c-ink-soft)}
+.quiz__bar{display:flex;gap:4px;margin-top:12px}
+.quiz__bar span{flex:1;height:4px;border-radius:2px;background:var(--c-line);transition:background-color .5s var(--ease)}
+.quiz__bar span.is-done{background:var(--c-wood)}
+.q-step{display:none;border:0;padding:0;margin:28px 0 0;min-width:0}
+.q-step:focus{outline:none}
+.q-step.is-active{display:block;animation:stepIn .5s var(--ease) both}
+.q-step.is-active.from-back{animation-name:stepBack}
+@keyframes stepIn{from{opacity:0;transform:translateX(26px)}to{opacity:1;transform:none}}
+@keyframes stepBack{from{opacity:0;transform:translateX(-26px)}to{opacity:1;transform:none}}
+.q-step legend{padding:0;margin-bottom:20px;font-family:var(--font-serif);font-size:var(--fs-3);line-height:1.25}
+.opts{display:grid;gap:10px}
+.opt{position:relative;display:block;cursor:pointer}
+.opt input{position:absolute;opacity:0;width:1px;height:1px}
+.opt span{display:flex;align-items:center;gap:14px;padding:15px 18px;border:1px solid var(--c-line-strong);border-radius:var(--r-m);line-height:1.4;transition:border-color .25s,background-color .25s,transform .25s var(--ease)}
+.opt span::before{content:"";flex:none;width:18px;height:18px;border-radius:50%;border:1.5px solid var(--c-ink-soft);transition:background-color .25s,border-color .25s,box-shadow .25s}
+.opt:hover span{border-color:var(--c-ink);background:var(--c-bg);transform:translateX(3px)}
+.opt input:checked+span{border-color:var(--c-wood);background:#F2E8DC}
+.opt input:checked+span::before{border-color:var(--c-wood);background:var(--c-wood);box-shadow:inset 0 0 0 3.5px #F2E8DC}
+.opt input:focus-visible+span{outline:2px solid var(--c-wood);outline-offset:2px}
+.quiz__nav{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:24px}
+.quiz__nav[hidden],.quiz__nav [hidden]{display:none}
+.quiz__nav .btn{margin-left:auto}
+.q-result{margin-top:28px;animation:stepIn .5s var(--ease) both}
+.q-result:focus{outline:none}
+.q-result__text{margin-top:20px;padding:22px 24px;background:var(--c-bg);border-left:2px solid var(--c-wood);border-radius:0 var(--r-m) var(--r-m) 0;font-family:var(--font-serif);line-height:1.6}
+.q-result__hint{margin-top:16px;font-size:var(--fs-5);color:var(--c-ink-soft)}
+.q-result__actions{margin-top:24px;display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px}
+.q-result__status{margin-top:12px;font-size:var(--fs-5);color:var(--c-wood)}
+.q-result__status:empty{display:none}
+
+.reviews{display:grid;gap:8px 40px}
+@media (min-width:900px){.reviews{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) minmax(0,1fr);gap:16px 40px}}
+.review{display:flex;flex-direction:column;gap:16px;padding-block:28px;border-top:1px solid var(--c-line)}
+.review blockquote{line-height:1.6}
+.review figcaption{font-size:var(--fs-5);color:var(--c-ink-soft)}
+.review--lead{justify-content:space-between;gap:32px;margin-bottom:24px;padding:clamp(28px,4vw,44px);border:0;border-radius:var(--r-l);background:var(--c-dark);color:var(--c-on-dark)}
+.review--lead blockquote{font-family:var(--font-serif);font-size:var(--fs-3);line-height:1.42}
+.review--lead figcaption{color:var(--c-on-dark-soft)}
+@media (min-width:900px){.review--lead{grid-row:span 2;margin-bottom:0}}
+.reviews-note{margin-top:32px;font-size:var(--fs-5);color:var(--c-ink-soft)}
+
+.faq-grid{display:grid;gap:40px}
+@media (min-width:980px){.faq-grid{grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:88px}.faq-intro{position:sticky;top:110px;align-self:start}}
+.faq-intro p{margin-top:20px;color:var(--c-ink-soft)}
+.faq-list{list-style:none;padding:0}
+.faq-item{border-top:1px solid var(--c-line)}
+.faq-item:last-child{border-bottom:1px solid var(--c-line)}
+.faq-q{width:100%;display:flex;justify-content:space-between;align-items:center;gap:24px;padding:22px 0;background:none;border:0;cursor:pointer;text-align:left;color:var(--c-ink);font-family:var(--font-serif);font-size:var(--fs-4);font-weight:500;line-height:1.4;transition:color .25s}
+.faq-q:hover{color:var(--c-wood)}
+.faq-icon{position:relative;flex:none;width:32px;height:32px;border:1px solid var(--c-line-strong);border-radius:50%;transition:background-color .3s,border-color .3s,transform .45s var(--ease)}
+.faq-icon::before,.faq-icon::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:1.5px;margin:-.75px 0 0 -6px;background:currentColor;transition:transform .45s var(--ease)}
+.faq-icon::after{transform:rotate(90deg)}
+.faq-item.is-open .faq-icon{transform:rotate(180deg);background:var(--c-ink);border-color:var(--c-ink);color:var(--c-surface)}
+.faq-item.is-open .faq-icon::after{transform:rotate(0)}
+.faq-a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s var(--ease)}
+.faq-a>div{overflow:hidden}
+.faq-a p{padding:0 48px 24px 0;color:var(--c-ink-soft);max-width:42em;opacity:0;transform:translateY(-6px);transition:opacity .4s var(--ease),transform .4s var(--ease)}
+.faq-item.is-open .faq-a{grid-template-rows:1fr}
+.faq-item.is-open .faq-a p{opacity:1;transform:none;transition-delay:.1s}
+
+.booking{background:var(--c-bg-alt)}
+.booking__grid{display:grid;gap:48px}
+@media (min-width:980px){.booking__grid{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:80px;align-items:start}}
+.booking__lead{margin-top:20px;color:var(--c-ink-soft);max-width:30em}
+.next{list-style:none;padding:0;margin-top:32px;counter-reset:n}
+.next li{position:relative;padding:16px 0 16px 44px;border-top:1px solid var(--c-line);counter-increment:n}
+.next li::before{content:counter(n);position:absolute;left:0;top:14px;font-family:var(--font-serif);font-style:italic;color:var(--c-wood);font-size:var(--fs-3);line-height:1.2}
+.direct{margin-top:32px;padding-top:24px;border-top:1px solid var(--c-line)}
+.direct p+p{margin-top:6px}
+.direct a{font-weight:500}
+.form-card{background:var(--c-surface);border-radius:var(--r-l);padding:clamp(24px,4vw,44px);border:1px solid var(--c-line)}
+.field{margin:0 0 22px;padding:0;border:0;min-width:0}
+.field>label,.field>legend{display:block;padding:0;margin-bottom:8px;font-size:var(--fs-5);font-weight:600}
+.field .opt-mark{font-weight:400;color:var(--c-ink-soft)}
+.input{width:100%;min-height:52px;padding:13px 16px;font:inherit;font-size:var(--fs-4);color:var(--c-ink);background:var(--c-bg);border:1px solid var(--c-line-strong);border-radius:var(--r-m);transition:border-color .25s,box-shadow .25s,background-color .25s;-webkit-appearance:none;appearance:none}
+.input:hover{border-color:var(--c-ink-soft)}
+.input:focus{outline:none;border-color:var(--c-wood);background:var(--c-surface);box-shadow:0 0 0 3px rgba(138,90,59,.2)}
+.input[aria-invalid="true"]{border-color:var(--c-error);background:var(--c-error-bg)}
+textarea.input{min-height:150px;resize:vertical;line-height:1.55}
+.input.is-flash{animation:flash 1.6s var(--ease)}
+@keyframes flash{0%{box-shadow:0 0 0 0 rgba(138,90,59,.5)}100%{box-shadow:0 0 0 14px rgba(138,90,59,0)}}
+.field__hint{margin-top:6px;font-size:var(--fs-5);color:var(--c-ink-soft)}
+.field__error{margin-top:6px;font-size:var(--fs-5);color:var(--c-error);font-weight:500;animation:stepIn .3s var(--ease)}
+.field__error:empty{display:none}
+.field__row{display:flex;justify-content:space-between;gap:16px}
+.counter{margin-top:6px;margin-left:auto;font-size:var(--fs-5);color:var(--c-ink-soft);white-space:nowrap}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{position:relative}
+.chip input{position:absolute;opacity:0;width:1px;height:1px}
+.chip span{display:inline-flex;align-items:center;min-height:44px;padding:10px 18px;border:1px solid var(--c-line-strong);border-radius:var(--r-pill);font-size:var(--fs-5);cursor:pointer;transition:background-color .25s,color .25s,border-color .25s}
+.chip:hover span{border-color:var(--c-ink)}
+.chip input:checked+span{background:var(--c-ink);border-color:var(--c-ink);color:var(--c-surface)}
+.chip input:focus-visible+span{outline:2px solid var(--c-wood);outline-offset:2px}
+.check{display:flex;gap:12px;align-items:flex-start;font-size:var(--fs-5);line-height:1.5;cursor:pointer}
+.check input{-webkit-appearance:none;appearance:none;flex:none;width:22px;height:22px;margin:0;display:grid;place-items:center;border:1.5px solid var(--c-ink-soft);border-radius:6px;background:var(--c-bg);cursor:pointer;transition:background-color .2s,border-color .2s}
+.check input::after{content:"";width:6px;height:11px;margin-top:-2px;border:solid var(--c-surface);border-width:0 2px 2px 0;transform:rotate(45deg) scale(0);transition:transform .25s var(--ease)}
+.check input:checked{background:var(--c-ink);border-color:var(--c-ink)}
+.check input:checked::after{transform:rotate(45deg) scale(1)}
+.check input[aria-invalid="true"]{border-color:var(--c-error)}
+.check a{color:var(--c-wood)}
+.form__note{margin-top:14px;font-size:var(--fs-5);color:var(--c-ink-soft);text-align:center}
+.success{animation:stepIn .5s var(--ease) both}
+.success:focus{outline:none}
+.success__mark{width:60px;height:60px;border-radius:50%;background:var(--c-bg-alt);display:grid;place-items:center;color:var(--c-wood);margin-bottom:24px}
+.success__mark path{stroke-dasharray:30;stroke-dashoffset:30;animation:draw .7s .2s var(--ease) forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.success p{margin-top:14px;color:var(--c-ink-soft)}
+.success strong{color:var(--c-ink);font-weight:600;overflow-wrap:anywhere}
+.success .link-btn{margin-top:20px}
+
+.footer{background:var(--c-dark);color:var(--c-on-dark);padding-block:64px 32px}
+.footer__grid{display:grid;gap:36px}
+@media (min-width:760px){.footer__grid{grid-template-columns:1.3fr 1fr 1fr}}
+.footer__name{font-family:var(--font-serif);font-size:var(--fs-3)}
+.footer p{color:var(--c-on-dark-soft)}
+.footer__grid p+p{margin-top:6px}
+.footer__label{color:var(--c-on-dark);font-weight:600;margin-bottom:10px}
+.footer a{color:var(--c-on-dark);text-decoration-color:var(--c-line-dark);transition:text-decoration-color .25s}
+.footer a:hover{text-decoration-color:var(--c-on-dark)}
+.alert{margin-top:48px;padding:24px;border:1px solid var(--c-line-dark);border-radius:var(--r-m);display:grid;gap:8px}
+.alert strong{color:var(--c-on-dark);font-weight:600}
+.alert a{font-weight:600;white-space:nowrap}
+.footer__bottom{margin-top:40px;padding-top:24px;border-top:1px solid var(--c-line-dark);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px;font-size:var(--fs-5);color:var(--c-on-dark-soft)}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Перейти к содержанию</a>
+
+<header class="header">
+  <div class="container header__in">
+    <a class="brand" href="#top">
+      <span class="brand__name">Илья Ставров</span>
+      <span class="brand__role">Клинический психолог</span>
+    </a>
+    <div class="header__right">
+      <nav class="nav" id="nav" aria-label="Основное меню">
+        <a href="#requests">С чем приходят</a>
+        <a href="#about">Обо мне</a>
+        <a href="#work">Как проходит</a>
+        <a href="#prices">Стоимость</a>
+        <a href="#faq">Вопросы</a>
+        <a href="#booking">Записаться</a>
+      </nav>
+      <a class="btn btn--primary btn--sm header__cta" href="#booking">Записаться</a>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Открыть меню">
+        <span class="burger__lines"><span></span><span></span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="top" aria-labelledby="hero-title">
+  <div class="container hero__grid">
+    <div>
+      <p class="eyebrow rise" style="--d:0">Психодинамическая терапия · Москва и онлайн</p>
+      <h1 id="hero-title" class="rise" style="--d:1">Когда быстрые решения уже испробованы, а&nbsp;<em>всё повторяется</em></h1>
+      <p class="hero__lead rise" style="--d:2">Меня зовут Илья Ставров, я клинический психолог и 25&nbsp;лет работаю в&nbsp;психодинамическом подходе. Помогаю взрослым понять, почему в&nbsp;отношениях и&nbsp;работе снова и&nbsp;снова складываются одни и&nbsp;те же истории, — и&nbsp;постепенно из&nbsp;них выйти. Без обещаний результата за&nbsp;три встречи.</p>
+      <div class="hero__actions rise" style="--d:3">
+        <a class="btn btn--primary" href="#booking">Записаться на встречу
+          <svg class="arrow" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a class="btn btn--ghost" href="#quiz-section">С чем прийти — 2 минуты</a>
+      </div>
+      <dl class="facts rise" style="--d:4">
+        <div><dt class="fact__num">25 лет</dt><dd class="fact__txt">частной практики</dd></div>
+        <div><dt class="fact__num">50 минут</dt><dd class="fact__txt">длится каждая встреча</dd></div>
+        <div><dt class="fact__num">2 формата</dt><dd class="fact__txt">кабинет у Чистых прудов и онлайн</dd></div>
+      </dl>
+    </div>
+
+    <div class="hero__media rise" style="--d:2">
+      <figure class="ph" style="--ar:4/5">
+        <div class="ph__frame">
+          <svg class="ph__mono" viewBox="0 0 200 120" aria-hidden="true"><text x="100" y="92" text-anchor="middle" font-size="104">ИС</text></svg>
+          <figcaption class="ph__cap">Фото 4:5 · портрет</figcaption>
+        </div>
+      </figure>
+      <p class="hero__note"><span class="dot" aria-hidden="true"></span><span>Сейчас есть свободное время по&nbsp;вторникам и&nbsp;четвергам после 18:00</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="requests" aria-labelledby="requests-title">
+  <div class="container">
+    <div class="section-head reveal">
+      <h2 id="requests-title">С чем ко мне приходят</h2>
+      <p>Обычно не с диагнозом, а с фразой, которую человек годами повторяет себе. Вот несколько таких — в разных формулировках я слышу их каждую неделю.</p>
+    </div>
+    <ul class="voices" data-stagger>
+      <li class="voice">
+        <p class="voice__tag">Отношения</p>
+        <blockquote class="voice__quote">«Я снова выбрала того же человека — только с другим именем»</blockquote>
+        <p class="voice__note">Разбираемся, что именно притягивает в таких партнёрах и почему из похожих отношений так трудно уйти.</p>
+      </li>
+      <li class="voice">
+        <p class="voice__tag">Работа</p>
+        <blockquote class="voice__quote">«Третья компания за пять лет, а конфликт с начальником всё тот же»</blockquote>
+        <p class="voice__note">Смотрим, какие давние отношения вы воспроизводите с теми, у кого есть над вами власть.</p>
+      </li>
+      <li class="voice">
+        <p class="voice__tag">Середина жизни</p>
+        <blockquote class="voice__quote">«Всё, что планировал, сделано. Почему тогда так пусто?»</blockquote>
+        <p class="voice__note">Кризис середины жизни — это пересмотр, а не поломка. Помогаю пройти его осознанно, без резких решений, о которых потом жалеют.</p>
+      </li>
+      <li class="voice">
+        <p class="voice__tag">Близость</p>
+        <blockquote class="voice__quote">«Как только становится близко, мне хочется уйти»</blockquote>
+        <p class="voice__note">Изучаем, от чего защищает дистанция и какую цену вы за неё платите.</p>
+      </li>
+      <li class="voice">
+        <p class="voice__tag">Смысл</p>
+        <blockquote class="voice__quote">«Живу правильно, но как будто чужую жизнь»</blockquote>
+        <p class="voice__note">Отделяем собственные желания от чужих ожиданий, усвоенных так давно, что они кажутся своими.</p>
+      </li>
+      <li class="voice">
+        <p class="voice__tag">Тревога</p>
+        <blockquote class="voice__quote">«Снаружи у меня всё хорошо. Внутри — постоянное напряжение»</blockquote>
+        <p class="voice__note">Ищем источник тревоги, которая не объясняется текущими событиями и не проходит после отпуска.</p>
+      </li>
+    </ul>
+    <p class="limits reveal"><strong>С чем я не работаю:</strong> острые психотические состояния, зависимости в активной фазе, детская и подростковая терапия, парная терапия. В этих случаях подскажу, к кому обратиться.</p>
+  </div>
+</section>
+
+<section class="section about" id="about" aria-labelledby="about-title">
+  <div class="container about__grid">
+    <div class="reveal">
+      <h2 id="about-title">Обо мне</h2>
+      <div class="prose">
+        <p>Мне 52, и последние 25 лет я веду частную практику. Начинал медицинским психологом в отделении пограничных состояний городской больницы — там впервые увидел, как сильно прошлое управляет настоящим, если о нём не говорить.</p>
+        <p>Работаю в психодинамическом подходе. Если коротко: мы ищем связь между тем, что происходит с вами сейчас, и тем, как вы когда-то научились справляться. Не чтобы найти виноватых, а чтобы там, где раньше срабатывал автоматизм, появился выбор.</p>
+        <p>Советов, как жить, я не даю — со своей жизнью работы хватает. Зато умею внимательно слушать, замечать то, что обычно проскальзывает мимо, и не пугаться ни злости, ни слёз, ни долгих пауз.</p>
+        <p>Раз в две недели я разбираю свою работу с супервизором. Это не формальность: так я проверяю, не мешают ли мои собственные реакции видеть ваши.</p>
+      </div>
+      <blockquote class="pull">За 25 лет я заметил: самое важное люди говорят в последние пять минут, уже взявшись за ручку двери. Поэтому конец встречи я никогда не комкаю.</blockquote>
+    </div>
+
+    <div class="about__side reveal" style="--d:1">
+      <figure class="ph">
+        <div class="ph__frame">
+          <svg class="ph__art" viewBox="0 0 240 160" aria-hidden="true" fill="var(--c-ph)" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 142h212" fill="none"/>
+            <path d="M190 142V58M178 142h24" fill="none"/>
+            <path d="M172 58h36l-7-24h-22z"/>
+            <rect x="54" y="46" width="96" height="66" rx="20"/>
+            <rect x="62" y="98" width="80" height="28" rx="9"/>
+            <rect x="40" y="80" width="26" height="48" rx="12"/>
+            <rect x="138" y="80" width="26" height="48" rx="12"/>
+            <path d="M58 128v14M146 128v14" fill="none"/>
+          </svg>
+          <figcaption class="ph__cap">Фото 3:2 · кабинет</figcaption>
+        </div>
+      </figure>
+      <h3 class="edu-title">Образование и квалификация</h3>
+      <ol class="edu">
+        <li><span class="edu__year">1997</span><span class="edu__what">МГУ им. М. В. Ломоносова, факультет психологии<span>Специализация «клиническая психология»</span></span></li>
+        <li><span class="edu__year">1997–2001</span><span class="edu__what">Медицинский психолог<span>Отделение пограничных состояний городской клинической больницы</span></span></li>
+        <li><span class="edu__year">1999–2003</span><span class="edu__what">Подготовка в психодинамической психотерапии<span>Четырёхлетняя программа: теория, практика под супервизией, 450 часов личной терапии</span></span></li>
+        <li><span class="edu__year">2012</span><span class="edu__what">Краткосрочная динамическая психотерапия<span>Повышение квалификации, 144 часа</span></span></li>
+        <li><span class="edu__year">2018</span><span class="edu__what">Работа с последствиями психической травмы у взрослых<span>Повышение квалификации, 120 часов</span></span></li>
+        <li><span class="edu__year">С 2015</span><span class="edu__what">Веду супервизионную группу<span>Для психологов в первые годы практики</span></span></li>
+      </ol>
+      <p class="docs small muted">Дипломы и сертификаты покажу на первой встрече или пришлю по запросу.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section work" id="work" aria-labelledby="work-title">
+  <div class="container">
+    <div class="section-head reveal">
+      <h2 id="work-title">Как проходит первая встреча</h2>
+      <p>Пятьдесят минут, которые ни к чему вас не обязывают. Обычно они распределяются так.</p>
+    </div>
+
+    <div class="ruler reveal" role="img" aria-label="Шкала первой встречи: с 0 до 5 минуты — знакомство, с 5 до 35 — ваш рассказ, с 35 до 45 — что я услышал, с 45 до 50 — решение о продолжении">
+      <div class="ruler__track" aria-hidden="true">
+        <span class="ruler__seg" style="--w:10;--i:0;--seg:var(--seg-1)">1</span>
+        <span class="ruler__seg" style="--w:60;--i:1;--seg:var(--seg-2)">2</span>
+        <span class="ruler__seg" style="--w:20;--i:2;--seg:var(--seg-3)">3</span>
+        <span class="ruler__seg" style="--w:10;--i:3;--seg:var(--seg-4)">4</span>
+      </div>
+      <div class="ruler__ticks" aria-hidden="true"></div>
+      <div class="ruler__labels" aria-hidden="true">
+        <span style="--at:0">0</span>
+        <span class="minor" style="--at:10">5</span>
+        <span style="--at:70">35</span>
+        <span class="minor" style="--at:90">45</span>
+        <span style="--at:100">50 мин</span>
+      </div>
+    </div>
+
+    <ol class="steps" data-stagger>
+      <li class="step" style="--seg:var(--seg-1)">
+        <div class="step__head"><span class="step__num" aria-hidden="true">1</span><span class="step__time">0–5 минут</span></div>
+        <h3>Знакомство</h3>
+        <p>Рассказываю о правилах: конфиденциальность, время, оплата. Отвечаю на ваши вопросы обо мне и о том, как я работаю.</p>
+      </li>
+      <li class="step" style="--seg:var(--seg-2)">
+        <div class="step__head"><span class="step__num" aria-hidden="true">2</span><span class="step__time">5–35 минут</span></div>
+        <h3>Ваш рассказ</h3>
+        <p>Вы говорите о том, что привело. Можно сбивчиво и не по порядку — структуру найдём вместе. Я задаю уточняющие вопросы.</p>
+      </li>
+      <li class="step" style="--seg:var(--seg-3)">
+        <div class="step__head"><span class="step__num" aria-hidden="true">3</span><span class="step__time">35–45 минут</span></div>
+        <h3>Что я услышал</h3>
+        <p>Делюсь первыми соображениями и тем, как вижу возможную работу. Без диагнозов и ярлыков.</p>
+      </li>
+      <li class="step" style="--seg:var(--seg-4)">
+        <div class="step__head"><span class="step__num" aria-hidden="true">4</span><span class="step__time">45–50 минут</span></div>
+        <h3>Решение</h3>
+        <p>Обсуждаем, хотите ли вы продолжать, и если да — частоту и постоянное время встреч.</p>
+      </li>
+    </ol>
+
+    <h3 class="phases-title reveal">Что происходит дальше</h3>
+    <ul class="phases" data-stagger>
+      <li class="phase">
+        <p class="phase__title">Первые 3–5 встреч</p>
+        <p>Уточняем запрос и проверяем, подходим ли мы друг другу. Остановиться на этом этапе — нормально: иногда этого достаточно, чтобы прояснить ситуацию.</p>
+      </li>
+      <li class="phase">
+        <p class="phase__title">Регулярная работа</p>
+        <p>Раз в неделю, иногда дважды, в одно и то же время. Постоянство здесь — рабочий инструмент: на нём держится доверие и видна динамика.</p>
+      </li>
+      <li class="phase">
+        <p class="phase__title">Завершение</p>
+        <p>Решение закончить обсуждаем заранее и проводим несколько итоговых встреч. Терапия не обрывается на полуслове.</p>
+      </li>
+    </ul>
+
+    <div class="honest reveal">
+      <h3>Честно о&nbsp;сроках</h3>
+      <div>
+        <p class="honest__big">Психодинамическая терапия длится от нескольких месяцев до нескольких лет. Сценарий, который складывался тридцать лет, за пять встреч не меняется.</p>
+        <p class="soft">Первые изменения обычно заметны через два-три месяца: вы начинаете ловить момент, когда снова поступаете «как всегда», — и иногда успеваете поступить иначе. Дальше таких моментов становится больше. Длительность мы регулярно обсуждаем, и решение всегда остаётся за вами.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="prices" aria-labelledby="prices-title">
+  <div class="container">
+    <div class="section-head reveal">
+      <h2 id="prices-title">Форматы и стоимость</h2>
+      <p>Одна цена для первой и последующих встреч. Пакетов и предоплат нет.</p>
+    </div>
+    <div class="plans" data-stagger>
+      <article class="plan">
+        <h3>Очно, в кабинете</h3>
+        <p class="plan__price"><span class="plan__sum">8&nbsp;000&nbsp;₽</span><span class="plan__per">за 50 минут</span></p>
+        <p class="plan__desc">Пять минут пешком от метро «Чистые пруды». Тихий кабинет, удобные кресла. Кушетка тоже есть — но ложиться на неё не обязательно.</p>
+        <a class="btn btn--primary btn--sm" href="#booking" data-format="office">Записаться очно</a>
+      </article>
+      <article class="plan">
+        <h3>Онлайн</h3>
+        <p class="plan__price"><span class="plan__sum">7&nbsp;000&nbsp;₽</span><span class="plan__per">за 50 минут</span></p>
+        <p class="plan__desc">Видеосвязь в удобной вам программе. Подходит, если вы в другом городе или часто в разъездах. Нужны наушники и место, где вас никто не слышит.</p>
+        <a class="btn btn--ghost btn--sm" href="#booking" data-format="online">Записаться онлайн</a>
+      </article>
+    </div>
+
+    <h3 class="terms-title reveal">Условия</h3>
+    <dl class="terms" data-stagger>
+      <div class="term"><dt>Оплата</dt><dd>В день встречи, переводом или наличными. Чек по запросу.</dd></div>
+      <div class="term"><dt>Отмена</dt><dd>Бесплатно, если предупредить за 24 часа. Позже — встреча оплачивается: это время было зарезервировано за вами.</dd></div>
+      <div class="term"><dt>Стоимость</dt><dd>Не меняется в течение работы. О повышении предупреждаю минимум за два месяца.</dd></div>
+      <div class="term"><dt>Мои отпуска</dt><dd>Сообщаю о них заранее, обычно за месяц, чтобы перерыв не стал неожиданностью.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="section quiz-sec" id="quiz-section" aria-labelledby="quiz-title">
+  <div class="container quiz-grid">
+    <div class="quiz-intro reveal">
+      <h2 id="quiz-title">С чем прийти на первую встречу</h2>
+      <p>Пять вопросов, около двух минут. В конце получится короткий текст, который можно одной кнопкой перенести в заявку: мне проще подготовиться, вам — начать разговор.</p>
+      <p class="small">Ответы никуда не отправляются. Текст увидите только вы — и я, если перенесёте его в форму.</p>
+    </div>
+
+    <div class="quiz reveal" id="quiz" style="--d:1">
+      <p class="quiz__count" aria-live="polite">Вопрос 1 из 5</p>
+      <div class="quiz__bar" aria-hidden="true"></div>
+      <div class="quiz__steps"></div>
+      <div class="quiz__nav">
+        <button type="button" class="link-btn quiz__back" hidden>
+          <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Назад
+        </button>
+        <button type="button" class="btn btn--primary btn--sm quiz__next" disabled>Далее</button>
+      </div>
+      <div class="q-result" hidden tabindex="-1">
+        <h3>Ваш запрос для первой встречи</h3>
+        <p class="q-result__text"></p>
+        <p class="q-result__hint">Формулировать идеально не нужно — на встрече мы уточним всё вместе. Текст можно поправить в форме.</p>
+        <div class="q-result__actions">
+          <button type="button" class="btn btn--primary q-transfer">Перенести в заявку
+            <svg class="arrow" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <button type="button" class="link-btn q-restart">Пройти заново</button>
+        </div>
+        <p class="q-result__status" aria-live="polite"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="reviews" aria-labelledby="reviews-title">
+  <div class="container">
+    <div class="section-head reveal">
+      <h2 id="reviews-title">Что говорят клиенты</h2>
+    </div>
+    <div class="reviews" data-stagger>
+      <figure class="review review--lead">
+        <blockquote>Первые полгода я была уверена, что ничего не происходит. А потом поймала себя на том, что впервые за десять лет сказала мужу «нет» — и мир не рухнул. Илья Андреевич ни разу не сказал мне, что делать, и сначала это злило. Сейчас понимаю почему.</blockquote>
+        <figcaption>Ж., 38 лет · терапия 2 года</figcaption>
+      </figure>
+      <figure class="review">
+        <blockquote>Пришёл с запросом «выгорание», думал, дадут техники. Техник не дали. Зато выяснилось, что я двадцать лет доказываю отцу, что чего-то стою, — хотя он давно об этом не спрашивает.</blockquote>
+        <figcaption>М., 46 лет · полтора года</figcaption>
+      </figure>
+      <figure class="review">
+        <blockquote>Ценю, что можно было говорить что угодно, в том числе о том, что раздражает в самом терапевте. Это обсуждалось спокойно и оказалось одной из самых полезных частей работы.</blockquote>
+        <figcaption>Ж., 33 года · онлайн, 1 год</figcaption>
+      </figure>
+      <figure class="review">
+        <blockquote>После развода казалось, что мне просто не везёт с выбором. Оказалось, выбираю я очень последовательно. С этим уже можно было что-то делать.</blockquote>
+        <figcaption>М., 51 год · 9 месяцев</figcaption>
+      </figure>
+      <figure class="review">
+        <blockquote>Мне было важно, что он не обещал быстрого результата. Все до этого обещали.</blockquote>
+        <figcaption>Ж., 44 года · 3 года</figcaption>
+      </figure>
+    </div>
+    <p class="reviews-note reveal">Имена не указываю — терапия конфиденциальна. Отзывы опубликованы с разрешения авторов.</p>
+  </div>
+</section>
+
+<section class="section" id="faq" aria-labelledby="faq-title">
+  <div class="container faq-grid">
+    <div class="faq-intro reveal">
+      <h2 id="faq-title">Частые вопросы</h2>
+      <p>Если вашего вопроса здесь нет, задайте его в заявке или напишите в Telegram — отвечу до встречи.</p>
+    </div>
+    <ul class="faq-list reveal" style="--d:1">
+      <li class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-1">Чем ваш подход отличается от КПТ или коучинга?<span class="faq-icon" aria-hidden="true"></span></button>
+        <div class="faq-a" id="faq-1"><div><p>КПТ и коучинг работают с тем, что вы осознаёте: мыслями, целями, поведением. Это хорошо помогает, когда задача ясна. Психодинамический подход нужен, когда вы всё понимаете, а поступаете всё равно по-старому. Мы исследуем то, что действует помимо осознанных решений: ранний опыт, чувства, которые не принято замечать, повторяющиеся сюжеты в отношениях.</p></div></div>
+      </li>
+      <li class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-2">Сколько встреч понадобится?<span class="faq-icon" aria-hidden="true"></span></button>
+        <div class="faq-a" id="faq-2"><div><p>Зависит от запроса. Консультация, чтобы прояснить ситуацию, — 3–5 встреч. Работа с повторяющимися сценариями — обычно от полугода. Примерный срок обсудим после первых встреч, и его всегда можно пересмотреть.</p></div></div>
+      </li>
+      <li class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-3">Вы будете давать советы?<span class="faq-icon" aria-hidden="true"></span></button>
+        <div class="faq-a" id="faq-3"><div><p>Почти никогда. Не из вредности: советы постороннего человека редко работают, иначе хватило бы советов друзей. Я помогу понять, почему вам трудно сделать то, что вы сами считаете правильным.</p></div></div>
+      </li>
+      <li class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-4">Онлайн работает так же, как очно?<span class="faq-icon" aria-hidden="true"></span></button>
+        <div class="faq-a" id="faq-4"><div><p>По моему опыту, для большинства запросов — да. Условие одно: место, где вас никто не слышит и не отвлекает. Машина на парковке тоже подходит, многие клиенты так и делают.</p></div></div>
+      </li>
+      <li class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-5">Что с конфиденциальностью?<span class="faq-icon" aria-hidden="true"></span></button>
+        <div class="faq-a" id="faq-5"><div><p>Всё сказанное на встречах остаётся между нами. Супервизору я рассказываю о работе без имён и деталей, по которым вас можно узнать. Исключение — ситуация прямой угрозы жизни; подробнее об этом говорю на первой встрече.</p></div></div>
+      </li>
+      <li class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-6">Можно прийти один раз, без обязательств?<span class="faq-icon" aria-hidden="true"></span></button>
+        <div class="faq-a" id="faq-6"><div><p>Да. Первая встреча как раз для того, чтобы понять, нужна ли вам терапия и подхожу ли вам я. Если решите не продолжать — это тоже нормальный результат.</p></div></div>
+      </li>
+      <li class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-7">Вы можете назначить лекарства?<span class="faq-icon" aria-hidden="true"></span></button>
+        <div class="faq-a" id="faq-7"><div><p>Нет, я психолог, а не врач. Если увижу, что нужна консультация психиатра, скажу об этом прямо и помогу найти специалиста. Терапия и медикаментозное лечение часто хорошо сочетаются.</p></div></div>
+      </li>
+      <li class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-8">Что будет, если я опоздаю?<span class="faq-icon" aria-hidden="true"></span></button>
+        <div class="faq-a" id="faq-8"><div><p>Встреча закончится в назначенное время — следующий человек тоже ждёт. Кстати, опоздания иногда оказываются важной темой для разговора.</p></div></div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="section booking" id="booking" aria-labelledby="booking-title">
+  <div class="container booking__grid">
+    <div class="reveal">
+      <h2 id="booking-title">Записаться на первую встречу</h2>
+      <p class="booking__lead">Оставьте контакт — я отвечу лично и предложу два-три варианта времени. Заявка ни к чему не обязывает.</p>
+      <ol class="next">
+        <li>Отвечаю в течение рабочего дня и предлагаю время.</li>
+        <li>Присылаю адрес кабинета или ссылку на видеосвязь.</li>
+        <li>Встречаемся на 50 минут. Оплата — в день встречи.</li>
+      </ol>
+      <div class="direct">
+        <p class="muted">Удобнее написать напрямую:</p>
+        <p>Telegram <a href="https://t.me/stavrov_kabinet" rel="noopener noreferrer" target="_blank">@stavrov_kabinet</a></p>
+        <p>Телефон <a href="tel:+79990000000">+7 (999) 000-00-00</a></p>
+      </div>
+    </div>
+
+    <div class="form-card reveal" style="--d:1">
+      <form id="booking-form" novalidate>
+        <div class="field">
+          <label for="f-name">Как к вам обращаться</label>
+          <input class="input" id="f-name" name="name" type="text" autocomplete="given-name" maxlength="60" required aria-describedby="f-name-err">
+          <p class="field__error" id="f-name-err"></p>
+        </div>
+        <div class="field">
+          <label for="f-contact">Телефон, Telegram или email</label>
+          <input class="input" id="f-contact" name="contact" type="text" autocomplete="tel" maxlength="80" required aria-describedby="f-contact-hint f-contact-err">
+          <p class="field__hint" id="f-contact-hint">Например: +7 916 123-45-67 или @username</p>
+          <p class="field__error" id="f-contact-err"></p>
+        </div>
+        <fieldset class="field">
+          <legend>Формат</legend>
+          <div class="chips">
+            <label class="chip"><input type="radio" name="format" value="office"><span>Очно</span></label>
+            <label class="chip"><input type="radio" name="format" value="online"><span>Онлайн</span></label>
+            <label class="chip"><input type="radio" name="format" value="unsure" checked><span>Пока не знаю</span></label>
+          </div>
+        </fieldset>
+        <fieldset class="field">
+          <legend>Удобное время <span class="opt-mark">— необязательно</span></legend>
+          <div class="chips">
+            <label class="chip"><input type="checkbox" name="time" value="morning"><span>Утро</span></label>
+            <label class="chip"><input type="checkbox" name="time" value="day"><span>День</span></label>
+            <label class="chip"><input type="checkbox" name="time" value="evening"><span>Вечер</span></label>
+          </div>
+        </fieldset>
+        <div class="field">
+          <label for="f-request">О чём хотите поговорить <span class="opt-mark">— необязательно</span></label>
+          <textarea class="input" id="f-request" name="request" maxlength="1000" aria-describedby="f-request-hint"></textarea>
+          <div class="field__row">
+            <p class="field__hint" id="f-request-hint">Пара фраз или текст из <a href="#quiz-section">опросника</a>.</p>
+            <p class="counter" id="f-request-count" aria-hidden="true">0 / 1000</p>
+          </div>
+        </div>
+        <div class="field">
+          <label class="check" for="f-consent">
+            <input type="checkbox" id="f-consent" name="consent" required aria-describedby="f-consent-err">
+            <span>Даю согласие на обработку персональных данных в соответствии с <a href="privacy.html">политикой конфиденциальности</a></span>
+          </label>
+          <p class="field__error" id="f-consent-err"></p>
+        </div>
+        <button class="btn btn--primary btn--block" type="submit"><span>Отправить заявку</span></button>
+        <p class="form__note">Отвечаю лично, без ботов и рассылок.</p>
+      </form>
+
+      <div class="success" id="booking-success" hidden tabindex="-1" role="status">
+        <div class="success__mark" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Спасибо, <span id="s-name"></span>. Заявка принята.</h3>
+        <p>Я отвечу в течение рабочего дня по контакту <strong id="s-contact"></strong> и предложу несколько вариантов времени.</p>
+        <p>Если ответа нет дольше суток — напишите в Telegram: сообщения иногда теряются.</p>
+        <button type="button" class="link-btn" id="s-again">Отправить ещё одну заявку</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div>
+        <p class="footer__name">Илья Ставров</p>
+        <p>Клинический психолог. Психодинамическая терапия для взрослых, очно и онлайн.</p>
+      </div>
+      <div>
+        <p class="footer__label">Контакты</p>
+        <p>Telegram <a href="https://t.me/stavrov_kabinet" rel="noopener noreferrer" target="_blank">@stavrov_kabinet</a></p>
+        <p>Телефон <a href="tel:+79990000000">+7 (999) 000-00-00</a></p>
+      </div>
+      <div>
+        <p class="footer__label">Кабинет</p>
+        <p>Москва, м. «Чистые пруды»</p>
+        <p>Точный адрес — после записи</p>
+        <p>Пн–пт, 10:00–21:00</p>
+      </div>
+    </div>
+
+    <div class="alert">
+      <strong>Консультации не являются экстренной психологической помощью.</strong>
+      <!-- Замените номер на актуальный телефон доверия вашего региона -->
+      <p>Если вам или вашим близким угрожает опасность, звоните <a href="tel:112">112</a>. Телефон доверия, бесплатно и круглосуточно: <a href="tel:88000000000">8 800 000-00-00</a>.</p>
+    </div>
+
+    <div class="footer__bottom">
+      <span>© 2026 Илья Ставров</span>
+      <a href="privacy.html">Политика конфиденциальности</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+(() => {
+  const $ = (s, r = document) => r.querySelector(s);
+  const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
+
+  const header = $('.header');
+  const onScroll = () => header.classList.toggle('is-scrolled', window.scrollY > 8);
+  onScroll();
+  window.addEventListener('scroll', onScroll, { passive: true });
+
+  const burger = $('.burger');
+  const nav = $('#nav');
+  const setNav = open => {
+    burger.setAttribute('aria-expanded', String(open));
+    burger.setAttribute('aria-label', open ? 'Закрыть меню' : 'Открыть меню');
+    nav.classList.toggle('is-open', open);
+  };
+  burger.addEventListener('click', () => setNav(burger.getAttribute('aria-expanded') !== 'true'));
+  nav.addEventListener('click', e => { if (e.target.closest('a')) setNav(false); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') setNav(false); });
+
+  $$('[data-stagger]').forEach(group => {
+    Array.from(group.children).forEach((el, i) => {
+      el.classList.add('reveal');
+      el.style.setProperty('--d', i % 6);
+    });
+  });
+  const revealItems = $$('.reveal');
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' });
+    revealItems.forEach(el => io.observe(el));
+  } else {
+    revealItems.forEach(el => el.classList.add('is-in'));
+  }
+
+  $$('.faq-item').forEach(item => {
+    const btn = $('.faq-q', item);
+    const panel = $('.faq-a', item);
+    panel.inert = true;
+    btn.addEventListener('click', () => {
+      const open = btn.getAttribute('aria-expanded') !== 'true';
+      btn.setAttribute('aria-expanded', String(open));
+      item.classList.toggle('is-open', open);
+      panel.inert = !open;
+    });
+  });
+
+  const QUIZ = [
+    { q: 'Что сейчас беспокоит сильнее всего?', options: [
+      { label: 'В отношениях повторяются похожие истории', text: 'Меня беспокоит, что в отношениях раз за разом повторяются похожие истории.' },
+      { label: 'Работа: конфликты, усталость, ощущение тупика', text: 'Меня беспокоит ситуация на работе: повторяющиеся конфликты, усталость и ощущение тупика.' },
+      { label: 'Чувство, что жизнь идёт не туда', text: 'Есть ощущение, что жизнь идёт не туда: многое сделано, но радости и смысла в этом меньше, чем ожидалось.' },
+      { label: 'Трудно сближаться с людьми', text: 'Мне трудно сближаться с людьми: когда становится близко, хочется отстраниться.' },
+      { label: 'Тревога и напряжение без понятной причины', text: 'Меня беспокоит постоянное напряжение и тревога, хотя внешне всё в порядке.' },
+      { label: 'Пока сложно сформулировать', text: 'Мне пока сложно сформулировать, что именно не так, но ощущение, что пора что-то менять, не проходит.' }
+    ]},
+    { q: 'Как давно это длится?', options: [
+      { label: 'Несколько месяцев', text: 'Это началось несколько месяцев назад.' },
+      { label: 'От года до трёх лет', text: 'Это длится уже год-три.' },
+      { label: 'Сколько себя помню', text: 'Кажется, так было всегда — сколько себя помню.' },
+      { label: 'То стихает, то возвращается', text: 'Это то стихает, то возвращается снова.' }
+    ]},
+    { q: 'Что вы уже пробовали?', options: [
+      { label: 'Ничего — это первая попытка', text: 'К специалисту обращаюсь впервые.' },
+      { label: 'Книги, курсы, разговоры с близкими', text: 'Уже были книги, курсы и разговоры с близкими — понимание появилось, а повторение осталось.' },
+      { label: 'Короткую терапию или коучинг', text: 'Был опыт короткой терапии или коучинга: на время становилось легче, потом всё возвращалось.' },
+      { label: 'Длительную терапию с другим специалистом', text: 'Есть опыт длительной терапии с другим специалистом, хочу продолжить работу.' }
+    ]},
+    { q: 'Чего вы ждёте от первой встречи?', options: [
+      { label: 'Понять, что со мной происходит', text: 'От первой встречи жду, что станет понятнее, что со мной происходит.' },
+      { label: 'Решить, нужна ли мне терапия', text: 'Хочу понять, нужна ли мне терапия.' },
+      { label: 'Начать регулярную работу', text: 'Хочу начать регулярную работу.' },
+      { label: 'Пока просто познакомиться', text: 'Пока хочу просто познакомиться и посмотреть, как это устроено.' }
+    ]},
+    { q: 'Какой формат удобнее?', options: [
+      { label: 'Очно, в кабинете', text: 'Удобнее встречаться очно.', value: 'office' },
+      { label: 'Онлайн', text: 'Удобнее встречаться онлайн.', value: 'online' },
+      { label: 'Пока не знаю', text: 'Формат обсудим при записи.', value: 'unsure' }
+    ]}
+  ];
+
+  const quiz = $('#quiz');
+  const stepsWrap = $('.quiz__steps', quiz);
+  const bar = $('.quiz__bar', quiz);
+  const count = $('.quiz__count', quiz);
+  const backBtn = $('.quiz__back', quiz);
+  const nextBtn = $('.quiz__next', quiz);
+  const navWrap = $('.quiz__nav', quiz);
+  const result = $('.q-result', quiz);
+  const resultText = $('.q-result__text', quiz);
+  const resultStatus = $('.q-result__status', quiz);
+  const answers = new Array(QUIZ.length).fill(null);
+  let current = 0;
+  let pointerAt = 0;
+  let advanceTimer = 0;
+
+  QUIZ.forEach((step, si) => {
+    bar.append(document.createElement('span'));
+    const fs = document.createElement('fieldset');
+    fs.className = 'q-step';
+    fs.tabIndex = -1;
+    const legend = document.createElement('legend');
+    legend.textContent = step.q;
+    const opts = document.createElement('div');
+    opts.className = 'opts';
+    step.options.forEach((o, oi) => {
+      const label = document.createElement('label');
+      label.className = 'opt';
+      const input = document.createElement('input');
+      input.type = 'radio';
+      input.name = 'quiz-' + si;
+      input.value = String(oi);
+      const span = document.createElement('span');
+      span.textContent = o.label;
+      label.append(input, span);
+      opts.append(label);
+      input.addEventListener('change', () => {
+        answers[si] = oi;
+        updateQuiz();
+        if (Date.now() - pointerAt < 800) {
+          clearTimeout(advanceTimer);
+          advanceTimer = setTimeout(() => goTo(si + 1, false), 420);
+        }
+      });
+    });
+    fs.append(legend, opts);
+    stepsWrap.append(fs);
+  });
+  stepsWrap.addEventListener('pointerdown', e => { if (e.target.closest('.opt')) pointerAt = Date.now(); });
+
+  const composeRequest = () => QUIZ.map((s, i) => answers[i] === null ? '' : s.options[answers[i]].text).filter(Boolean).join(' ');
+
+  function updateQuiz() {
+    const done = current >= QUIZ.length;
+    count.textContent = done ? 'Готово' : `Вопрос ${current + 1} из ${QUIZ.length}`;
+    Array.from(bar.children).forEach((s, i) => s.classList.toggle('is-done', done || i < current || (i === current && answers[i] !== null)));
+    navWrap.hidden = done;
+    backBtn.hidden = current === 0 || done;
+    nextBtn.disabled = done || answers[current] === null;
+    nextBtn.textContent = current === QUIZ.length - 1 ? 'Готово' : 'Далее';
+  }
+
+  function goTo(n, isBack) {
+    const hadFocus = quiz.contains(document.activeElement);
+    const steps = $$('.q-step', stepsWrap);
+    steps.forEach(s => s.classList.remove('is-active', 'from-back'));
+    current = Math.max(0, Math.min(n, QUIZ.length));
+    resultStatus.textContent = '';
+    if (current === QUIZ.length) {
+      resultText.textContent = composeRequest();
+      result.hidden = false;
+      if (hadFocus) result.focus({ preventScroll: true });
+    } else {
+      result.hidden = true;
+      const step = steps[current];
+      step.classList.add('is-active');
+      if (isBack) step.classList.add('from-back');
+      if (hadFocus) step.focus({ preventScroll: true });
+    }
+    updateQuiz();
+  }
+
+  nextBtn.addEventListener('click', () => { if (answers[current] !== null) goTo(current + 1, false); });
+  backBtn.addEventListener('click', () => { clearTimeout(advanceTimer); goTo(current - 1, true); });
+
+  $('.q-restart', quiz).addEventListener('click', () => {
+    answers.fill(null);
+    $$('input', stepsWrap).forEach(i => { i.checked = false; });
+    goTo(0, true);
+  });
+
+  const requestField = $('#f-request');
+  const requestCount = $('#f-request-count');
+  const updateCount = () => { requestCount.textContent = `${requestField.value.length} / ${requestField.maxLength}`; };
+  requestField.addEventListener('input', updateCount);
+
+  const setFormat = value => {
+    const radio = $$('input[name="format"]').find(r => r.value === value);
+    if (radio) radio.checked = true;
+  };
+
+  $('.q-transfer', quiz).addEventListener('click', () => {
+    requestField.value = composeRequest().slice(0, requestField.maxLength);
+    updateCount();
+    const f = answers[4] !== null ? QUIZ[4].options[answers[4]].value : null;
+    if (f) setFormat(f);
+    resultStatus.textContent = 'Текст перенесён в форму записи.';
+    requestField.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    setTimeout(() => {
+      requestField.focus({ preventScroll: true });
+      requestField.classList.remove('is-flash');
+      void requestField.offsetWidth;
+      requestField.classList.add('is-flash');
+    }, 650);
+  });
+
+  $$('[data-format]').forEach(a => a.addEventListener('click', () => setFormat(a.dataset.format)));
+
+  goTo(0, false);
+
+  const form = $('#booking-form');
+  const success = $('#booking-success');
+  const submitBtn = $('button[type="submit"]', form);
+  const submitLabel = $('span', submitBtn);
+  const fields = { name: $('#f-name'), contact: $('#f-contact'), consent: $('#f-consent') };
+
+  const rules = {
+    name: el => {
+      const v = el.value.trim();
+      if (!v) return 'Напишите, как к вам обращаться — достаточно имени.';
+      if (v.length < 2) return 'Имя слишком короткое.';
+      if (!/^[\p{L}\s'’.\-]+$/u.test(v)) return 'Используйте буквы, пробел или дефис.';
+      return '';
+    },
+    contact: el => {
+      const v = el.value.trim();
+      if (!v) return 'Укажите, как с вами связаться.';
+      const digits = v.replace(/\D/g, '');
+      const isPhone = /^\+?[\d\s()\-]+$/.test(v) && digits.length >= 10 && digits.length <= 15;
+      const isTelegram = /^@[A-Za-z0-9_]{5,32}$/.test(v);
+      const isEmail = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+      return isPhone || isTelegram || isEmail ? '' : 'Проверьте формат: телефон, @username в Telegram или email.';
+    },
+    consent: el => el.checked ? '' : 'Без согласия на обработку данных я не смогу ответить на заявку.'
+  };
+
+  const validate = key => {
+    const el = fields[key];
+    const msg = rules[key](el);
+    $('#' + el.id + '-err').textContent = msg;
+    if (msg) el.setAttribute('aria-invalid', 'true');
+    else el.removeAttribute('aria-invalid');
+    return !msg;
+  };
+
+  ['name', 'contact'].forEach(key => {
+    const el = fields[key];
+    el.addEventListener('blur', () => { if (el.value.trim() || el.hasAttribute('aria-invalid')) validate(key); });
+    el.addEventListener('input', () => { if (el.hasAttribute('aria-invalid')) validate(key); });
+  });
+  fields.consent.addEventListener('change', () => validate('consent'));
+
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    const ok = Object.keys(fields).map(validate).every(Boolean);
+    if (!ok) {
+      const firstInvalid = $('[aria-invalid="true"]', form);
+      if (firstInvalid) firstInvalid.focus();
+      return;
+    }
+    submitBtn.disabled = true;
+    submitBtn.classList.add('is-loading');
+    submitLabel.textContent = 'Отправляю…';
+    setTimeout(() => {
+      $('#s-name').textContent = fields.name.value.trim();
+      $('#s-contact').textContent = fields.contact.value.trim();
+      form.hidden = true;
+      success.hidden = false;
+      success.focus({ preventScroll: true });
+      success.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      submitBtn.disabled = false;
+      submitBtn.classList.remove('is-loading');
+      submitLabel.textContent = 'Отправить заявку';
+    }, 800);
+  });
+
+  $('#s-again').addEventListener('click', () => {
+    form.reset();
+    updateCount();
+    Object.values(fields).forEach(el => el.removeAttribute('aria-invalid'));
+    $$('.field__error', form).forEach(p => { p.textContent = ''; });
+    success.hidden = true;
+    form.hidden = false;
+    fields.name.focus();
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Дарья Светлова — психолог онлайн (демо Mini: тёплый)</title>
+<meta name="description" content="Демо-страница Mini. Персонаж и данные вымышлены.">
+<style>
+@font-face{font-family:"Cormorant Garamond";font-weight:500;font-style:normal;font-display:swap;src:url(../assets/fonts/cormorant-garamond-cyrillic-500-normal.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Cormorant Garamond";font-weight:500;font-style:normal;font-display:swap;src:url(../assets/fonts/cormorant-garamond-latin-500-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Cormorant Garamond";font-weight:500;font-style:italic;font-display:swap;src:url(../assets/fonts/cormorant-garamond-cyrillic-500-italic.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Cormorant Garamond";font-weight:500;font-style:italic;font-display:swap;src:url(../assets/fonts/cormorant-garamond-latin-500-italic.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Cormorant Garamond";font-weight:600;font-style:normal;font-display:swap;src:url(../assets/fonts/cormorant-garamond-cyrillic-600-normal.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Cormorant Garamond";font-weight:600;font-style:normal;font-display:swap;src:url(../assets/fonts/cormorant-garamond-latin-600-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Onest";font-weight:400;font-style:normal;font-display:swap;src:url(../assets/fonts/onest-cyrillic-400-normal.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Onest";font-weight:400;font-style:normal;font-display:swap;src:url(../assets/fonts/onest-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Onest";font-weight:500;font-style:normal;font-display:swap;src:url(../assets/fonts/onest-cyrillic-500-normal.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Onest";font-weight:500;font-style:normal;font-display:swap;src:url(../assets/fonts/onest-latin-500-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+
+:root{--t1:14px;--t2:17px;--t3:clamp(22px,2.4vw,30px);--t4:clamp(28px,3.6vw,46px);--t5:clamp(36px,5.6vw,76px);--t6:clamp(44px,min(9.4vw,11.2svh),148px);
+  --cream:#fbf3ea; --peach:#f3d7c3; --sage:#cdd6c0; --butter:#f0d48a; --plum:#3a2130; --plum2:#6b4a58; --coral:#cc5a3b;
+  --line:#3a213030;
+  --disp:"Cormorant Garamond",Georgia,serif; --sans:"Onest",system-ui,sans-serif;
+  --gut:clamp(20px,5vw,72px); --max:1220px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--cream);color:var(--plum);font:400 var(--t2)/1.65 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding-inline:var(--gut)}
+h1,h2,h3{font-family:var(--disp);font-weight:500;margin:0;letter-spacing:-.01em;text-wrap:balance}
+h2{font-size:var(--t5);line-height:.98}
+em{font-style:italic;color:var(--coral)}
+.kick{font:500 var(--t1)/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--plum2)}
+:focus-visible{outline:2px solid var(--coral);outline-offset:3px;border-radius:4px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border-radius:999px;font:500 var(--t2)/1 var(--sans);text-decoration:none;border:1.5px solid var(--plum);transition:transform .2s,background .2s,color .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn--p{background:var(--plum);color:var(--cream)}
+.btn--p:hover{background:var(--coral);border-color:var(--coral)}
+.btn--s{min-height:44px;padding:0 20px;font-size:var(--t1)}
+.sec{padding-block:clamp(72px,10vw,150px)}
+
+header.top{position:absolute;left:0;right:0;top:0;z-index:5}
+header.top .wrap{display:flex;justify-content:space-between;align-items:center;min-height:84px;gap:20px}
+.brand{font:500 var(--t3)/1 var(--disp);text-decoration:none;letter-spacing:0}
+.brand i{font-style:italic;color:var(--coral)}
+nav.menu{display:flex;gap:6px;font-size:var(--t1)}
+nav.menu a{text-decoration:none;padding:12px 16px;border-radius:999px;transition:background .2s}
+nav.menu a:hover{background:#3a213014}
+@media(max-width:900px){nav.menu{display:none}}
+
+/* hero: TOP-3-like, no photo block needed */
+.hero{background:var(--peach);position:relative;overflow:hidden;padding-top:clamp(120px,14vw,190px);padding-bottom:clamp(64px,8vw,120px)}
+.hero .wrap{position:relative;z-index:2}
+.hero h1{font-size:var(--t6);line-height:.9;letter-spacing:-.03em;margin:26px 0 clamp(28px,4vw,48px);max-width:9.5em}
+.hero h1 em{font-weight:500}
+.hero .lead{max-width:30em;font-size:var(--t2);margin:0 0 38px}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.blob{position:absolute;z-index:1;border-radius:50%}
+.b1{width:clamp(280px,38vw,560px);aspect-ratio:1;right:max(-60px,calc((100vw - var(--max))/2 - 20px));top:clamp(90px,10vw,150px);background:var(--sage);display:grid;place-items:center;overflow:hidden}
+.b1 svg{position:absolute;inset:0;width:100%;height:100%}
+.b1 span{position:relative;align-self:end;padding-bottom:9%;font:italic 500 var(--t5)/1 var(--disp);color:var(--cream)}
+.b2{width:clamp(70px,9vw,130px);aspect-ratio:1;right:clamp(10px,38vw,520px);bottom:clamp(30px,6vw,90px);background:var(--butter)}
+.sticker{position:absolute;z-index:3;right:clamp(16px,6vw,100px);bottom:clamp(40px,7vw,100px);width:clamp(120px,13vw,170px);aspect-ratio:1;border-radius:50%;background:var(--butter);display:grid;place-items:center;text-align:center;font:500 var(--t1)/1.2 var(--sans);transform:rotate(-8deg);padding:16px}
+.sticker b{display:block;font:italic 500 var(--t3)/1 var(--disp)}
+.plt{margin-top:28px;font-size:var(--t1);display:flex;gap:6px 16px;flex-wrap:wrap}
+.plt a{display:inline-block;padding:11px 0;text-underline-offset:4px}
+@media(max-width:860px){.b1{opacity:.5;top:110px}.b2{display:none}.sticker{position:static;transform:rotate(-4deg);margin-top:30px}.hero h1{max-width:none}}
+
+/* help: HELP-4 */
+.help .wrap{max-width:1100px}
+.help .kick{display:block;text-align:center}
+.help h2{text-align:center;margin:20px auto 56px;max-width:11em}
+.flow{font:italic 500 var(--t4)/1.18 var(--disp);letter-spacing:-.01em;text-align:center;margin:0}
+.flow span{display:inline;padding:0 .1em;background:linear-gradient(transparent 62%,#f0d48a88 62%);transition:background .25s}
+.flow span:hover{background:linear-gradient(transparent 0,#f0d48a 0)}
+.flow i{font-style:normal;color:var(--coral);margin:0 .35em}
+.help .after{max-width:30em;margin:56px auto 0;text-align:center;color:var(--plum2)}
+
+/* approach: APP-3 */
+.app{background:var(--sage)}
+.app .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(36px,7vw,110px);align-items:start}
+.app h2{margin:20px 0 0}
+.app .t p{margin:0 0 1.2em;max-width:34em}
+.app .t p.big{font:500 var(--t3)/1.25 var(--disp)}
+.app ul{list-style:none;margin:36px 0 0;padding:0;display:grid;gap:12px}
+.app li{background:var(--cream);border-radius:22px;padding:20px 24px;display:grid;grid-template-columns:44px 1fr;gap:4px 14px}
+.app li::before{content:"♡";font-size:var(--t3);color:var(--coral);grid-row:span 2;line-height:1.2}
+.app li b{font:500 var(--t3)/1.1 var(--disp)}
+.app li span{font-size:var(--t1);color:var(--plum2)}
+@media(max-width:860px){.app .wrap{grid-template-columns:1fr}}
+
+/* about: ABT-4 */
+.about .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(36px,7vw,110px)}
+.photo{aspect-ratio:4/5;border-radius:999px 999px 24px 24px;position:relative;overflow:hidden;background:linear-gradient(160deg,var(--peach),#e6a98c 60%,var(--coral));margin:0}
+.photo svg{position:absolute;inset:0;width:100%;height:100%}
+.about figure{margin:0;position:sticky;top:30px;align-self:start}
+.about figcaption{margin-top:14px;font-size:var(--t1);color:var(--plum2);text-align:center}
+.about h2{margin:20px 0 28px}
+.about .voice{font:italic 500 var(--t3)/1.28 var(--disp);margin:0 0 30px;color:var(--plum)}
+.about .voice::before{content:"“";display:block;font-size:var(--t5);line-height:.5;color:var(--coral);margin-bottom:12px}
+.about p{max-width:34em;margin:0 0 1.15em}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin:30px 0;padding:0;list-style:none}
+.facts li{padding:10px 18px;border-radius:999px;background:var(--peach);font-size:var(--t1)}
+.edu{border-top:1.5px solid var(--plum);margin-top:34px}
+.edu h3{font:500 var(--t1)/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;padding:20px 0 6px}
+.edu div.r{display:grid;grid-template-columns:62px 1fr;gap:14px;padding:11px 0;border-bottom:1px dashed var(--line);font-size:var(--t1)}
+.edu b{font:italic 500 var(--t3)/1.3 var(--disp);color:var(--coral)}
+.edu small{display:block;color:var(--plum2);font-size:var(--t1)}
+.edu details summary{list-style:none;cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:500;font-size:var(--t1);text-decoration:underline;text-underline-offset:4px}
+.edu details summary::-webkit-details-marker{display:none}
+.edu details[open] summary{display:none}
+.sup{margin-top:14px;font-size:var(--t1);color:var(--plum2)}
+@media(max-width:860px){.about .wrap{grid-template-columns:1fr}.about figure{position:static;max-width:320px}}
+
+/* process: PRO-1 */
+.pro{background:var(--plum);color:var(--cream)}
+.pro .kick{color:#e8c9b6}
+.pro h2{margin:20px 0 56px;max-width:12em}
+.pro h2 em{color:var(--butter)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:0;padding:0;list-style:none;counter-reset:s;border-top:1px solid #fbf3ea40}
+.steps li{padding:26px 26px 0 0;counter-increment:s;position:relative}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--butter);color:var(--plum);font:500 var(--t3)/1 var(--disp);margin-bottom:18px}
+.steps b{display:block;font:500 var(--t3)/1.1 var(--disp);margin-bottom:10px}
+.steps span{font-size:var(--t1);color:#dccabd}
+@media(max-width:860px){.steps{grid-template-columns:1fr;gap:6px}.steps li{padding:22px 0 18px;border-bottom:1px solid #fbf3ea26}}
+
+/* price: FP-4 */
+.fp .wrap{max-width:980px}
+.fp h2{margin:20px 0 20px}
+.fp .sub{color:var(--plum2);margin:0 0 48px;max-width:34em}
+.menu-l{margin:0;padding:0;list-style:none}
+.menu-l li{display:grid;grid-template-columns:auto 1fr auto;gap:0 14px;align-items:baseline;padding:20px 0}
+.menu-l h3{font:500 var(--t4)/1.1 var(--disp)}
+.menu-l .dots{border-bottom:2px dotted #3a213055;transform:translateY(-6px)}
+.menu-l .sum{font:500 var(--t4)/1 var(--disp);white-space:nowrap}
+.menu-l .sum small{font:500 var(--t1)/1 var(--sans);margin-right:6px;color:var(--plum2)}
+.menu-l p{grid-column:1/-1;margin:2px 0 0;color:var(--plum2);font-size:var(--t1)}
+.terms{margin:30px 0 0;padding:26px 30px;border-radius:28px;background:var(--butter)}
+.terms b{display:block;font:500 var(--t1)/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;margin-bottom:12px}
+.terms ul{margin:0;padding-left:20px}
+.terms li{margin-bottom:4px}
+.upd{display:block;margin-top:16px;font-size:var(--t1);color:var(--plum2)}
+@media(max-width:560px){.menu-l .dots{display:none}.menu-l li{grid-template-columns:1fr auto}}
+
+/* cta: CTA-3 */
+.cta{background:var(--peach)}
+.card{max-width:960px;margin:0 auto;background:var(--cream);border-radius:40px;padding:clamp(28px,5vw,64px);display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.ph{width:clamp(120px,18vw,210px);aspect-ratio:1;border-radius:50%;background:var(--sage);display:grid;place-items:center;font:italic 500 var(--t5)/1 var(--disp);color:var(--cream);position:relative;overflow:hidden}
+.card h2{font-size:var(--t5);margin:14px 0 16px}
+.card p{margin:0 0 26px;max-width:30em}
+.card .meta{margin:20px 0 0;font-size:var(--t1);color:var(--plum2)}
+@media(max-width:700px){.card{grid-template-columns:1fr;text-align:left}.ph{width:110px}}
+
+footer{padding-block:44px 120px;font-size:var(--t1);color:var(--plum2)}
+footer .wrap{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:26px 48px}
+footer b{display:block;color:var(--plum);font-weight:500;margin-bottom:6px}
+footer p{margin:0 0 6px}
+footer .demo{grid-column:1/-1;padding-top:22px;border-top:1px solid var(--line)}
+@media(max-width:760px){footer .wrap{grid-template-columns:1fr}}
+
+.cookie{position:fixed;left:16px;right:16px;bottom:16px;max-width:560px;margin:0 auto;z-index:60;background:var(--plum);color:var(--cream);padding:16px 20px;border-radius:24px;display:flex;gap:14px;align-items:center;flex-wrap:wrap;font-size:var(--t1)}
+.cookie p{margin:0;flex:1 1 260px}
+.cookie a{color:var(--butter)}
+.cookie .b{display:flex;gap:8px}
+.cookie .b a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid #fbf3ea66;border-radius:999px;color:var(--cream);text-decoration:none;font-weight:500}
+.cookie .b a:first-child{background:var(--cream);color:var(--plum)}
+#cookie-off:target~.cookie{display:none}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* первый экран ≤ 100svh */
+.hero{padding-top:clamp(84px,11svh,190px);padding-bottom:clamp(24px,6svh,120px)}
+.hero h1{font-size:var(--t6);margin:clamp(12px,2.4svh,26px) 0 clamp(14px,3svh,48px)}
+.hero .lead{margin-bottom:clamp(16px,3svh,38px);font-size:var(--t2)}
+.plt{margin-top:clamp(4px,1.6svh,28px)}
+.b1{top:clamp(76px,9svh,150px);width:clamp(240px,min(38vw,62svh),560px)}
+@media(max-width:860px){
+  .hero{padding-top:84px;padding-bottom:28px}
+  .hero h1{font-size:var(--t6);margin:12px 0 14px;max-width:none}
+  .hero .lead{font-size:var(--t2);line-height:1.5;margin-bottom:18px}
+  .hero .plt,.hero .acts .btn:nth-child(2),.sticker{display:none}
+  .b1{opacity:.4}
+}
+
+@media(max-width:600px){:root{--t2:16px}}
+@media(max-width:900px){:root{--t6:min(46px,6.4svh)}}
+</style>
+</head>
+<body>
+<span id="cookie-off"></span>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" data-field="site_name">Дарья <i>Светлова</i></a>
+    <nav class="menu" aria-label="Разделы"><a href="#help">Узнаёшь себя?</a><a href="#about">Обо мне</a><a href="#how">Как проходит</a><a href="#price">Цены</a></nav>
+    <a class="btn btn--p btn--s" href="#contact" data-field="header_cta">Написать</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="blob b1" role="img" aria-label="Место для портрета">
+    <!-- <img src="" alt=""> фото клиента, круг -->
+    <svg viewBox="0 0 400 400" aria-hidden="true"><g fill="none" stroke="#fbf3ea" stroke-opacity=".4" stroke-dasharray="2 8" stroke-width="2"><circle cx="200" cy="200" r="150"/><circle cx="200" cy="200" r="110"/><circle cx="200" cy="200" r="70"/></g></svg>
+  </div>
+  <div class="blob b2" aria-hidden="true"></div>
+  <div class="wrap">
+    <span class="kick" data-field="hero_eyebrow">Психолог онлайн · консультации для взрослых</span>
+    <h1 data-field="hero_title">Здесь можно <em>выдохнуть</em> и разобраться, что с тобой происходит</h1>
+    <p class="lead" data-field="hero_lead">Меня зовут Дарья. Помогаю с тревогой, отношениями и ощущением, что жизнь идёт мимо. Встречаемся онлайн в удобное для тебя время.</p>
+    <div class="acts"><a class="btn btn--p" href="#contact" data-field="hero_cta_main">Написать в Telegram</a><a class="btn" href="#price" data-field="hero_cta_second">Сколько стоит</a></div>
+    <div class="plt" data-repeat="platforms"><span>Ещё я здесь:</span><a href="#" data-field="platform">b17.ru</a><a href="#">Профи.ру</a></div>
+  </div>
+  <div class="sticker"><div><b>0 ₽</b>знакомство<br>15 минут</div></div>
+</section>
+
+<section class="sec help" id="help">
+  <div class="wrap">
+    <span class="kick">Узнаёшь себя?</span>
+    <h2 data-field="help_title">С этим <em>приходят</em> чаще всего</h2>
+    <p class="flow" data-repeat="help_items">
+      <span data-field="help_phrase">Я всё время устаю, хотя ничего особенного не делаю</span><i>·</i>
+      <span>Мне трудно сказать «нет», даже когда очень хочется</span><i>·</i>
+      <span>Я переживаю из-за того, что ещё не случилось</span><i>·</i>
+      <span>Мы ссоримся из-за одного и того же</span><i>·</i>
+      <span>Я не понимаю, чего хочу</span><i>·</i>
+      <span>После расставания всё как в тумане</span><i>·</i>
+      <span>Мне кажется, я недостаточно хороша</span>
+    </p>
+    <p class="after" data-field="help_note">Если нашёл или нашла себя хотя бы в одной фразе, этого достаточно, чтобы написать мне. Если не уверен или не уверена, тоже пиши, разберёмся вместе.</p>
+  </div>
+</section>
+
+<section class="sec app" id="approach">
+  <div class="wrap">
+    <div><span class="kick">Подход</span><h2 data-field="approach_title">Без давления, <em>в твоём темпе</em></h2></div>
+    <div class="t">
+      <p class="big" data-field="approach_lead">Я работаю в гуманистическом подходе: для меня важно, что чувствуешь ты, а не то, что «положено» чувствовать.</p>
+      <p data-field="approach_text">На встречах мы разбираем твои ситуации, замечаем, где ты себя не слышишь, и пробуем новые способы быть с собой и другими. Иногда это разговор, иногда пауза, иногда смех.</p>
+      <ul data-repeat="principles">
+        <li><b data-field="principle_title">Ты решаешь, о чём говорить</b><span data-field="principle_text">Я не торопляю и не оцениваю.</span></li>
+        <li><b>Опора на твои чувства</b><span>Они подсказывают, что для тебя важно.</span></li>
+        <li><b>Честно и бережно</b><span>Говорю прямо, но не давлю.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec about" id="about">
+  <div class="wrap">
+    <figure data-alt-field="about_photo_alt">
+      <div class="photo" role="img" aria-label="Место для фото">
+        <!-- <img src="" alt=""> фото клиента 4:5 -->
+        <svg viewBox="0 0 320 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#fbf3ea" stroke-opacity=".55" stroke-width="2"><circle cx="160" cy="190" r="70" stroke-dasharray="2 9"/><circle cx="160" cy="190" r="115" stroke-dasharray="2 9"/></g><text x="160" y="212" text-anchor="middle" font-family="Cormorant Garamond,Georgia,serif" font-style="italic" font-size="78" fill="#fbf3ea">Даша</text></svg>
+      </div>
+      <figcaption>Фото клиента, 4:5</figcaption>
+    </figure>
+    <div>
+      <span class="kick">Обо мне</span>
+      <h2 data-field="about_title">Привет, <em>я Даша</em></h2>
+      <p class="voice" data-field="about_quote">Я не буду учить тебя жить. Я буду рядом, пока ты сама разбираешься, как тебе правда хочется.</p>
+      <p data-field="about_text">Я психолог-консультант, работаю шесть лет. Пришла в профессию после собственной долгой терапии: поняла, как сильно помогает, когда тебя слушают без оценки. Сейчас консультирую взрослых от 22 до 45 лет.</p>
+      <ul class="facts" data-repeat="facts"><li data-field="fact">6 лет практики</li><li>онлайн, 50 минут</li><li>гуманистический подход</li><li>общаемся на «ты»</li></ul>
+      <div class="edu">
+        <h3>Образование</h3>
+        <div data-repeat="education">
+          <div class="r"><b>2021</b><div data-field="edu_title">Гуманистическая психология, программа переподготовки<small data-field="edu_org">Институт гуманистической психологии</small></div></div>
+          <div class="r"><b>2019</b><div>Психологическое консультирование<small>Центр психологического образования</small></div></div>
+        </div>
+        <details><summary>Показать все</summary>
+          <div class="r"><b>2023</b><div>Работа с тревогой: практические навыки<small>Школа практической психологии</small></div></div>
+          <div class="r"><b>2015</b><div>Психология, бакалавриат<small>Государственный университет</small></div></div>
+        </details>
+        <p class="sup" data-field="supervision">Регулярно хожу на супервизию и в личную терапию.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec pro" id="how">
+  <div class="wrap">
+    <span class="kick">Как проходит работа</span>
+    <h2 data-field="pro_title">Четыре шага, <em>ничего страшного</em></h2>
+    <ol class="steps" data-repeat="steps">
+      <li><b data-field="step_title">Пишешь мне</b><span data-field="step_text">Пара строк о том, что тебя беспокоит. Не нужно подробно.</span></li>
+      <li><b>Знакомимся</b><span>15 минут бесплатно: ты рассказываешь, я объясняю, как это устроено.</span></li>
+      <li><b>Встречаемся</b><span>50 минут онлайн, раз в неделю. Ты говоришь о том, что важно сейчас.</span></li>
+      <li><b>Смотрим вместе</b><span>Через несколько встреч обсуждаем, что поменялось и что дальше.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec fp" id="price">
+  <div class="wrap">
+    <span class="kick">Формат и цены</span>
+    <h2 data-field="fp_title">Онлайн, <em>50 минут</em></h2>
+    <p class="sub" data-field="fp_lead">Встречи по видеосвязи в любом удобном мессенджере. Достаточно тихого места и наушников.</p>
+    <ul class="menu-l" data-repeat="prices">
+      <li><h3 data-field="price_name">Знакомство</h3><span class="dots"></span><span class="sum" data-field="price_value">0 ₽</span><p data-field="price_note">15 минут, чтобы понять, подходим ли мы друг другу</p></li>
+      <li><h3>Консультация</h3><span class="dots"></span><span class="sum">4 200 ₽</span><p>50 минут, онлайн</p></li>
+      <li><h3>Тариф «Четыре встречи»</h3><span class="dots"></span><span class="sum">15 000 ₽</span><p>Четыре консультации вместо 16 800 ₽, оплата вперёд</p></li>
+      <li><h3>Для двоих</h3><span class="dots"></span><span class="sum"><small>от</small>6 000 ₽</span><p>80 минут, пара или близкие люди</p></li>
+    </ul>
+    <div class="terms" data-repeat="terms"><b>Договорённости</b><ul><li data-field="term">Перенос не позднее чем за 24 часа, без потери встречи</li><li>Оплата переводом до встречи</li></ul></div>
+    <span class="upd" data-field="prices_date">Цены актуальны на 1 декабря</span>
+  </div>
+</section>
+
+<section class="sec cta" id="contact">
+  <div class="wrap">
+    <div class="card">
+      <div class="ph" role="img" aria-label="Место для фото">ДС</div>
+      <div>
+        <span class="kick">Контакты</span>
+        <h2 data-field="cta_title">Напиши мне, <em>не откладывай</em></h2>
+        <p data-field="cta_text">Расскажи пару строк, что тебя привело. Отвечу в течение дня, и мы договоримся о знакомстве.</p>
+        <div class="acts" data-repeat="channels"><a class="btn btn--p" href="#" data-field="channel">Telegram</a><a class="btn" href="#">WhatsApp</a><a class="btn" href="#">Max</a></div>
+        <p class="meta" data-field="hours">Пн–Сб, 11:00–20:00 · daria@example.ru</p>
+        <div class="plt"><span>Или здесь:</span><a href="#">b17.ru</a><a href="#">Профи.ру</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b data-field="owner">Самозанятая Светлова Дарья Андреевна</b><p>ИНН 000000000000</p></div>
+    <div><b>Документы</b><p><a href="#">Политика обработки данных</a></p><p><a href="#">Cookie</a></p></div>
+    <div><b>Важно</b><p data-field="disclaimer">Консультации не являются медицинской услугой и не заменяют экстренную помощь. В остром кризисе звони 112.</p></div>
+    <p class="demo">Демо-страница сайта-визитки Mini. Персонаж, тексты, реквизиты и организации вымышлены. Сайт сделан в <a href="#">Mini</a>.</p>
+  </div>
+</footer>
+
+<aside class="cookie" aria-label="Cookie"><p>Сайт использует cookie для аналитики. Подробнее в <a href="#">политике</a>.</p><div class="b"><a href="#cookie-off">Принять</a><a href="#cookie-off">Отклонить</a></div></aside>
+</body>
+</html>

@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Формат слева, прайс справа (FP-1) — референс</title>
+<style>
+:root{
+  --font:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --c-bg:#ffffff;
+  --c-surface:#f2f2f2;
+  --c-ph:#dcdcdc;
+  --c-border:#c4c4c4;
+  --c-border-strong:#8a8a8a;
+  --c-text:#1c1c1c;
+  --c-muted:#575757;
+  --c-accent:#2c5a85;
+  --c-on-accent:#ffffff;
+  --c-focus:#b35c00;
+  --radius:4px;
+  --s-1:4px;--s-2:8px;--s-3:16px;--s-4:24px;--s-5:40px;--s-6:64px;
+  --gutter:32px;
+  --container:1120px;
+  --tap:44px;
+  --fs-body:17px;--fs-small:14px;--fs-h3:19px;--fs-h2:38px;--fs-h1:52px;
+  --lh-tight:1.2;
+}
+@media (max-width:767px){
+  :root{--gutter:16px;--s-6:40px;--s-5:32px;--fs-body:16px;--fs-h3:17px;--fs-h2:28px;--fs-h1:30px}
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--font);font-size:var(--fs-body);line-height:1.5;color:var(--c-text);background:var(--c-bg);overflow-wrap:break-word}
+h1,h2,h3,p,ul,ol,figure{margin:0}
+ul,ol{padding:0;list-style:none}
+a{color:var(--c-accent)}
+a:focus-visible,summary:focus-visible,.btn:focus-visible{outline:3px solid var(--c-focus);outline-offset:2px}
+.wrap{max-width:var(--container);margin:0 auto;padding:0 var(--gutter)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:var(--tap);padding:0 var(--s-4);border:2px solid var(--c-accent);border-radius:var(--radius);font:inherit;font-weight:600;line-height:1.2;text-align:center;text-decoration:none;color:var(--c-accent);background:transparent}
+.btn--primary{background:var(--c-accent);color:var(--c-on-accent)}
+.ph{display:flex;align-items:center;justify-content:center;width:100%;aspect-ratio:var(--ratio,3/4);background:var(--c-ph);border:1px dashed var(--c-border-strong);border-radius:var(--radius);color:var(--c-muted);font-size:var(--fs-small);text-align:center}
+.link-row{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s-1) var(--s-3);font-size:var(--fs-small);color:var(--c-muted)}
+.link-row a{display:inline-flex;align-items:center;min-height:var(--tap)}
+
+/* --- референс-обвязка (не часть блока) --- */
+.ref-nav{display:flex;flex-wrap:wrap;gap:var(--s-2) var(--s-3);align-items:center;padding:var(--s-2) var(--gutter);background:var(--c-surface);border-bottom:1px solid var(--c-border);font-size:var(--fs-small)}
+.ref-nav a{display:inline-flex;align-items:center;min-height:var(--tap)}
+.ref-nav strong{margin-right:var(--s-3)}
+.ref-label{padding:var(--s-2) var(--gutter);background:var(--c-surface);border-top:1px solid var(--c-border);border-bottom:1px solid var(--c-border);font-size:var(--fs-small);color:var(--c-muted)}
+.state{margin-bottom:var(--s-5)}
+.ref-states:has(.state:target) .state:not(:target){display:none}
+body:has(.state:target) .ref-nav,body:has(.state:target) .ref-label{display:none}
+
+/* --- TOP: общая часть (шапка) --- */
+.blk-top__bar{display:flex;align-items:center;justify-content:space-between;gap:var(--s-3) var(--s-4);padding:var(--s-3) 0;border-bottom:1px solid var(--c-border)}
+.blk-top__brand{display:flex;flex-direction:column;min-width:0;flex:1 1 200px}
+.blk-top__name{font-weight:700;font-size:var(--fs-h3);line-height:var(--lh-tight)}
+.blk-top__role{color:var(--c-muted);font-size:var(--fs-small)}
+.blk-top__menu{flex:0 0 auto}
+.blk-top__menu ul{display:flex;flex-wrap:nowrap;justify-content:flex-end;align-items:center;gap:var(--s-1) var(--s-2)}
+.blk-top__menu li{white-space:nowrap}
+.blk-top__menu li a:not(.btn){display:inline-flex;align-items:center;min-height:var(--tap);padding:0 var(--s-2);color:var(--c-text);text-decoration:none}
+.blk-top__menu li a:not(.btn):hover{text-decoration:underline}
+.blk-top__menu summary{display:none}
+.blk-top__menu::details-content{content-visibility:visible}
+.blk-top__hero h1{font-size:var(--fs-h1);line-height:var(--lh-tight);font-weight:700}
+.blk-top__sub{margin-top:var(--s-3);color:var(--c-muted);font-size:var(--fs-body)}
+.blk-top__actions{display:flex;flex-wrap:wrap;gap:var(--s-2) var(--s-3);margin-top:var(--s-4)}
+.blk-top__facts{display:flex;flex-wrap:wrap;gap:var(--s-2);margin-top:var(--s-4)}
+.blk-top__facts li{padding:var(--s-1) var(--s-3);border:1px solid var(--c-border);border-radius:var(--radius);font-size:var(--fs-small)}
+.blk-top__plt{margin-top:var(--s-3)}
+@media (max-width:767px){
+  .blk-top__bar{flex-wrap:wrap}
+  .blk-top__menu summary{display:flex;align-items:center;min-height:var(--tap);padding:0 var(--s-3);border:1px solid var(--c-border-strong);border-radius:var(--radius);cursor:pointer;list-style:none;margin-left:auto;width:fit-content}
+  .blk-top__menu summary::-webkit-details-marker{display:none}
+  .blk-top__menu::details-content{content-visibility:hidden}
+  .blk-top__menu[open]::details-content{content-visibility:visible}
+  .blk-top__menu[open]{flex:1 0 100%}
+  .blk-top__menu ul{flex-direction:column;align-items:stretch;padding-top:var(--s-2)}
+  .blk-top__menu li a:not(.btn){width:100%;border-bottom:1px solid var(--c-border)}
+  .blk-top__menu li .btn{width:100%;margin-top:var(--s-2)}
+  .blk-top__actions .btn{width:100%}
+}
+
+.blk-fp{padding:var(--s-6) 0}
+.blk-fp h2{font-size:var(--fs-h2);line-height:var(--lh-tight)}
+.blk-fp h3{font-size:var(--fs-h3);line-height:var(--lh-tight)}
+.blk-fp__params dt{color:var(--c-muted);font-size:var(--fs-small)}
+.blk-fp__params dd{margin:0}
+.blk-fp__prow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:var(--s-3);padding:var(--s-3) 0;border-bottom:1px solid var(--c-border)}
+.blk-fp__prow:first-child{border-top:1px solid var(--c-border)}
+.blk-fp__price{font-weight:700;white-space:nowrap}
+.blk-fp__dur{color:var(--c-muted);white-space:nowrap}
+.blk-fp__inc{color:var(--c-muted);font-size:var(--fs-small)}
+.blk-fp__cond{margin-top:var(--s-4);padding-top:var(--s-3);border-top:1px solid var(--c-border)}
+.blk-fp__cond li{padding:var(--s-1) 0;font-size:var(--fs-small);color:var(--c-muted)}
+.blk-fp__tariffs{margin-top:var(--s-3)}
+.blk-fp__tariffs h3{font-size:var(--fs-small);color:var(--c-muted);font-weight:600;margin-bottom:var(--s-1)}
+.blk-fp__tariffs li{display:flex;justify-content:space-between;gap:var(--s-3);padding:var(--s-2) 0;border-bottom:1px solid var(--c-border);font-size:var(--fs-small)}
+.blk-fp__date{margin-top:var(--s-3);font-size:var(--fs-small);color:var(--c-muted)}
+.blk-fp__more summary{display:flex;align-items:center;min-height:var(--tap);color:var(--c-accent);font-weight:600;cursor:pointer}
+@media (max-width:767px){
+  .blk-fp__prow{grid-template-columns:1fr;gap:var(--s-1)}
+}
+
+.blk-fp--v1 .blk-fp__cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:var(--s-6);margin-top:var(--s-5);align-items:start}
+.blk-fp--v1 .blk-fp__cond{border-top:0;padding-top:0}
+.blk-fp--v1 .blk-fp__card{padding:var(--s-4);border:1px solid var(--c-border-strong);border-radius:var(--radius)}
+.blk-fp--v1 .blk-fp__items li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:var(--s-1) var(--s-3);padding:var(--s-3) 0;border-bottom:1px solid var(--c-border)}
+.blk-fp--v1 .blk-fp__items li:first-child{padding-top:0}
+.blk-fp--v1 .blk-fp__items .blk-fp__inc{grid-column:1}
+.blk-fp--v1 .blk-fp__items .blk-fp__price{grid-row:1;grid-column:2;text-align:right}
+.blk-fp--v1 .blk-fp__items .blk-fp__dur{grid-column:1}
+@media (max-width:767px){
+  .blk-fp--v1 .blk-fp__cols{grid-template-columns:1fr;gap:var(--s-5)}
+  .blk-fp--v1 .blk-fp__card{padding:var(--s-3)}
+}
+</style>
+</head>
+<body>
+<nav class="ref-nav" aria-label="Состояния референса"><strong>Формат слева, прайс справа <span style="font-weight:400;color:var(--c-muted)">(FP-1)</span></strong><a href="#typ">Типичное</a><a href="#min">Минимум</a><a href="#max">Максимум по лимитам</a><span>Фото-режим: нет</span></nav>
+<main class="ref-states">
+<article class="state" id="typ"><p class="ref-label"><strong>Формат слева, прайс справа</strong> (FP-1) · Типичное · 4 параметра, 3 позиции, 2 условия</p><section class="blk-fp blk-fp--v1"><div class="wrap"><h2 data-field="fp_title">Формат и цены</h2>
+<div class="blk-fp__cols"><dl class="blk-fp__params"><div class="blk-fp__prow" data-repeat="format_param"><dt data-field="format_param_name">Формат</dt><dd data-field="format_param_value">Очно в Казани и онлайн</dd></div><div class="blk-fp__prow" data-repeat="format_param"><dt data-field="format_param_name">Место</dt><dd data-field="format_param_value">Кабинет в центре Казани, адрес сообщу при записи</dd></div><div class="blk-fp__prow" data-repeat="format_param"><dt data-field="format_param_name">Длительность</dt><dd data-field="format_param_value">50 минут, для пар — 80 минут</dd></div><div class="blk-fp__prow" data-repeat="format_param"><dt data-field="format_param_name">Частота</dt><dd data-field="format_param_value">Обычно раз в неделю, по договорённости</dd></div></dl><div class="blk-fp__card"><ul class="blk-fp__items"><li data-repeat="price_item"><h3 data-field="item_name">Индивидуальная консультация, онлайн</h3><span class="blk-fp__dur" data-field="item_duration">50 минут</span><p class="blk-fp__inc" data-field="item_includes">Видеосвязь, перенос времени по договорённости</p><span class="blk-fp__price"><span data-field="item_price">4 000 ₽</span></span></li><li data-repeat="price_item"><h3 data-field="item_name">Индивидуальная консультация, очно</h3><span class="blk-fp__dur" data-field="item_duration">50 минут</span><p class="blk-fp__inc" data-field="item_includes">Встреча в кабинете в центре Казани</p><span class="blk-fp__price"><span data-field="item_price">4 500 ₽</span></span></li><li data-repeat="price_item"><h3 data-field="item_name">Первая встреча-знакомство</h3><span class="blk-fp__dur" data-field="item_duration">30 минут</span><p class="blk-fp__inc" data-field="item_includes">Обсуждаем ваш запрос и формат дальнейшей работы</p><span class="blk-fp__price"><span data-field="item_price">2 000 ₽</span></span></li></ul><ul class="blk-fp__cond"><li data-field="cond_cancel">Перенос или отмена — не позднее чем за 24 часа до встречи.</li><li data-field="cond_intro">Перед началом работы можно бесплатно созвониться на 15 минут.</li></ul></div></div></div></section></article>
+<article class="state" id="min"><p class="ref-label"><strong>Формат слева, прайс справа</strong> (FP-1) · Минимум · 3 параметра, 2 позиции, без условий</p><section class="blk-fp blk-fp--v1"><div class="wrap"><h2 data-field="fp_title">Формат и цены</h2>
+<div class="blk-fp__cols"><dl class="blk-fp__params"><div class="blk-fp__prow" data-repeat="format_param"><dt data-field="format_param_name">Формат</dt><dd data-field="format_param_value">Очно в Казани и онлайн</dd></div><div class="blk-fp__prow" data-repeat="format_param"><dt data-field="format_param_name">Место</dt><dd data-field="format_param_value">Кабинет в центре Казани, адрес сообщу при записи</dd></div><div class="blk-fp__prow" data-repeat="format_param"><dt data-field="format_param_name">Длительность</dt><dd data-field="format_param_value">50 минут, для пар — 80 минут</dd></div></dl><div class="blk-fp__card"><ul class="blk-fp__items"><li data-repeat="price_item"><h3 data-field="item_name">Индивидуальная консультация, онлайн</h3><span class="blk-fp__dur" data-field="item_duration">50 минут</span><p class="blk-fp__inc" data-field="item_includes">Видеосвязь, перенос времени по договорённости</p><span class="blk-fp__price"><span data-field="item_price">4 000 ₽</span></span></li><li data-repeat="price_item"><h3 data-field="item_name">Индивидуальная консультация, очно</h3><span class="blk-fp__dur" data-field="item_duration">50 минут</span><p class="blk-fp__inc" data-field="item_includes">Встреча в кабинете в центре Казани</p><span class="blk-fp__price"><span data-field="item_price">4 500 ₽</span></span></li></ul></div></div></div></section></article>
+<article class="state" id="max"><p class="ref-label"><strong>Формат слева, прайс справа</strong> (FP-1) · Максимум по лимитам · 6 параметров, 4 позиции, 3 условия, 3 тарифа, дата</p><section class="blk-fp blk-fp--v1"><div class="wrap"><h2 data-field="fp_title">Формат и цены</h2>
+<div class="blk-fp__cols"><dl class="blk-fp__params"><div class="blk-fp__prow" data-repeat="format_param"><dt data-field="format_param_name">Формат</dt><dd data-field="format_param_value">Очно в Казани и онлайн</dd></div><div class="blk-fp__prow" data-repeat="format_param"><dt data-field="format_param_name">Место</dt><dd data-field="format_param_value">Кабинет в центре Казани, адрес сообщу при записи</dd></div><div class="blk-fp__prow" data-repeat="format_param"><dt data-field="format_param_name">Длительность</dt><dd data-field="format_param_value">50 минут, для пар — 80 минут</dd></div><div class="blk-fp__prow" data-repeat="format_param"><dt data-field="format_param_name">Частота</dt><dd data-field="format_param_value">Обычно раз в неделю, по договорённости</dd></div><div class="blk-fp__prow" data-repeat="format_param"><dt data-field="format_param_name">Язык</dt><dd data-field="format_param_value">Русский, английский</dd></div><div class="blk-fp__prow" data-repeat="format_param"><dt data-field="format_param_name">Запись</dt><dd data-field="format_param_value">Через мессенджер, отвечаю в течение дня</dd></div></dl><div class="blk-fp__card"><ul class="blk-fp__items"><li data-repeat="price_item"><h3 data-field="item_name">Индивидуальная консультация, онлайн</h3><span class="blk-fp__dur" data-field="item_duration">50 минут</span><p class="blk-fp__inc" data-field="item_includes">Видеосвязь, перенос времени по договорённости</p><span class="blk-fp__price"><span data-field="item_price">4 000 ₽</span></span></li><li data-repeat="price_item"><h3 data-field="item_name">Индивидуальная консультация, очно</h3><span class="blk-fp__dur" data-field="item_duration">50 минут</span><p class="blk-fp__inc" data-field="item_includes">Встреча в кабинете в центре Казани</p><span class="blk-fp__price"><span data-field="item_price">4 500 ₽</span></span></li><li data-repeat="price_item"><h3 data-field="item_name">Первая встреча-знакомство</h3><span class="blk-fp__dur" data-field="item_duration">30 минут</span><p class="blk-fp__inc" data-field="item_includes">Обсуждаем ваш запрос и формат дальнейшей работы</p><span class="blk-fp__price"><span data-field="item_price">2 000 ₽</span></span></li><li data-repeat="price_item"><h3 data-field="item_name">Консультация для пар</h3><span class="blk-fp__dur" data-field="item_duration">80 минут</span><p class="blk-fp__inc" data-field="item_includes">Совместная встреча, онлайн или очно</p><span class="blk-fp__price"><span data-field="item_price_from">от </span><span data-field="item_price">6 500 ₽</span></span></li></ul><ul class="blk-fp__cond"><li data-field="cond_intro">Перед началом работы можно бесплатно созвониться на 15 минут и обсудить запрос.</li><li data-field="cond_cancel">Перенос или отмена — не позднее чем за 24 часа до встречи, иначе она оплачивается.</li><li data-field="cond_prepay">Предоплата 50% при записи, остаток оплачивается в день встречи.</li></ul><div class="blk-fp__tariffs"><h3>Тарифы</h3><ul><li data-repeat="tariff"><span data-field="tariff_meetings">5 встреч</span><span class="blk-fp__price" data-field="tariff_price">19 000 ₽</span></li><li data-repeat="tariff"><span data-field="tariff_meetings">10 встреч</span><span class="blk-fp__price" data-field="tariff_price">36 000 ₽</span></li><li data-repeat="tariff"><span data-field="tariff_meetings">20 встреч</span><span class="blk-fp__price" data-field="tariff_price">68 000 ₽</span></li></ul></div><p class="blk-fp__date" data-field="price_date">Цены актуальны на декабрь 2026 года</p></div></div></div></section></article>
+</main>
+</body>
+</html>

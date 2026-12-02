@@ -1,0 +1,858 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Мира Вельд — психолог для пар</title>
+<meta name="description" content="Мира Вельд — психолог, работающий с парами. Онлайн и очно. Помогаю двоим снова слышать друг друга — без обвинений и без побед.">
+<meta name="theme-color" content="#FBF4EA">
+<meta name="color-scheme" content="light">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400..700&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{
+  --cream:#FBF4EA;--sand:#F2E6D6;--card:#FFFCF7;--line:#E4D5C2;
+  --navy:#1E2D3D;--navy2:#27394D;--navy3:#16222E;
+  --ink:#1E2D3D;--ink2:#3B4957;
+  --terra:#BE5636;--terra-d:#9C3F22;--terra-l:#F0A184;--sage:#5F7A6A;
+  --serif:'Literata',Georgia,serif;--sans:'Onest',system-ui,sans-serif;
+  --gut:clamp(20px,5vw,56px);--r:20px;--ease:cubic-bezier(.22,.8,.24,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:400 clamp(17px,.25vw + 16.2px,19px)/1.65 var(--sans);color:var(--ink);background:var(--cream);overflow-x:hidden}
+a{color:inherit}
+button,input{font:inherit;color:inherit}
+img,svg{max-width:100%}
+:focus-visible{outline:3px solid var(--terra);outline-offset:3px;border-radius:6px}
+em{font-style:italic}
+p{text-wrap:pretty}
+
+.wrap{width:min(1200px,calc(100% - 2*var(--gut)));margin-inline:auto}
+.g{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:clamp(16px,2.4vw,32px);row-gap:clamp(32px,5vw,56px)}
+.g>*{min-width:0}
+section{padding-block:clamp(64px,9vw,120px)}
+.band-sand{background:var(--sand)}
+.band-navy{background:var(--navy);color:var(--cream)}
+
+/* шапка */
+header{position:fixed;inset:0 0 auto 0;z-index:40;transition:background .3s,box-shadow .3s}
+header.sc{background:var(--cream);box-shadow:0 1px 0 var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:18px;transition:padding .3s}
+header.sc .wrap{padding-block:12px}
+.logo{text-decoration:none;font:500 15px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;white-space:nowrap}
+.logo i{font-style:normal;color:var(--terra);margin-inline:.35em}
+nav{display:flex;gap:clamp(14px,2.2vw,34px);font-size:16px;font-weight:500}
+nav a{text-decoration:none;padding:6px 0;border-bottom:2px solid transparent;transition:border-color .25s}
+nav a:hover{border-color:var(--terra)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6em;padding:15px 28px;border-radius:999px;background:var(--terra);color:#fff;text-decoration:none;font:600 17px/1.2 var(--sans);border:2px solid var(--terra);cursor:pointer;transition:background .25s,color .25s,border-color .25s}
+.btn:hover{background:var(--terra-d);border-color:var(--terra-d)}
+.btn.line{background:transparent;color:var(--navy);border-color:var(--navy)}
+.btn.line:hover{background:var(--navy);color:var(--cream)}
+header .btn{padding:11px 22px;font-size:16px}
+
+/* типографика */
+.num{display:block;font:italic 500 20px var(--serif);color:var(--terra-d);margin-bottom:12px}
+.band-navy .num{color:var(--terra-l)}
+h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spacing:-.02em;color:var(--navy);overflow-wrap:break-word;text-wrap:balance}
+.band-navy h2,.band-navy h3{color:var(--cream)}
+h2{font-size:clamp(2.1rem,4.6vw,3.8rem);line-height:1.08}
+h2 em{font-weight:400}
+.lead{font-size:clamp(1.1rem,1.4vw,1.3rem);color:var(--ink2);max-width:36ch;margin-top:20px}
+.band-navy .lead{color:#DAD5C9}
+.rule{display:block;width:44px;height:2px;background:var(--terra);margin:28px 0}
+.rv{--d:0ms}
+.js .rv{opacity:0;transform:translateY(14px);transition:opacity .8s var(--ease) var(--d),transform .8s var(--ease) var(--d)}
+.js .rv.in{opacity:1;transform:none}
+
+/* hero */
+.hero{padding-top:clamp(120px,15vh,170px);padding-bottom:clamp(56px,8vw,100px)}
+.hero .g{align-items:center}
+.hero-t{grid-column:1/8}
+.kick{font:500 15px var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--ink2);margin-bottom:28px}
+h1{font-size:clamp(2.4rem,5.4vw,4.7rem);line-height:1.06;letter-spacing:-.03em}
+h1 em{font-weight:400}
+h1 .dot{color:var(--terra)}
+.w{display:inline-block;opacity:0;transform:translateY(.4em);animation:wi .9s var(--ease) forwards;animation-delay:calc(var(--i)*70ms + 200ms)}
+@keyframes wi{to{opacity:1;transform:none}}
+.hero-t .lead{max-width:34ch}
+.row{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
+.meta{list-style:none;display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:36px;font-size:17px;color:var(--ink2)}
+.meta li{display:flex;align-items:center;gap:10px}
+.meta li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--terra)}
+.hero-art{grid-column:8/13}
+.art-frame{border-radius:var(--r);overflow:hidden;aspect-ratio:4/5;background:var(--sand)}
+.art{display:block;width:100%;height:100%}
+.sun{animation:rise 2.6s var(--ease) both}
+@keyframes rise{from{transform:translateY(210px)}to{transform:none}}
+.refl{animation:fade 1.6s ease 1.8s both}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.wl{animation:drift 8s ease-in-out infinite alternate}
+.wl.b{animation-duration:11s;animation-delay:-3s}
+.wl.c{animation-duration:9.5s;animation-delay:-6s}
+@keyframes drift{from{transform:translateX(-6px)}to{transform:translateX(6px)}}
+
+/* 01 ситуации */
+.chips{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.chip{padding:12px 24px;border-radius:999px;border:2px solid var(--navy);background:transparent;font:500 17px/1.2 var(--sans);cursor:pointer;transition:background .25s,color .25s,border-color .25s}
+.chip:hover{background:rgba(30,45,61,.08)}
+.chip[aria-pressed=true]{background:var(--terra);border-color:var(--terra);color:#fff}
+.panel{margin-top:28px;background:var(--card);border:1px solid var(--line);border-top:4px solid var(--terra);border-radius:var(--r);padding:clamp(24px,4vw,52px);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,64px)}
+.panel h3{font-size:clamp(1.7rem,3vw,2.5rem);line-height:1.15}
+.panel h4{font:600 17px var(--sans);color:var(--terra-d);margin-bottom:6px}
+.panel p{margin-bottom:26px;max-width:54ch}
+.panel .link{display:inline-block;font-weight:600;text-decoration:none;color:var(--terra-d);border-bottom:2px solid var(--terra)}
+.panel .link:hover{color:var(--navy);border-color:var(--navy)}
+.swap h3,.swap .cap,.swap .rt{animation:fadein .5s ease both}
+.swap .cap{animation-delay:.06s}.swap .rt{animation-delay:.1s}
+.pair{display:block;width:min(260px,100%);margin-top:28px;overflow:visible}
+.pair circle{transition:transform .9s var(--ease),fill-opacity .6s,stroke-opacity .6s,stroke-dasharray .6s}
+.pair .ca{fill:#D9825F}
+.pair .cb{fill:#2A4A63;fill-opacity:.92;mix-blend-mode:multiply;stroke:#2A4A63;stroke-width:3;stroke-opacity:0;stroke-linecap:round}
+.pair[data-m="0"] .ca{animation:clA 3.4s ease-in-out infinite}
+.pair[data-m="0"] .cb{animation:clB 3.4s ease-in-out infinite}
+@keyframes clA{0%,100%{transform:translateX(-12px)}50%{transform:translateX(-32px)}}
+@keyframes clB{0%,100%{transform:translateX(12px)}50%{transform:translateX(32px)}}
+.pair[data-m="1"] .ca{transform:translateX(-78px)}.pair[data-m="1"] .cb{transform:translateX(78px)}
+.pair[data-m="2"] .ca{transform:translateX(-26px)}.pair[data-m="2"] .cb{transform:translateX(26px);fill-opacity:0;stroke-opacity:1;stroke-dasharray:7 8}
+.pair[data-m="3"] .ca{transform:translateX(-40px)}.pair[data-m="3"] .cb{transform:translateX(40px)}
+.pair[data-m="4"] .ca{transform:translateX(-30px)}.pair[data-m="4"] .cb{transform:translateX(30px);fill-opacity:.14;stroke-opacity:.7;stroke-dasharray:1 8}
+.cap{margin-top:14px;color:var(--ink2);font-size:17px}
+@keyframes fadein{from{opacity:0}to{opacity:1}}
+
+/* 02 обо мне */
+.about-t{grid-column:1/7;align-self:center}
+.about-t p{margin-top:20px;max-width:52ch}
+.about-art{grid-column:8/13;align-self:center}
+.stats{list-style:none;display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:clamp(20px,4vw,48px);margin-top:36px;padding-top:26px;border-top:1px solid #CDB9A0}
+.stats b{display:block;font:500 clamp(2.6rem,4.2vw,3.6rem)/1 var(--serif);color:var(--terra)}
+.stats span{display:block;margin-top:8px;color:var(--ink2);font-size:16px;line-height:1.35}
+.creds{list-style:none;margin-top:28px;display:grid;gap:10px}
+.creds li{display:flex;gap:12px;align-items:flex-start}
+.creds li::before{content:"";flex:none;width:22px;height:22px;margin-top:3px;border-radius:50%;background:var(--terra) url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'><path d='M6.2 11.4l3.2 3.2 6.4-6.8' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/></svg>") center/100% no-repeat}
+.aA,.aB,.we{transform-box:view-box}
+.rv.in .aA{animation:comeA 1.9s var(--ease) both}
+.rv.in .aB{animation:comeB 1.9s var(--ease) both}
+@keyframes comeA{from{transform:translateX(-52px)}to{transform:none}}
+@keyframes comeB{from{transform:translateX(52px)}to{transform:none}}
+.js .we{opacity:0}
+.rv.in .we{animation:fadein 1s ease 1.5s both}
+.tiles{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.4vw,32px)}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:clamp(24px,3vw,36px)}
+.tile .ic{width:52px;height:52px;border-radius:50%;background:#F6DDD1;display:grid;place-items:center;margin-bottom:20px}
+.tile svg{width:28px;height:28px;fill:none;stroke:var(--terra-d);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.tile h3{font-size:1.55rem;margin-bottom:8px}
+.tile p{color:var(--ink2)}
+
+/* 03 первая встреча */
+.meet-h{max-width:20ch}
+.tl{position:relative;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin-top:52px;--p:0}
+.tl-line{position:absolute;left:10%;right:10%;top:29px;height:3px;border-radius:2px;background:rgba(251,244,234,.22)}
+.tl-line i{display:block;height:100%;width:calc(var(--p)*100%);background:var(--terra-l);border-radius:2px;transition:width .7s var(--ease)}
+.tl-n{position:relative;display:flex;flex-direction:column;align-items:center;gap:16px;padding:0 6px;background:none;border:0;cursor:pointer;color:#C9C4B8;font:500 17px/1.3 var(--sans);text-align:center;transition:color .3s}
+.tl-n .dot{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:var(--navy);border:2px solid rgba(251,244,234,.45);font:500 1.15rem var(--serif);color:var(--cream);transition:background .3s,border-color .3s,color .3s}
+.tl-n:hover .dot{border-color:var(--cream);background:var(--navy2)}
+.tl-n.done .dot{border-color:var(--terra-l);color:var(--terra-l)}
+.tl-n[aria-selected=true] .dot{background:var(--terra-l);border-color:var(--terra-l);color:var(--navy);animation:pulse 2.6s ease-out infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(240,161,132,.55)}70%,100%{box-shadow:0 0 0 var(--pr,18px) rgba(240,161,132,0)}}
+.tl-n .nm{max-width:15ch;min-height:2.6em}
+.tl-n[aria-selected=true]{color:var(--cream)}
+.tl-n[aria-selected=true] .nm{font-weight:600}
+.step .dur{margin:10px 0 0;color:var(--terra-l);font-weight:600;font-size:17px}
+.stn{display:flex;align-items:center;flex-wrap:wrap;gap:14px;margin-top:30px}
+.stn span{color:#C9C4B8;font-size:16px}
+.sb{padding:11px 22px;border-radius:999px;border:2px solid var(--cream);background:transparent;color:var(--cream);font:600 16px var(--sans);cursor:pointer;transition:background .25s,color .25s,opacity .25s}
+.sb:hover:not(:disabled){background:var(--cream);color:var(--navy)}
+.sb:disabled{opacity:.35;cursor:default}
+.step{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,64px);align-items:center;margin-top:24px;background:var(--navy2);border:1px solid rgba(251,244,234,.14);border-radius:var(--r);padding:clamp(24px,4vw,56px)}
+.step .min{font:500 clamp(5rem,12vw,9.5rem)/.85 var(--serif);letter-spacing:-.04em;color:var(--terra-l)}
+.step .min sup{font-size:.35em;vertical-align:top}
+.step h3{font-size:clamp(1.7rem,2.8vw,2.4rem);margin-top:16px;line-height:1.15}
+.step p{color:#E8E2D6;margin-bottom:24px}
+.step small{display:block;font:600 17px var(--sans);color:var(--terra-l);margin-bottom:10px}
+.not{display:flex;flex-wrap:wrap;gap:10px;list-style:none}
+.not li{font-size:17px;padding:8px 18px;border-radius:999px;border:1.5px dashed rgba(251,244,234,.6);text-decoration:line-through;text-decoration-color:var(--terra-l);text-decoration-thickness:2px}
+
+/* 04 вопросы */
+.faq-l{grid-column:1/5}
+.faq-r{grid-column:6/13}
+.q{border-top:1.5px solid var(--navy)}
+.q:last-child{border-bottom:1.5px solid var(--navy)}
+.q>button{width:100%;display:flex;align-items:center;gap:20px;padding:24px 0;background:none;border:0;cursor:pointer;text-align:left;font:500 clamp(1.25rem,2vw,1.6rem)/1.25 var(--serif);color:var(--navy);transition:color .25s}
+.q>button:hover{color:var(--terra-d)}
+.q>button i{margin-left:auto;flex:none;width:38px;height:38px;border-radius:50%;border:1.5px solid var(--navy);position:relative;transition:transform .5s var(--ease),background .25s,border-color .25s}
+.q>button i::before,.q>button i::after{content:"";position:absolute;left:50%;top:50%;width:14px;height:2px;background:var(--navy);transform:translate(-50%,-50%);transition:background .25s}
+.q>button i::after{transform:translate(-50%,-50%) rotate(90deg)}
+.q.open>button i{transform:rotate(135deg);background:var(--terra);border-color:var(--terra)}
+.q.open>button i::before,.q.open>button i::after{background:#fff}
+.ans{display:grid;grid-template-rows:0fr;transition:grid-template-rows .6s var(--ease)}
+.q.open .ans{grid-template-rows:1fr}
+.ans>div{overflow:hidden}
+.ans p{padding:0 58px 28px 0;max-width:58ch;color:var(--ink2)}
+.ans p span{opacity:0;transition:opacity .6s}
+.q.open .ans p span{opacity:1;transition-delay:calc(var(--i)*240ms + 150ms)}
+
+/* 05 вопрос на двоих */
+.duo{margin-top:32px;align-items:center}
+.duo-l{grid-column:1/9}
+.duo-r{grid-column:9/13;text-align:center}
+.deck{position:relative;isolation:isolate;padding-bottom:30px}
+.deck::before,.deck::after{content:"";position:absolute;z-index:-1;background:var(--card);border:1px solid var(--line);border-radius:var(--r)}
+.deck::before{left:16px;right:16px;top:14px;bottom:15px}
+.deck::after{left:32px;right:32px;top:28px;bottom:0}
+.qcard{position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:28px;min-height:clamp(250px,26vw,300px);padding:clamp(26px,4vw,48px);background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:0 10px 30px rgba(30,45,61,.08)}
+.qtag{display:inline-flex;align-items:center;gap:10px;font:600 17px var(--sans)}
+.qtag i{width:12px;height:12px;border-radius:50%;background:var(--terra);transition:background .4s}
+.qtag b{font-weight:600;transition:color .4s}
+.qcard p{font:500 clamp(1.7rem,3vw,2.5rem)/1.2 var(--serif);color:var(--navy);transition:opacity .22s,transform .22s var(--ease),filter .2s}
+.qcard p.out{opacity:0;transform:translateY(8px)}
+.qcard.roll p{filter:blur(1.5px);opacity:.7}
+.duo-l .row{margin-top:20px}
+.btn svg{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.dnote{margin-top:16px;color:var(--ink2);font-size:17px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.timer{position:relative;width:min(180px,50vw);aspect-ratio:1;margin-inline:auto}
+.timer svg{width:100%;height:100%}
+.trk{fill:none;stroke:rgba(30,45,61,.14);stroke-width:5}
+.prg{fill:none;stroke:var(--terra);stroke-width:7;stroke-linecap:round;transition:stroke .5s,stroke-dashoffset .25s linear}
+.timer.done .prg{stroke:var(--sage)}
+.tt{position:absolute;inset:0;display:grid;place-content:center;gap:2px}
+.tt b{font:500 clamp(2.2rem,4vw,2.9rem)/1 var(--serif);color:var(--navy);font-variant-numeric:tabular-nums}
+.tt small{font-size:16px;color:var(--ink2);max-width:11ch;margin-inline:auto;line-height:1.25}
+.duo-r .btn{margin-top:22px}
+.tnote{margin:16px auto 0;color:var(--ink2);font-size:17px;max-width:24ch}
+
+/* 06 стоимость */
+.fmt-h{grid-column:1/8}
+.fmt-t{grid-column:8/13;align-self:end}
+.fmt{display:inline-flex;border:2px solid var(--navy);border-radius:999px;padding:4px;margin-bottom:16px}
+.fmt button{background:none;border:0;padding:10px 26px;border-radius:999px;cursor:pointer;font-weight:500;transition:background .25s,color .25s}
+.fmt button[aria-pressed=true]{background:var(--navy);color:var(--cream)}
+.fmt-t p{color:var(--ink2);min-height:5.4em}
+.prices{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.4vw,32px)}
+.price{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:clamp(24px,3vw,40px);display:flex;flex-direction:column}
+.price small{font:600 17px var(--sans);color:var(--terra-d)}
+.price h3{font-size:1.7rem;margin:8px 0 18px}
+.price b{display:block;font:500 clamp(2.5rem,4vw,3.3rem)/1 var(--serif);color:var(--navy)}
+.price p{color:var(--ink2);margin-top:16px;margin-bottom:28px}
+.price .btn{margin-top:auto;align-self:flex-start}
+.pnote{grid-column:1/-1;color:var(--ink2);font-size:17px}
+
+/* 07 контакт */
+.c-h{grid-column:1/6}
+.c-h h2{font-size:clamp(2.4rem,5vw,4.2rem);line-height:1.06}
+.cnt{list-style:none;margin-top:28px;display:grid;gap:10px}
+.cnt li{display:flex;gap:12px;align-items:center;color:#E8E2D6}
+.cnt li::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--terra-l)}
+.direct{margin-top:24px;color:#DAD5C9;font-size:17px}
+.cform{grid-column:6/13;display:grid;gap:26px;background:var(--cream);color:var(--navy);border-radius:var(--r);padding:clamp(24px,3.4vw,44px)}
+.cform .fl{display:block;font:600 17px/1.3 var(--sans);letter-spacing:0;color:var(--navy);margin-bottom:12px}
+.cform .fl span{display:block;margin:3px 0 0;font-weight:400;font-size:16px;color:var(--ink2)}
+.opts{display:flex;flex-wrap:wrap;gap:10px}
+.cform .chip{font:500 16px/1.25 var(--sans);padding:10px 18px;text-align:left}
+.more{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.more summary{display:flex;align-items:center;gap:12px;padding:14px 0;cursor:pointer;list-style:none;font:600 17px var(--sans);color:var(--terra-d)}
+.more summary::-webkit-details-marker{display:none}
+.more summary::before{content:"+";display:grid;place-items:center;flex:none;width:26px;height:26px;border-radius:50%;border:1.5px solid var(--terra-d);font-size:18px;line-height:1}
+.more[open] summary::before{content:"\2013"}
+.more .fg{padding-bottom:22px}
+.cform textarea,.cform input[type=text]{width:100%;padding:12px 14px;border:1.5px solid #6F7A86;border-radius:14px;background:#fff;font:400 17px/1.5 var(--sans);color:var(--navy)}
+.cform textarea{resize:vertical;min-height:100px}
+.cform textarea:focus,.cform input[type=text]:focus{border-color:var(--terra)}
+.cform ::placeholder{color:#5E6A76;opacity:1}
+.msg{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--sand);border:1.5px dashed #B9A68C;border-radius:14px;padding:18px 20px;font-size:17px;line-height:1.6}
+.acts{display:flex;flex-wrap:wrap;align-items:center;gap:12px 14px}
+.acts .or{color:var(--ink2);font-size:16px}
+.ch2{display:flex;flex-wrap:wrap;gap:10px}
+.btn.sm{padding:11px 20px;font-size:16px}
+#cs{font-size:17px;color:#2F5B45;min-height:1.5em;font-weight:500;margin:-10px 0 0}
+.dnote2{color:var(--ink2);font-size:16px;margin:-10px 0 0}
+
+footer{background:var(--navy3);color:#D2CDC0;padding:48px 0 110px;font-size:16px}
+footer .g{row-gap:28px}
+footer .f1{grid-column:1/5}footer .f2{grid-column:5/8}footer .f3{grid-column:8/13}
+footer b{display:block;font:500 1.4rem var(--serif);color:var(--cream);margin-bottom:8px}
+
+.sticky{position:fixed;left:50%;bottom:18px;z-index:45;transform:translate(-50%,130px);transition:transform .6s var(--ease);box-shadow:0 10px 28px rgba(30,45,61,.28)}
+.sticky.on{transform:translate(-50%,0)}
+
+@media(max-width:900px){
+  nav{display:none}
+  .g>*{grid-column:1/-1!important}
+  .hero-art{max-width:440px;margin-inline:auto}
+  .panel,.step{grid-template-columns:minmax(0,1fr)}
+  .tiles,.prices{grid-template-columns:minmax(0,1fr)}
+  .ans p{padding-right:0}
+  .fmt-t p{min-height:0}
+  .logo{letter-spacing:.16em;font-size:14px}
+}
+@media(max-width:700px){
+  .tl{margin-top:36px}
+  .tl-line{top:23px}
+  .tl-n .dot{width:48px;height:48px;font-size:1.05rem}
+  .tl-n .nm{display:none}
+  .tl-n{padding:0;--pr:9px}
+  .stn{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .stn span{grid-column:1/-1;order:-1}
+  .sb{text-align:center}
+}
+</style>
+</head>
+<body>
+
+<header id="hd">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Мира Вельд — на главную">Мира<i>/</i>Вельд</a>
+    <nav aria-label="Разделы">
+      <a href="#situations">Ситуации</a>
+      <a href="#about">Обо мне</a>
+      <a href="#meeting">Первая встреча</a>
+      <a href="#faq">Вопросы</a>
+      <a href="#price">Стоимость</a>
+    </nav>
+    <a class="btn" href="#contact">Записаться</a>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap g">
+    <div class="hero-t">
+      <p class="kick">Психолог · работа с парами</p>
+      <h1 id="h1">Вам не нужно решать всё сегодня. <em>Достаточно начать разговор</em><span class="dot">.</span></h1>
+      <span class="rule" aria-hidden="true"></span>
+      <p class="lead" style="margin-top:0">Помогаю двоим снова слышать друг друга&nbsp;— без обвинений и без побед.</p>
+      <div class="row">
+        <a class="btn" href="#contact">Записаться на знакомство</a>
+        <a class="btn line" href="#situations">Что у нас происходит?</a>
+      </div>
+      <ul class="meta">
+        <li>онлайн и очно</li>
+        <li>встреча — 80 минут</li>
+        <li>есть окна в декабре</li>
+      </ul>
+    </div>
+    <div class="hero-art">
+      <div class="art-frame">
+        <svg class="art" viewBox="0 0 480 600" role="img" aria-label="Солнце над двумя мысами и спокойным морем">
+          <defs>
+            <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EAD3BB"/><stop offset="1" stop-color="#F8E8D6"/></linearGradient>
+            <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2D4B62"/><stop offset="1" stop-color="#1A2B3B"/></linearGradient>
+            <filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 .12 0 0 0 0 .1 0 0 0 0 .08 0 0 0 .5 0"/></filter>
+            <clipPath id="above"><rect width="480" height="404"/></clipPath>
+          </defs>
+          <rect width="480" height="600" fill="url(#sky)"/>
+          <g clip-path="url(#above)"><g class="sun"><circle cx="306" cy="226" r="122" fill="#E39A78" opacity=".22"/><circle cx="306" cy="226" r="84" fill="#C85F3E"/></g></g>
+          <path d="M120 404C170 378 226 368 290 378C350 387 420 380 480 392V404Z" fill="#8EA3AF" opacity=".5"/>
+          <path d="M0 296C40 282 76 238 122 224C152 215 172 238 196 262C226 292 262 318 290 372C298 388 304 396 310 404H0Z" fill="#1E3446"/>
+          <path d="M122 224C152 215 172 238 196 262C226 292 262 318 290 372C268 352 238 345 214 328C184 307 152 280 136 250C130 240 126 232 122 224Z" fill="#C45B3A"/>
+          <path d="M0 336C58 326 112 340 172 362C222 380 270 394 312 404H0Z" fill="#2C4A60"/>
+          <path d="M480 340C454 330 430 322 402 334C376 345 362 372 346 394L340 404H480Z" fill="#26425A"/>
+          <rect y="404" width="480" height="196" fill="url(#sea)"/>
+          <g fill="none" stroke-linecap="round">
+            <g stroke="#E39A78" stroke-width="4" class="refl"><path class="wl" d="M246 422H366"/><path class="wl b" d="M260 440H352"/><path class="wl c" d="M274 458H338"/><path class="wl" d="M288 476H324"/></g>
+            <g stroke="#FBF4EA" stroke-width="2.5" opacity=".3">
+              <path class="wl b" d="M30 430H150"/><path class="wl c" d="M390 428H460"/><path class="wl" d="M60 462H200"/><path class="wl b" d="M380 452H470"/>
+              <path class="wl c" d="M20 500H130"/><path class="wl" d="M200 510H330"/><path class="wl b" d="M350 500H450"/><path class="wl c" d="M90 548H260"/><path class="wl" d="M300 560H440"/><path class="wl b" d="M30 580H120"/>
+            </g>
+          </g>
+          <rect width="480" height="600" filter="url(#grain)" opacity=".3" style="mix-blend-mode:multiply"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="situations" class="band-sand">
+  <div class="wrap">
+    <div class="rv">
+      <span class="num">01</span>
+      <h2>Что у вас <em>сейчас?</em></h2>
+      <p class="lead">Выберите то, что ближе. Точного совпадения не нужно.</p>
+      <div class="chips" id="chips" role="group" aria-label="Ситуация"></div>
+    </div>
+    <div class="panel rv" id="panel" aria-live="polite">
+      <div>
+        <h3 id="s-t"></h3>
+        <svg class="pair" id="pair" data-m="0" viewBox="0 0 260 120" aria-hidden="true"><circle class="ca" cx="130" cy="60" r="40"/><circle class="cb" cx="130" cy="60" r="40"/></svg>
+        <p class="cap" id="s-c"></p>
+      </div>
+      <div class="rt">
+        <div><h4>Как это бывает</h4><p id="s-a"></p></div>
+        <div><h4>Что мы делаем на встречах</h4><p id="s-b"></p></div>
+        <a class="link" href="#contact">Написать об этом →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap g">
+    <div class="about-t rv">
+      <span class="num">02</span>
+      <h2>Я не на стороне одного. <em>Я на стороне пары.</em></h2>
+      <p>Меня зовут Мира Вельд. Я семейный психолог и последние девять лет работаю только с парами: теми, кто ссорится, молчит, восстанавливает доверие или решает, быть&nbsp;ли&nbsp;вместе.</p>
+      <p>Работаю в подходе, где за ссорой ищут не виноватого, а потребность: «будь рядом», «услышь меня», «мне страшно потерять тебя».</p>
+      <ul class="stats">
+        <li><b>9</b><span>лет работы<br>с парами</span></li>
+        <li><b>400+</b><span>пар<br>на встречах</span></li>
+        <li><b>80′</b><span>длится одна<br>встреча</span></li>
+      </ul>
+      <ul class="creds">
+        <li>Высшее психологическое образование</li>
+        <li>Переподготовка по семейной терапии</li>
+        <li>Регулярная супервизия и личная терапия</li>
+      </ul>
+    </div>
+    <figure class="about-art rv" style="--d:120ms">
+      <div class="art-frame">
+        <svg class="art" viewBox="0 0 480 600" role="img" aria-label="Две арки, которые вместе образуют общее пространство">
+          <defs><filter id="grain2" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="7"/><feColorMatrix values="0 0 0 0 .12 0 0 0 0 .1 0 0 0 0 .08 0 0 0 .5 0"/></filter></defs>
+          <rect width="480" height="600" fill="#EAD7C0"/>
+          <circle cx="112" cy="116" r="38" fill="#C96A48"/>
+          <defs><clipPath id="clipA"><path d="M70 600V300a110 110 0 0 1 220 0V600Z"/></clipPath></defs>
+          <g class="aA"><path d="M70 600V300a110 110 0 0 1 220 0V600Z" fill="#C45B3A"/></g>
+          <g class="aB"><path d="M190 600V350a110 110 0 0 1 220 0V600Z" fill="#2A4A63"/><path d="M190 600V350a110 110 0 0 1 220 0V600Z" fill="#F6DFCB" clip-path="url(#clipA)"/></g>
+          <text class="we" x="240" y="540" text-anchor="middle" font-family="Literata,Georgia,serif" font-style="italic" font-size="40" fill="#1E2D3D">мы</text>
+          <rect width="480" height="600" filter="url(#grain2)" opacity=".3" style="mix-blend-mode:multiply"/>
+        </svg>
+      </div>
+    </figure>
+    <div class="tiles">
+      <article class="tile rv"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="12" r="5.5"/><circle cx="15" cy="12" r="5.5"/></svg></div><h3>Без виноватых</h3><p>Я не выясняю, кто начал. Смотрю на то, что происходит между вами.</p></article>
+      <article class="tile rv" style="--d:100ms"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3 2"/></svg></div><h3>Ваш темп</h3><p>О трудном говорим тогда, когда вы готовы. Не раньше.</p></article>
+      <article class="tile rv" style="--d:200ms"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18c0-5 4-9 9-9s9 4 9 9"/><path d="M8 18c0-2.5 1.8-4.5 4-4.5s4 2 4 4.5"/></svg></div><h3>Одна команда</h3><p>Я не союзник одного из вас. Я за то, чтобы вам обоим стало лучше.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="meeting" class="band-navy">
+  <div class="wrap">
+    <div class="rv">
+      <span class="num">03</span>
+      <h2 class="meet-h">Первая встреча — <em>по минутам</em></h2>
+      <p class="lead">Нажмите на любой этап: это 80 минут, которые вас ждут. Неизвестность пугает сильнее всего остального.</p>
+    </div>
+    <div class="tl rv" id="tline" role="tablist" aria-label="Этапы первой встречи"><div class="tl-line" aria-hidden="true"><i></i></div></div>
+    <div class="step rv" id="step" role="tabpanel" aria-live="polite">
+      <div><div class="min" id="st-m">0<sup>′</sup></div><h3 id="st-t"></h3><p class="dur" id="st-d"></p></div>
+      <div><p id="st-p"></p><small>Вам не нужно</small><ul class="not" id="st-n"></ul>
+        <div class="stn"><button class="sb" id="prev" type="button">← Назад</button><span id="cnt"></span><button class="sb" id="next" type="button">Дальше →</button></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap g">
+    <div class="faq-l rv">
+      <span class="num">04</span>
+      <h2>Вопросы, которые <em>неловко</em> задать</h2>
+    </div>
+    <div class="faq-r rv" style="--d:120ms" id="faq-list">
+      <div class="q"><button aria-expanded="false">Вы будете на чьей-то стороне?<i></i></button><div class="ans"><div><p>Нет. Мой клиент — ваша пара, а не один из вас. Я не ищу виноватого. Если разговор превращается в суд, я остановлю его — бережно, но твёрдо.</p></div></div></div>
+      <div class="q"><button aria-expanded="false">Один из нас не хочет идти<i></i></button><div class="ans"><div><p>Не уговаривайте через силу. Сомнения в начале — обычное дело. Можно прийти на одно знакомство без обязательств и посмотреть, как это устроено. Решение остаётся за каждым.</p></div></div></div>
+      <div class="q"><button aria-expanded="false">Нам уже поздно?<i></i></button><div class="ans"><div><p>Заранее этого не знает никто. Честно скажу, что вижу, после первой встречи — без обещаний и без приговоров. Обратиться уже было усилием.</p></div></div></div>
+      <div class="q"><button aria-expanded="false">Придётся рассказывать всё сразу?<i></i></button><div class="ans"><div><p>Нет. Темп задаёте вы. Есть темы, к которым мы подойдём через несколько встреч, и это нормально.</p></div></div></div>
+      <div class="q"><button aria-expanded="false">Это конфиденциально?<i></i></button><div class="ans"><div><p>Да. Всё, что звучит на встречах, остаётся между нами тремя. Исключения предусмотрены законом и касаются угрозы жизни и безопасности. О них я рассказываю заранее.</p></div></div></div>
+      <div class="q"><button aria-expanded="false">Если в паре есть насилие?<i></i></button><div class="ans"><div><p>Тогда парная работа — не тот формат, и я скажу об этом прямо. Напишите мне: помогу найти безопасный путь и подходящего специалиста.</p></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="duo" class="band-sand">
+  <div class="wrap">
+    <div class="rv">
+      <span class="num">05</span>
+      <h2>Один вопрос <em>на двоих</em></h2>
+      <p class="lead">Выберите тему, вытяните вопрос и ответьте друг другу. Хватит и пары вопросов.</p>
+    </div>
+    <div class="chips rv" id="qchips" role="group" aria-label="Тема вопросов"></div>
+    <div class="duo g rv">
+      <div class="duo-l">
+        <div class="deck"><div class="qcard" id="qcard"><span class="qtag"><i id="qdot"></i><b id="qk"></b></span><p id="qt"></p></div></div>
+        <p class="sr" id="qsr" aria-live="polite"></p>
+        <div class="row">
+          <button class="btn" id="qnext" type="button">Следующий вопрос</button>
+          <button class="btn line" id="qrand" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3.5"/><circle cx="9" cy="9" r="1" fill="currentColor"/><circle cx="12" cy="12" r="1" fill="currentColor"/><circle cx="15" cy="15" r="1" fill="currentColor"/></svg>Случайный вопрос</button>
+        </div>
+        <p class="dnote">Ничего не сохраняется и никуда не отправляется.</p>
+      </div>
+      <div class="duo-r">
+        <div class="timer" id="timer" role="timer" aria-label="Таймер на полторы минуты">
+          <svg viewBox="0 0 140 140" aria-hidden="true"><circle class="trk" cx="70" cy="70" r="60"/><circle class="prg" id="ring" cx="70" cy="70" r="60" transform="rotate(-90 70 70)"/></svg>
+          <div class="tt"><b id="tn">1:30</b><small id="tcap">на пару вопросов</small></div>
+        </div>
+        <button class="btn line" id="tgo" type="button">Запустить</button>
+        <p class="tnote">Полторы минуты — это быстро. Здесь не нужно успевать.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="price">
+  <div class="wrap g">
+    <div class="fmt-h rv">
+      <span class="num">06</span>
+      <h2>Формат и <em>стоимость</em></h2>
+    </div>
+    <div class="fmt-t rv" style="--d:120ms">
+      <div class="fmt" role="group" aria-label="Формат встреч">
+        <button type="button" data-f="online" aria-pressed="true">Онлайн</button>
+        <button type="button" data-f="offline" aria-pressed="false">Очно</button>
+      </div>
+      <p id="fmt-p"></p>
+    </div>
+    <div class="prices">
+      <article class="price rv"><small>15 минут</small><h3>Знакомство</h3><b>0 ₽</b><p>Короткий созвон: вы рассказываете, с чем пришли, я — как устроена работа. Без обязательств.</p><a class="btn" href="#contact">Записаться на знакомство</a></article>
+      <article class="price rv" style="--d:100ms"><small>80 минут</small><h3>Первая встреча</h3><b>6 500 ₽</b><p>Подробный разговор и первое понимание того, что происходит между вами.</p><a class="btn line" href="#contact">Записаться</a></article>
+      <article class="price rv" style="--d:200ms"><small>4 встречи</small><h3>«Ясность»</h3><b>24 000 ₽</b><p>Для тех, кто решает, быть ли вместе. Без давления в любую сторону.</p><a class="btn line" href="#contact">Записаться</a></article>
+      <p class="pnote">Стоимость одинакова онлайн и очно. Отмена без оплаты — за 24 часа до встречи.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="band-navy">
+  <div class="wrap g">
+    <div class="c-h rv">
+      <span class="num">07</span>
+      <h2>Соберите <em>первое сообщение</em></h2>
+      <p class="lead">Отметьте то, что про вас. Всё необязательно: заполняйте только то, что хочется. Получится готовый текст — его можно скопировать или сразу отправить мне.</p>
+      <ul class="cnt">
+        <li>Отвечаю в течение дня</li>
+        <li>Писать можно вдвоём или одному</li>
+        <li>Это не запись и не обязательство</li>
+      </ul>
+      <p class="direct">Или напрямую: @mira_veld · mira@veld-psy.example</p>
+    </div>
+    <div class="cform rv" id="cf" style="--d:120ms">
+      <div class="fg"><h3 class="fl" id="l-who">Кто пишет</h3><div class="opts" id="o-who" role="group" aria-labelledby="l-who"></div></div>
+      <div class="fg"><h3 class="fl" id="l-iss">Что сейчас происходит<span>можно выбрать несколько</span></h3><div class="opts" id="o-iss" role="group" aria-labelledby="l-iss"></div></div>
+      <div class="fg"><h3 class="fl" id="l-fmt">Какой формат удобнее</h3><div class="opts" id="o-fmt" role="group" aria-labelledby="l-fmt"></div></div>
+      <details class="more">
+        <summary>Добавить подробности</summary>
+        <div class="fg"><h3 class="fl" id="l-long">Как давно вы вместе</h3><div class="opts" id="o-long" role="group" aria-labelledby="l-long"></div></div>
+        <div class="fg"><h3 class="fl" id="l-time">Удобное время<span>можно выбрать несколько</span></h3><div class="opts" id="o-time" role="group" aria-labelledby="l-time"></div></div>
+      </details>
+      <div class="fg"><label class="fl" for="own">Своими словами<span>необязательно</span></label><textarea id="own" maxlength="400" rows="3" placeholder="Например: последние месяцы почти не разговариваем, хотим понять, с чего начать"></textarea></div>
+      <div class="fg"><label class="fl" for="nm">Как к вам обращаться<span>необязательно</span></label><input type="text" id="nm" maxlength="60" autocomplete="off" placeholder="Например: Анна и Игорь"></div>
+      <div class="fg"><h3 class="fl" id="l-prev">Ваше сообщение для Миры</h3><div class="msg" id="msg" aria-labelledby="l-prev"></div></div>
+      <div class="acts">
+        <button class="btn" id="cpy" type="button">Скопировать сообщение</button>
+        <span class="or">или отправить сразу:</span>
+        <div class="ch2">
+          <button class="btn line sm" id="stg" type="button">Telegram</button>
+          <button class="btn line sm" id="swa" type="button">WhatsApp</button>
+          <button class="btn line sm" id="sml" type="button">Почта</button>
+        </div>
+      </div>
+      <p id="cs" role="status"></p>
+      <p class="dnote2">Сообщение собирается здесь, в вашем браузере, и никуда не уходит, пока вы сами не отправите его.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap g">
+    <div class="f1"><b>Мира Вельд</b>Психолог, семейный консультант.<br>Работа с парами онлайн и очно.</div>
+    <div class="f2">Telegram: @mira_veld<br>Почта: mira@veld-psy.example<br>Отвечаю в течение дня</div>
+    <div class="f3">Консультация не заменяет медицинскую помощь. Если вам или близкому человеку угрожает опасность, позвоните в экстренную службу своей страны.</div>
+  </div>
+</footer>
+
+<a class="btn sticky" id="stk" href="#contact">Написать Мире</a>
+
+<script>
+(()=>{
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+
+function split(node,c){
+  [...node.childNodes].forEach(n=>{
+    if(n.nodeType===3){
+      const f=document.createDocumentFragment();
+      n.textContent.split(/(\s+)/).forEach(t=>{
+        if(!t)return;
+        if(/^\s+$/.test(t)){f.append(' ');return}
+        const s=document.createElement('span');s.className='w';s.style.setProperty('--i',c.i++);s.textContent=t;f.append(s);
+      });
+      n.replaceWith(f);
+    }else if(n.nodeType===1)split(n,c);
+  });
+}
+split($('#h1'),{i:0});
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1,rootMargin:'0px 0px -5% 0px'});
+$$('.rv').forEach(el=>io.observe(el));
+
+const hd=$('#hd');
+addEventListener('scroll',()=>hd.classList.toggle('sc',scrollY>20),{passive:true});
+
+/* 01 ситуации */
+const sits=[
+ {n:'Ссоримся по кругу',t:'Одна и та же ссора, разные поводы',a:'После неё пусто и стыдно. Каждый уверен, что говорит по делу, а слышит только упрёк.',b:'Находим, что под ссорой: чаще не повод, а «услышь меня». Учимся останавливать круг до того, как он набрал скорость.'},
+ {n:'Молчим',t:'Тихо, вежливо и очень далеко',a:'Никто не виноват, никто не кричит. Но говорить стало не о чем, и это пугает сильнее ссор.',b:'Возвращаем разговор с маленьких и безопасных тем. Постепенно — к тому, о чём молчали.'},
+ {n:'После обмана или измены',t:'Доверие разбито, и всем тяжело',a:'Одному невыносимо ждать, другому — объяснять. Вопросы повторяются, ответы не успокаивают.',b:'Говорим о случившемся без допросов и приговоров. Вопрос «оставаться или нет» не торопим.'},
+ {n:'Решаем, быть ли вместе',t:'Сомнения у одного или у обоих',a:'Мысль «может, расстаться» возвращается, а сказать вслух страшно.',b:'Короткий формат «Ясность»: несколько встреч, на которых мы не уговариваем остаться и не подталкиваем уйти.'},
+ {n:'Не знаю, как назвать',t:'Что-то не так, но слов нет',a:'Нет громких событий — просто ощущение, что вы стали далеки. Это нормальное начало.',b:'На первой встрече подберём слова вместе. Этого достаточно, чтобы прийти.'}
+];
+const caps=['Близко, но кружим на месте.','Рядом физически, далеко по ощущению.','Круг есть, но в нём трещина.','Едва касаемся: что дальше — неясно.','Связь есть, но её трудно разглядеть.'];
+const chips=$('#chips'),panel=$('#panel');
+function show(i){
+  $$('.chip',chips).forEach((b,j)=>b.setAttribute('aria-pressed',j===i));
+  const s=sits[i];
+  $('#s-t').textContent=s.t;$('#s-a').textContent=s.a;$('#s-b').textContent=s.b;$('#s-c').textContent=caps[i];$('#pair').setAttribute('data-m',i);
+  panel.classList.remove('swap');void panel.offsetWidth;panel.classList.add('swap');
+}
+sits.forEach((s,i)=>{const b=document.createElement('button');b.type='button';b.className='chip';b.textContent=s.n;b.setAttribute('aria-pressed','false');b.addEventListener('click',()=>show(i));chips.append(b)});
+show(0);
+
+/* 03 первая встреча */
+const steps=[
+ {f:0,t:'Знакомство',p:'Рассказываю, как всё устроено, и отвечаю на вопросы. Ничего не нужно говорить «правильно».',n:['готовиться заранее','знать, с чего начать']},
+ {f:10,t:'Каждый — о своём',p:'По очереди вы рассказываете, как видите ситуацию. Пока говорит один, второй слушает — за этим слежу я.',n:['доказывать, что вы правы','говорить складно']},
+ {f:35,t:'Что между вами',p:'Я возвращаю вам то, что вижу: повторяющийся рисунок, в который вы оба втянуты. Часто это первое «ага».',n:['соглашаться со мной','выбирать виноватого']},
+ {f:60,t:'Что дальше',p:'Вместе решаем, нужен ли вам этот формат и как часто встречаться. Можно взять паузу и подумать.',n:['решать что-то сегодня','обещать, что продолжите']},
+ {f:75,t:'Выдох',p:'Короткий итог и, если захотите, одно маленькое задание на неделю.',n:['делать выводы за один вечер']}
+];
+const tl=$('#tline'),tabs=[];
+let cur=-1;
+function go(k){
+  if(k===cur)return;
+  const first=cur===-1;cur=k;const st=steps[k],end=steps[k+1]?steps[k+1].f:80;
+  tl.style.setProperty('--p',k/(steps.length-1));
+  tabs.forEach((b,i)=>{b.setAttribute('aria-selected',i===k);b.tabIndex=i===k?0:-1;b.classList.toggle('done',i<k)});
+  $('#step').setAttribute('aria-labelledby','tab'+k);
+  $('#st-m').firstChild.textContent=st.f;
+  $('#st-t').textContent=st.t;$('#st-d').textContent=(end-st.f)+' минут';$('#st-p').textContent=st.p;
+  $('#st-n').replaceChildren(...st.n.map(x=>{const li=document.createElement('li');li.textContent=x;return li}));
+  $('#prev').disabled=k===0;$('#next').disabled=k===steps.length-1;
+  $('#cnt').textContent='Этап '+(k+1)+' из '+steps.length;
+  if(!first)$('#step').animate([{opacity:.5},{opacity:1}],{duration:400,easing:'ease'});
+}
+steps.forEach((st,i)=>{
+  const b=document.createElement('button');b.type='button';b.className='tl-n';b.id='tab'+i;
+  b.setAttribute('role','tab');b.setAttribute('aria-controls','step');b.setAttribute('aria-label',st.f+' минута: '+st.t);
+  const d=document.createElement('span');d.className='dot';d.textContent=st.f+'′';
+  const n=document.createElement('span');n.className='nm';n.textContent=st.t;
+  b.append(d,n);b.addEventListener('click',()=>go(i));tl.append(b);tabs.push(b);
+});
+tl.addEventListener('keydown',e=>{
+  let t=null;
+  if(e.key==='ArrowRight')t=Math.min(steps.length-1,cur+1);
+  else if(e.key==='ArrowLeft')t=Math.max(0,cur-1);
+  else if(e.key==='Home')t=0;else if(e.key==='End')t=steps.length-1;
+  if(t!==null){e.preventDefault();go(t);tabs[t].focus()}
+});
+$('#prev').addEventListener('click',()=>go(cur-1));
+$('#next').addEventListener('click',()=>go(cur+1));
+go(0);
+
+/* 04 вопросы */
+$$('#faq .q').forEach(q=>{
+  const pEl=$('.ans p',q),parts=pEl.textContent.split(/(?<=[.!?…])\s+/);
+  pEl.replaceChildren(...parts.map((t,i)=>{const s=document.createElement('span');s.style.setProperty('--i',i);s.textContent=t+(i<parts.length-1?' ':'');return s}));
+  $('button',q).addEventListener('click',()=>{
+    const open=!q.classList.contains('open');
+    $$('#faq .q').forEach(o=>{o.classList.remove('open');$('button',o).setAttribute('aria-expanded','false')});
+    if(open){q.classList.add('open');$('button',q).setAttribute('aria-expanded','true')}
+  });
+});
+$('#faq .q button').click();
+
+/* 05 вопрос и таймер */
+const cats={
+ warm:{n:'Тёплые',c:'#9C3F22',q:[
+  'Какой момент последней недели вы хотели бы повторить?',
+  'За что вы благодарны партнёру, но давно не говорили об этом?',
+  'Когда вы в последний раз чувствовали, что вас по-настоящему поняли? Что для этого сделал другой?',
+  'Какая небольшая привычка партнёра делает ваш день лучше?',
+  'Какой маленький жест от другого сделал бы ваш день лучше?',
+  'Какое ваше общее воспоминание согревает вас до сих пор?',
+  'В какие моменты вы особенно гордитесь партнёром?']},
+ close:{n:'Близость',c:'#7A3F52',q:[
+  'Какие прикосновения вам сейчас приятнее всего — и каких не хватает?',
+  'Когда вы в последний раз чувствовали себя по-настоящему желанными?',
+  'Что помогает вам чувствовать близость, кроме секса?',
+  'О чём вам трудно говорить в близости — и что облегчило бы этот разговор?',
+  'Каким был бы идеальный вечер вдвоём прямо сейчас?',
+  'Чего вы хотели бы получать чаще: слов, прикосновений, внимания, времени?',
+  'Когда рядом с партнёром вам проще всего говорить откровенно?']},
+ play:{n:'Игривые',c:'#8A5A00',q:[
+  'Какая шутка или прозвище есть только у вас двоих — и откуда они взялись?',
+  'Если бы у вас был день без обязанностей, что бы вы придумали вдвоём?',
+  'Куда бы вы поехали вдвоём прямо завтра, не планируя ничего заранее?',
+  'В чём вы оба совершенно безнадёжны — и вам это нравится?',
+  'Какой фильм или песня — это «про вас»?',
+  'Чему вы хотели бы научиться вместе?',
+  'Если бы ваша пара была сериалом, как называлась бы нынешняя серия?']},
+ bold:{n:'Смелые',c:'#1E2D3D',q:[
+  'Что вы чаще всего хотите сказать в ссоре, но не говорите?',
+  'Чего вам сейчас не хватает — и о чём страшно попросить?',
+  'Что было самым трудным для вас лично в последние месяцы?',
+  'В чём вам не хватает понимания, хотя вы стараетесь объяснить?',
+  'Что вы больше всего боитесь потерять в ваших отношениях?',
+  'Что вы хотели бы, чтобы партнёр понял без слов?',
+  'О чём вы молчите, чтобы не расстраивать другого?']},
+ future:{n:'Будущее',c:'#3E5F4E',q:[
+  'Каким вы видите ваш обычный вторник через пять лет?',
+  'Что вы хотели бы сохранить в ваших отношениях любой ценой?',
+  'Какую одну привычку вы хотели бы завести вместе?',
+  'Чего вы ждёте от ближайшего года вдвоём?',
+  'О чём вы мечтаете, но пока не рассказывали?',
+  'Что вы хотели бы делать вместе чаще — и что мешает?',
+  'Каким партнёром вы хотите быть через десять лет?']}
+};
+const ck=Object.keys(cats),qt=$('#qt'),qcard=$('#qcard'),qchips=$('#qchips'),qsr=$('#qsr');
+let filt='all',curQ=null,queue=[],busy=false;
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const pool=f=>(f==='all'?ck:[f]).flatMap(k=>cats[k].q.map(t=>({t,k})));
+function draw1(){
+  if(!queue.length){queue=shuffle(pool(filt));if(curQ&&queue.length>1&&queue[queue.length-1].t===curQ.t)queue.unshift(queue.pop())}
+  return queue.pop();
+}
+function paint(q){curQ=q;qt.textContent=q.t;const k=$('#qk');k.textContent=cats[q.k].n;k.style.color=cats[q.k].c;$('#qdot').style.background=cats[q.k].c}
+function swap(q){
+  if(busy)return;busy=true;qt.classList.add('out');
+  setTimeout(()=>{paint(q);qsr.textContent=cats[q.k].n+': '+q.t;qt.classList.remove('out');busy=false},220);
+}
+function setFilt(f,show){
+  filt=f;queue=[];
+  $$('.chip',qchips).forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===f));
+  if(show)swap(draw1());
+}
+[['all','Любые'],...ck.map(k=>[k,cats[k].n])].forEach(([f,n])=>{
+  const b=document.createElement('button');b.type='button';b.className='chip';b.dataset.f=f;b.textContent=n;
+  b.setAttribute('aria-pressed',f==='all');b.addEventListener('click',()=>{if(!busy&&f!==filt)setFilt(f,true)});qchips.append(b);
+});
+$('#qnext').addEventListener('click',()=>swap(draw1()));
+$('#qrand').addEventListener('click',()=>{
+  if(busy)return;busy=true;setFilt('all',false);
+  const seq=shuffle(pool('all').filter(x=>!curQ||x.t!==curQ.t)).slice(0,6);let i=0;
+  qcard.classList.add('roll');
+  const stepf=()=>{
+    paint(seq[i]);i++;
+    if(i<seq.length)setTimeout(stepf,70+i*28);
+    else{qcard.classList.remove('roll');qsr.textContent=cats[curQ.k].n+': '+curQ.t;queue=[];busy=false}
+  };
+  stepf();
+});
+paint(draw1());
+
+const ring=$('#ring'),timer=$('#timer'),C=2*Math.PI*60,DUR=90;
+ring.style.strokeDasharray=C;
+let tState=0,tEnd=0,tIv=null;
+const fmt=x=>{x=Math.max(0,Math.ceil(x));return Math.floor(x/60)+':'+String(x%60).padStart(2,'0')};
+function tDraw(left){
+  ring.style.strokeDashoffset=C*(1-left/DUR);
+  $('#tn').textContent=fmt(left);
+  timer.classList.toggle('done',tState===2);
+  $('#tcap').textContent=tState===0?'на пару вопросов':tState===1?'идёт разговор':'время вышло';
+  $('#tgo').textContent=tState===0?'Запустить':tState===1?'Сначала':'Ещё раз';
+}
+$('#tgo').addEventListener('click',()=>{
+  clearInterval(tIv);
+  if(tState===1){tState=0;tDraw(DUR);return}
+  tState=1;tEnd=performance.now()+DUR*1000;
+  tIv=setInterval(()=>{
+    const left=(tEnd-performance.now())/1000;
+    if(left<=0){clearInterval(tIv);tState=2;tDraw(0)}else tDraw(left);
+  },200);
+  tDraw(DUR);
+});
+tDraw(DUR);
+
+/* 06 формат */
+const fm={online:'Видеосвязь: вы можете сидеть на одном диване и видеть меня вдвоём. Подходит, если живёте в разных городах или вам проще дома.',offline:'Тихий кабинет и два одинаковых кресла — чтобы никто не оказался «ближе ко мне». Чай и плед на случай, если трудно.'};
+const fp=$('#fmt-p');fp.textContent=fm.online;
+$$('.fmt button').forEach(b=>b.addEventListener('click',()=>{
+  $$('.fmt button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  fp.textContent=fm[b.dataset.f];
+  fp.animate([{opacity:0},{opacity:1}],{duration:400,easing:'ease'});
+}));
+
+/* 07 контакт: конструктор сообщения */
+const WHO=[['we','Мы вдвоём','Мы пишем вдвоём.'],['inf','Пишет один, второй в курсе','Пишет один из нас, второй в курсе.'],['alone','Пишет один, второй пока не знает','Пишет один из нас, второй пока не знает об обращении.']];
+const ISS=[['fight','Ссоримся по кругу','ссоры по кругу'],['quiet','Молчим, стали далеки','молчание и отдалённость'],['trust','Доверие после измены или обмана','разбитое доверие после измены или обмана'],['stay','Решаем, быть ли вместе','сомнения, быть ли вместе'],['close','Трудно с близостью','трудности с близостью'],['name','Не знаем, как назвать','сложно назвать, что именно не так']];
+const FMT=[['on','Онлайн','Удобнее онлайн.'],['off','Очно','Удобнее очно.'],['any','Пока не знаем','Формат пока не выбрали.']];
+const LONGS=[['a','Меньше года','меньше года'],['b','1–3 года','1–3 года'],['c','3–10 лет','3–10 лет'],['d','Больше 10 лет','больше 10 лет']];
+const TIMES=[['wd','Будни днём','будни днём'],['ev','Будни вечером','будни вечером'],['wk','Выходные','выходные']];
+const sel={who:null,fmt:null,long:null,iss:new Set(),time:new Set()};
+const own=$('#own'),nm=$('#nm'),msgEl=$('#msg'),cs=$('#cs');
+let msgText='',cpT=null;
+const txt=(list,id)=>list.find(x=>x[0]===id)[2];
+const many=(list,set)=>list.filter(x=>set.has(x[0])).map(x=>x[2]);
+function compose(){
+  const parts=['Здравствуйте, Мира!'];
+  const a=[];
+  if(sel.who)a.push(txt(WHO,sel.who));
+  if(sel.long)a.push('Мы вместе: '+txt(LONGS,sel.long)+'.');
+  if(a.length)parts.push(a.join(' '));
+  if(sel.iss.size)parts.push('Что сейчас происходит: '+many(ISS,sel.iss).join('; ')+'.');
+  const b=[];
+  if(sel.fmt)b.push(txt(FMT,sel.fmt));
+  if(sel.time.size)b.push('Удобное время: '+many(TIMES,sel.time).join(', ')+'.');
+  if(b.length)parts.push(b.join(' '));
+  const o=own.value.trim().replace(/\n{3,}/g,'\n\n').slice(0,400);
+  if(o)parts.push(o);
+  parts.push('Подскажите, пожалуйста, когда можно созвониться на знакомство. Спасибо!');
+  const n=nm.value.trim().slice(0,60);
+  if(n)parts.push('— '+n);
+  msgText=parts.join('\n\n');
+  msgEl.textContent=msgText;
+}
+function build(id,list,key,multi){
+  const box=$('#'+id);
+  list.forEach(([v,label])=>{
+    const b=document.createElement('button');b.type='button';b.className='chip';b.textContent=label;b.setAttribute('aria-pressed','false');
+    b.addEventListener('click',()=>{
+      if(multi){sel[key].has(v)?sel[key].delete(v):sel[key].add(v)}
+      else{sel[key]=sel[key]===v?null:v;$$('.chip',box).forEach(x=>x.setAttribute('aria-pressed','false'))}
+      b.setAttribute('aria-pressed',multi?sel[key].has(v):sel[key]===v);
+      compose();
+    });
+    box.append(b);
+  });
+}
+build('o-who',WHO,'who',false);build('o-iss',ISS,'iss',true);build('o-fmt',FMT,'fmt',false);
+build('o-long',LONGS,'long',false);build('o-time',TIMES,'time',true);
+own.addEventListener('input',compose);nm.addEventListener('input',compose);
+compose();
+
+async function copyText(t){
+  try{await navigator.clipboard.writeText(t);return true}catch(_){}
+  try{const a=document.createElement('textarea');a.value=t;a.setAttribute('readonly','');a.style.cssText='position:fixed;top:0;opacity:0';document.body.append(a);a.select();const ok=document.execCommand('copy');a.remove();return ok}catch(_){return false}
+}
+$('#cpy').addEventListener('click',async()=>{
+  const ok=await copyText(msgText),b=$('#cpy');
+  cs.textContent=ok?'Сообщение скопировано. Вставьте его в любой чат или письмо.':'Не удалось скопировать автоматически. Выделите текст в рамке и скопируйте вручную.';
+  if(ok){b.textContent='Скопировано ✓';clearTimeout(cpT);cpT=setTimeout(()=>{b.textContent='Скопировать сообщение'},2500)}
+});
+$('#stg').addEventListener('click',async()=>{
+  const pr=copyText(msgText);
+  window.open('https://t.me/mira_veld','_blank','noopener');
+  cs.textContent=(await pr)?'Сообщение скопировано. Вставьте его в чат Telegram.':'Открываю Telegram. Скопировать не удалось: выделите текст в рамке вручную.';
+});
+$('#swa').addEventListener('click',()=>{
+  window.open('https://wa.me/79000000000?text='+encodeURIComponent(msgText),'_blank','noopener');
+  cs.textContent='Открываю WhatsApp с готовым текстом.';
+});
+$('#sml').addEventListener('click',()=>{
+  cs.textContent='Открываю почту с готовым письмом.';
+  location.href='mailto:mira@veld-psy.example?subject='+encodeURIComponent('Запись на знакомство')+'&body='+encodeURIComponent(msgText);
+});
+
+/* плавающая кнопка */
+const stk=$('#stk');
+let inHero=true,inContact=false;
+const upS=()=>stk.classList.toggle('on',!inHero&&!inContact);
+new IntersectionObserver(es=>{inHero=es[0].isIntersecting;upS()},{threshold:.2}).observe($('.hero'));
+new IntersectionObserver(es=>{inContact=es[0].isIntersecting;upS()},{threshold:0}).observe($('#contact'));
+})();
+</script>
+</body>
+</html>

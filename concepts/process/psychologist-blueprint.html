@@ -1,0 +1,814 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Мира Лесницкая — индивидуальные консультации для взрослых. Подход, форматы встреч и инструменты для знакомства с терапией. Демонстрационный сайт вымышленного специалиста.">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Мира Лесницкая — психолог для взрослых</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+@layer tokens, base, layout, components, widgets, theme;
+@layer tokens {
+  :root {
+    --bg: #fafbf9; --surface: #ffffff; --surface-2: #f0f3f0;
+    --text: #202b27; --text-muted: #53625a; --line: #cbd4ce;
+    --accent: #355f50; --accent-contrast: #ffffff; --accent-soft: #e6eee8;
+    --success: #286143; --error: #a02d2d; --focus: #186b8b;
+    --transparent: transparent; --backdrop: #202b2766;
+    --font-body: 'Manrope', sans-serif; --font-heading: var(--font-body);
+    --text-sm: 14px; --text-base: 17px; --text-lg: 22px; --text-xl: 32px; --text-2xl: 48px;
+    --leading-body: 1.65; --leading-heading: 1.2; --leading-compact: 1.4;
+    --weight-normal: 400; --weight-medium: 500; --weight-semibold: 600; --weight-bold: 700;
+    --space-0: 0px; --space-1: 8px; --space-2: 16px; --space-3: 24px; --space-4: 32px;
+    --space-5: 40px; --space-6: 48px; --space-8: 64px; --space-10: 80px; --space-12: 96px;
+    --radius-sm: 4px; --radius-md: 8px; --radius-lg: 12px; --radius-round: 50%;
+    --line-width: 1px; --focus-width: 3px; --focus-offset: 3px;
+    --shadow: 0px 2px 8px #202b2708;
+    --container: 1120px; --measure: 680px; --section-space: var(--space-8); --gutter: var(--space-3);
+    --min-column: 280px; --breakpoint: 896px; --control-height: 48px;
+    --icon-size: 24px; --icon-stroke: 1.6; --radio-size: 20px; --textarea-height: 144px;
+    --photo-ratio: 4 / 5; --photo-radius: var(--radius-md); --photo-width: 352px;
+    --wheel-size: 320px; --wheel-viewbox: 240; --wheel-radius: 94; --wheel-opacity: .2;
+    --breath-size: 160px; --breath-max-scale: 1.18; --breath-min-scale: .74; --breath-stage: 208px;
+    --dialog-width: 680px; --dialog-height: 88dvh; --page-height: 100dvh;
+    --motion-fast: 160ms; --motion-normal: 260ms; --motion-slow: 400ms;
+    --motion-ease: cubic-bezier(.2, .6, .3, 1); --motion-linear: linear; --motion-chart-power: 3;
+    --phase-unit: 1%; --disabled-opacity: .55; --chevron-open: 180deg; --z-header: 10; --z-skip: 20;
+  }
+}
+@layer base {
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; color-scheme: light; }
+  body { margin: var(--space-0); background: var(--bg); color: var(--text); font: var(--weight-normal) var(--text-base)/var(--leading-body) var(--font-body); }
+  h1, h2, h3, h4, p, ul, ol, figure, dl { margin: var(--space-0); }
+  h1, h2, h3, h4 { font-family: var(--font-heading); line-height: var(--leading-heading); font-weight: var(--weight-semibold); text-wrap: balance; }
+  h1 { font-size: var(--text-xl); } h2 { font-size: var(--text-xl); } h3, h4 { font-size: var(--text-lg); }
+  p, li, a, label, button, summary { overflow-wrap: anywhere; }
+  ul, ol { padding-inline-start: var(--space-3); }
+  a { color: var(--accent); text-underline-offset: var(--focus-offset); }
+  a:hover { text-decoration-thickness: var(--focus-width); }
+  button, input, select, textarea { font: inherit; color: inherit; }
+  button, a, summary, input, select, textarea { -webkit-tap-highlight-color: var(--accent-soft); }
+  button, summary, input[type=radio], input[type=checkbox], input[type=range] { cursor: pointer; }
+  button { border: var(--line-width) solid var(--line); }
+  button:disabled { cursor: default; opacity: var(--disabled-opacity); }
+  :focus-visible { outline: var(--focus-width) solid var(--focus); outline-offset: var(--focus-offset); }
+  input, select, textarea { width: 100%; min-width: var(--space-0); min-height: var(--control-height); padding: var(--space-1) var(--space-2); border: var(--line-width) solid var(--line); border-radius: var(--radius-sm); background: var(--surface); }
+  textarea { min-height: var(--textarea-height); resize: vertical; }
+  input[type=radio], input[type=checkbox] { flex: 0 0 var(--radio-size); width: var(--radio-size); height: var(--radio-size); min-height: var(--radio-size); margin: var(--space-0); accent-color: var(--accent); }
+  input[type=range] { padding: var(--space-0); accent-color: var(--accent); border: none; background: var(--transparent); }
+  fieldset { min-width: var(--space-0); margin: var(--space-0); padding: var(--space-0); border: none; }
+  legend { padding: var(--space-0); margin-bottom: var(--space-1); font-weight: var(--weight-semibold); }
+  [hidden] { display: none !important; }
+  section[id], div[id], h2[id] { scroll-margin-top: var(--space-3); }
+  svg { display: block; max-width: 100%; }
+  img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  ::selection { color: var(--text); background: var(--accent-soft); }
+}
+@layer layout {
+  .l-container { width: min(100% - var(--gutter) * 2, var(--container)); margin-inline: auto; }
+  .l-section { padding-block: var(--section-space); border-top: var(--line-width) solid var(--line); }
+  .l-stack { display: grid; gap: var(--space-3); }
+  .l-stack-sm { display: grid; gap: var(--space-2); }
+  .l-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--min-column)), 1fr)); gap: var(--space-4); align-items: start; }
+  .l-row { display: flex; flex-wrap: wrap; gap: var(--space-2); align-items: center; }
+  .l-intro { display: grid; gap: var(--space-2); max-width: var(--measure); margin-bottom: var(--space-4); }
+  .l-measure { max-width: var(--measure); }
+  .l-two { display: grid; gap: var(--space-5); align-items: start; }
+  body[data-wide=true] .l-two { grid-template-columns: 1fr 1fr; }
+  body[data-align=center] .l-intro { text-align: center; margin-inline: auto; }
+  body[data-align=center] .b-hero__copy { text-align: center; }
+  body[data-align=center] .b-hero__copy .l-row { justify-content: center; }
+  body[data-align=center] .b-hero__facts { justify-content: center; }
+}
+@layer components {
+  .c-muted { color: var(--text-muted); }
+  .c-small { font-size: var(--text-sm); }
+  .c-kicker { color: var(--text-muted); font-weight: var(--weight-medium); }
+  .c-button { display: inline-flex; justify-content: center; align-items: center; gap: var(--space-1); min-height: var(--control-height); padding: var(--space-1) var(--space-3); border: var(--line-width) solid var(--line); border-radius: var(--radius-sm); background: var(--surface); color: var(--text); text-decoration: none; font-weight: var(--weight-semibold); line-height: var(--leading-compact); transition: background var(--motion-fast) var(--motion-ease), color var(--motion-fast) var(--motion-ease), box-shadow var(--motion-fast) var(--motion-ease); }
+  .c-button:hover { background: var(--surface-2); text-decoration: none; }
+  .c-button--primary { background: var(--accent); border-color: var(--accent); color: var(--accent-contrast); }
+  .c-button--primary:hover { background: var(--text); border-color: var(--text); }
+  .c-link { display: inline-flex; align-items: center; min-height: var(--control-height); }
+  .c-surface { border: var(--line-width) solid var(--line); background: var(--surface); border-radius: var(--radius-md); padding: var(--space-3); box-shadow: var(--shadow); }
+  body[data-surface=fill] .c-surface { background: var(--surface-2); border-color: var(--transparent); box-shadow: none; }
+  body[data-surface=flat] .c-surface { background: var(--transparent); border-color: var(--transparent); box-shadow: none; }
+  .c-note { padding: var(--space-2) var(--space-3); border-inline-start: var(--focus-width) solid var(--accent); background: var(--accent-soft); border-radius: var(--radius-sm); }
+  .c-error { color: var(--error); font-size: var(--text-sm); }
+  .c-error:empty { display: none; }
+  [aria-invalid=true] { border-color: var(--error); }
+  .c-status { color: var(--success); }
+  .c-icon { width: var(--icon-size); height: var(--icon-size); flex: 0 0 var(--icon-size); stroke: currentColor; stroke-width: var(--icon-stroke); fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .c-tabs { display: flex; flex-wrap: wrap; gap: var(--space-1); margin-bottom: var(--space-3); }
+  .c-tab { min-height: var(--control-height); padding: var(--space-1) var(--space-2); border-radius: var(--radius-sm); color: var(--text-muted); background: var(--transparent); transition: color var(--motion-fast) var(--motion-ease), background var(--motion-fast) var(--motion-ease); }
+  .c-tab[aria-selected=true] { color: var(--accent-contrast); background: var(--accent); border-color: var(--accent); }
+  .c-tab:hover { box-shadow: inset 0 0 0 var(--line-width) var(--accent); }
+  [role=tabpanel]:not([hidden]) { animation: panel-in var(--motion-normal) var(--motion-ease); }
+  .c-choice { display: flex; align-items: center; gap: var(--space-1); min-height: var(--control-height); padding: var(--space-1) var(--space-2); border: var(--line-width) solid var(--line); border-radius: var(--radius-sm); background: var(--surface); cursor: pointer; line-height: var(--leading-compact); }
+  .c-choice:has(input:checked) { background: var(--accent-soft); border-color: var(--accent); }
+  .c-choice:hover { background: var(--surface-2); }
+  .c-choice:has(input:focus-visible) { outline: var(--focus-width) solid var(--focus); outline-offset: var(--focus-offset); }
+  .c-field { display: grid; gap: var(--space-1); }
+  .c-field > label { font-weight: var(--weight-semibold); }
+  .c-details { border-bottom: var(--line-width) solid var(--line); }
+  .c-details:first-child { border-top: var(--line-width) solid var(--line); }
+  .c-details summary { display: flex; align-items: center; justify-content: space-between; gap: var(--space-2); padding-block: var(--space-2); min-height: var(--control-height); font-weight: var(--weight-semibold); list-style: none; }
+  .c-details summary::-webkit-details-marker { display: none; }
+  .c-details summary .c-icon { color: var(--accent); transition: transform var(--motion-normal) var(--motion-ease); }
+  .c-details[open] summary .c-icon { transform: rotate(var(--chevron-open)); }
+  .c-details__body { display: grid; gap: var(--space-2); padding-bottom: var(--space-3); }
+  .c-details[open] .c-details__body { animation: panel-in var(--motion-normal) var(--motion-ease); }
+  .c-skip { position: fixed; top: var(--space-1); left: var(--space-1); z-index: var(--z-skip); clip-path: inset(100%); }
+  .c-skip:focus { clip-path: none; }
+  .c-dialog { width: min(calc(100% - var(--gutter) * 2), var(--dialog-width)); max-height: var(--dialog-height); padding: var(--space-4); border: var(--line-width) solid var(--line); border-radius: var(--radius-md); color: var(--text); background: var(--surface); }
+  .c-dialog::backdrop { background: var(--backdrop); }
+  .c-dialog[open] { animation: panel-in var(--motion-normal) var(--motion-ease); }
+  .b-header { padding-block: var(--space-2); }
+  .b-header__row { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); }
+  .b-header__name { color: var(--text); text-decoration: none; font-weight: var(--weight-bold); min-height: var(--control-height); display: flex; align-items: center; margin-right: auto; }
+  .b-header__nav { display: none; flex-basis: 100%; }
+  .b-header__nav a { display: flex; align-items: center; min-height: var(--control-height); text-decoration: none; }
+  .b-header__nav a:hover { text-decoration: underline; }
+  body[data-menu-open=true] .b-header__nav { display: flex; flex-direction: column; }
+  body[data-wide=true] .b-header__nav { display: flex; flex-basis: auto; gap: var(--space-2); }
+  body[data-wide=true] .b-header__menu { display: none; }
+  .b-header__cta { padding-inline: var(--space-2); }
+  .b-hero { padding-block: var(--space-6) var(--section-space); }
+  .b-hero__grid { display: grid; gap: var(--space-5); align-items: center; }
+  .b-hero__copy { display: grid; gap: var(--space-3); }
+  .b-hero__facts { display: flex; flex-wrap: wrap; gap: var(--space-3); padding-top: var(--space-2); }
+  .b-hero__facts div { display: grid; gap: var(--space-1); }
+  .b-hero__facts dt { font-weight: var(--weight-bold); }
+  .b-hero__facts dd { margin: var(--space-0); color: var(--text-muted); font-size: var(--text-sm); }
+  .b-hero__photo { width: min(100%, var(--photo-width)); aspect-ratio: var(--photo-ratio); border: var(--line-width) solid var(--line); border-radius: var(--photo-radius); background: var(--surface-2); overflow: hidden; display: grid; place-items: center; color: var(--text-muted); justify-self: center; }
+  body[data-wide=true][data-hero=split] .b-hero__grid { grid-template-columns: minmax(0, 1fr) var(--photo-width); gap: var(--space-8); }
+  body[data-wide=true] h1 { font-size: var(--text-2xl); }
+  body[data-hero=stack] .b-hero__grid { max-width: var(--measure); margin-inline: auto; }
+  .b-requests__list { display: grid; gap: var(--space-2); }
+  .b-about__facts { display: flex; flex-wrap: wrap; gap: var(--space-4); }
+  .b-about__facts strong { display: block; font-size: var(--text-xl); font-weight: var(--weight-semibold); }
+  .b-session__phases { display: flex; flex-wrap: wrap; gap: var(--space-1); margin-bottom: var(--space-3); }
+  .b-session__phase { flex: var(--phase-weight, 1) 1 var(--space-12); min-height: var(--space-10); padding: var(--space-1); text-align: left; }
+  .b-session__phase span { display: block; font-size: var(--text-sm); }
+  body[data-wide=true] .b-session__phases { flex-wrap: nowrap; }
+  body[data-wide=true] .b-session__phase { flex-basis: var(--space-0); }
+  .b-session__process { display: grid; gap: var(--space-0); list-style: decimal-leading-zero; }
+  .b-session__process li { padding: var(--space-2); border-bottom: var(--line-width) solid var(--line); }
+  .b-pricing__price { font-size: var(--text-xl); font-weight: var(--weight-semibold); }
+  .b-pricing__card { height: 100%; }
+  .b-booking__success { border-color: var(--success); }
+  .b-footer { background: var(--surface-2); }
+  .b-footer__bottom { margin-top: var(--space-4); padding-top: var(--space-3); border-top: var(--line-width) solid var(--line); }
+  @keyframes panel-in { from { opacity: 0; } to { opacity: 1; } }
+}
+@layer widgets {
+  .w-shell { display: grid; gap: var(--space-3); }
+  .w-shell__head { display: grid; gap: var(--space-1); }
+  .w-quiz__form { display: grid; gap: var(--space-2); }
+  .w-quiz__fieldset { padding-block: var(--space-2); border-bottom: var(--line-width) solid var(--line); }
+  .w-quiz__fieldset legend { padding-top: var(--space-2); }
+  .w-quiz__result { display: grid; gap: var(--space-2); }
+  .w-wheel__chart { width: min(100%, var(--wheel-size)); margin-inline: auto; color: var(--accent); }
+  .w-wheel__grid { fill: none; stroke: var(--line); stroke-width: var(--line-width); }
+  .w-wheel__shape { fill: var(--accent); fill-opacity: var(--wheel-opacity); stroke: currentColor; stroke-width: var(--icon-stroke); stroke-linejoin: round; }
+  .w-wheel__point { fill: currentColor; }
+  .w-wheel__control { display: grid; grid-template-columns: 1fr auto; column-gap: var(--space-2); align-items: center; }
+  .w-wheel__control input { grid-column: 1 / -1; }
+  .w-wheel__result { display: grid; gap: var(--space-2); }
+  .w-exercises__stage { min-height: var(--breath-stage); display: grid; place-items: center; }
+  .w-exercises__circle { width: var(--breath-size); height: var(--breath-size); border-radius: var(--radius-round); border: var(--line-width) solid var(--accent); background: var(--accent-soft); transform: scale(var(--breath-min-scale)); }
+  .w-exercises__clock { font-size: var(--text-xl); font-variant-numeric: tabular-nums; }
+  .w-exercises__ground { min-height: var(--breath-stage); display: grid; align-content: center; gap: var(--space-2); }
+  .w-cards__question { min-height: var(--textarea-height); display: grid; align-content: center; font-family: var(--font-heading); font-size: var(--text-lg); }
+  .w-cards__saved { display: grid; gap: var(--space-1); }
+  .w-helper__step { display: grid; gap: var(--space-2); }
+  .w-helper__progress { color: var(--text-muted); font-size: var(--text-sm); }
+}
+@layer theme {}
+</style>
+</head>
+<body data-hero="split" data-align="left" data-surface="outline" data-menu-open="false">
+<a class="c-skip c-button" href="#main">Перейти к содержанию</a>
+<header><section class="b-header" id="top" data-block="header" aria-label="Навигация">
+<div class="l-container b-header__row">
+<a class="b-header__name" href="#top">Мира Лесницкая</a>
+<button class="c-button b-header__menu" type="button" aria-expanded="false" aria-controls="main-nav">Меню <svg class="c-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+<nav class="b-header__nav" id="main-nav" aria-label="Основная навигация"><a href="#requests">Запросы</a><a href="#approach">Подход</a><a href="#about">Обо мне</a><a href="#session">Встречи</a><a href="#pricing">Стоимость</a></nav>
+<a class="c-button c-button--primary b-header__cta" href="#booking">Записаться</a>
+</div>
+</section></header>
+<main id="main" tabindex="-1">
+<!-- BLOCK: hero -->
+<section class="b-hero" id="hero" data-block="hero" aria-labelledby="hero-title">
+<div class="l-container b-hero__grid"><div class="b-hero__copy">
+<p class="c-kicker">Психолог для взрослых · онлайн и в Москве</p>
+<h1 id="hero-title">Разобраться в том, что трудно проживать в одиночку</h1>
+<p class="l-measure">Если напряжение стало привычным, отношения утомляют или перемены выбивают из равновесия — на встречах можно остановиться и понять, что происходит. Я помогу исследовать твой опыт и найти посильные способы справляться.</p>
+<div class="l-row"><a class="c-button c-button--primary" href="#booking">Записаться <svg class="c-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a><a class="c-button" href="#therapy-check">Пройти короткий тест</a></div>
+<dl class="b-hero__facts"><div><dt>8 лет</dt><dd>психологической практики</dd></div><div><dt>Онлайн / очно</dt><dd>индивидуально, с 18 лет</dd></div><div><dt>50 минут</dt><dd>на одну консультацию</dd></div></dl>
+</div><figure class="b-hero__photo" aria-label="Место для фотографии специалиста"><figcaption>Фото 4:5</figcaption></figure></div>
+</section>
+<!-- BLOCK: requests -->
+<section class="l-section" id="requests" data-block="requests" aria-labelledby="requests-title"><div class="l-container">
+<div class="l-intro"><h2 id="requests-title">С чем можно прийти</h2><p class="c-muted">Необязательно точно формулировать проблему. Достаточно заметить, что сейчас тебе трудно.</p></div>
+<div data-tabs class="b-requests"><div class="c-tabs" role="tablist" aria-label="Группы запросов">
+<button class="c-tab" id="request-tab-1" role="tab" aria-selected="true" aria-controls="request-panel-1">Состояния и эмоции</button><button class="c-tab" id="request-tab-2" role="tab" aria-selected="false" tabindex="-1" aria-controls="request-panel-2">Отношения</button><button class="c-tab" id="request-tab-3" role="tab" aria-selected="false" tabindex="-1" aria-controls="request-panel-3">Работа и самореализация</button><button class="c-tab" id="request-tab-4" role="tab" aria-selected="false" tabindex="-1" aria-controls="request-panel-4">Жизненные изменения</button></div>
+<div id="request-panel-1" role="tabpanel" aria-labelledby="request-tab-1" tabindex="0"><ul class="b-requests__list"><li>Я постоянно прокручиваю тревожные мысли.</li><li>Мне трудно расслабиться даже в выходные.</li><li>Я быстро раздражаюсь, а потом виню себя.</li><li>Мне всё чаще ничего не хочется.</li><li>Я сравниваю себя с другими и обесцениваю свои усилия.</li><li>Я плохо засыпаю из-за переживаний.</li><li>Я справляюсь с делами, но внутри очень тяжело.</li></ul></div>
+<div id="request-panel-2" role="tabpanel" aria-labelledby="request-tab-2" tabindex="0" hidden><ul class="b-requests__list"><li>Мне трудно говорить «нет» без чувства вины.</li><li>Я избегаю разговоров, которые могут привести к конфликту.</li><li>Мне не хватает близости в отношениях.</li><li>Я всё время подстраиваюсь под чужие ожидания.</li><li>Я переживаю расставание и не понимаю, как быть дальше.</li><li>Мне трудно отделять свои желания от требований семьи.</li><li>Я боюсь доверять людям после неприятного опыта.</li></ul></div>
+<div id="request-panel-3" role="tabpanel" aria-labelledby="request-tab-3" tabindex="0" hidden><ul class="b-requests__list"><li>Я работаю всё больше, а удовлетворения всё меньше.</li><li>Мне кажется, что мои успехи случайны.</li><li>Я откладываю важные задачи из-за страха ошибки.</li><li>Мне трудно обозначать границы с коллегами.</li><li>Я не понимаю, хочу ли продолжать свою работу.</li><li>Я не разрешаю себе отдыхать, пока всё не закончено.</li><li>Я теряюсь, когда нужно показать свои результаты.</li></ul></div>
+<div id="request-panel-4" role="tabpanel" aria-labelledby="request-tab-4" tabindex="0" hidden><ul class="b-requests__list"><li>Я привыкаю к переезду и скучаю по прежней жизни.</li><li>Я переживаю утрату и не знаю, как говорить об этом.</li><li>Моя привычная роль изменилась, и я теряюсь.</li><li>Мне трудно принять возрастные изменения.</li><li>Я стою перед выбором и откладываю решение.</li><li>После перемен мне сложно восстановить повседневный ритм.</li><li>Я хочу понять, что сейчас для меня важно.</li></ul></div></div>
+</div></section>
+<!-- WIDGET: therapy-check -->
+<section class="l-section" id="therapy-check" data-widget="therapy-check" aria-labelledby="check-title"><div class="l-container">
+<div class="l-two"><div class="l-stack"><h2 id="check-title">Нужна ли мне терапия?</h2><p>Восемь вопросов о последнем месяце. Они помогут заметить, сколько сил сейчас уходит на повседневную жизнь.</p><p class="c-muted">Это не клиническая шкала и не диагноз. Обратиться к психологу можно и без высоких баллов — из интереса к себе или ради поддержки.</p></div>
+<div class="c-surface w-shell"><form class="w-quiz__form" novalidate><div class="w-quiz__questions"></div><p class="c-error w-quiz__error" role="alert"></p><button class="c-button c-button--primary" type="submit">Посмотреть результат</button></form><div class="w-quiz__result c-note" aria-live="polite" aria-atomic="true" hidden></div><div class="l-row"><button class="c-button w-quiz__reset" type="button" hidden>Пройти ещё раз</button><button class="c-button w-quiz__book" type="button" hidden>Записаться</button></div></div>
+</div></div></section>
+<!-- BLOCK: approach -->
+<section class="l-section" id="approach" data-block="approach" aria-labelledby="approach-title"><div class="l-container">
+<div class="l-intro"><h2 id="approach-title">Как я работаю</h2><p>Основа моей практики — гештальт-подход. Когда полезна дополнительная структура, мы используем отдельные инструменты когнитивно-поведенческой терапии.</p></div>
+<div class="l-two"><div class="l-stack"><div>
+<details class="c-details" open><summary>Гештальт-подход: замечать свой опыт<svg class="c-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="c-details__body"><p><strong>Что это.</strong> Внимание к чувствам, потребностям и тому, как ты строишь контакт с собой и другими.</p><p><strong>На встрече.</strong> Разбираем конкретную ситуацию, замечаем переживания и пробуем выразить то, что обычно остаётся невысказанным.</p><p><strong>Кому может подойти.</strong> Тем, кому важно лучше понимать свои реакции и отношения.</p></div></details>
+<details class="c-details"><summary>Инструменты КПТ: проверить привычные мысли<svg class="c-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="c-details__body"><p><strong>Что это.</strong> Исследование связи между мыслями, эмоциями и действиями без требования «мыслить позитивно».</p><p><strong>На встрече.</strong> Записываем ситуацию, отделяем факты от предположений, ищем альтернативный взгляд. По желанию выбираем небольшой эксперимент между встречами.</p><p><strong>Кому может подойти.</strong> Тем, кому хочется структуры и конкретных способов работы с повторяющимися реакциями.</p></div></details>
+<details class="c-details"><summary>Осознавание тела: заметить напряжение<svg class="c-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="c-details__body"><p><strong>Что это.</strong> Наблюдение за ощущениями как частью эмоционального опыта, без интерпретаций по одному телесному признаку.</p><p><strong>На встрече.</strong> Можно обратить внимание на опору, дыхание или напряжение. Любое упражнение предлагается только с твоего согласия, без прикосновений.</p><p><strong>Кому может подойти.</strong> Тем, кому трудно назвать чувство, но легко заметить его телесный отклик.</p></div></details>
+<details class="c-details"><summary>Работа с границами: пробовать новые способы общения<svg class="c-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="c-details__body"><p><strong>Что это.</strong> Исследование своих возможностей, ограничений и способов сообщать о них.</p><p><strong>На встрече.</strong> Разбираем предстоящий разговор, подбираем слова для просьбы или отказа и замечаем, что мешает их произнести.</p><p><strong>Кому может подойти.</strong> Тем, кто часто соглашается через силу или избегает важных разговоров.</p></div></details>
+</div><div class="c-note l-stack-sm"><h3>Чем терапия не является</h3><p>Я не решаю за тебя, как жить, не ставлю медицинские диагнозы и не назначаю препараты. Мы договариваемся о целях, а решения остаются твоими. При необходимости обсудим обращение к врачу.</p></div></div>
+<!-- WIDGET: approach-quiz -->
+<section class="c-surface w-shell" id="approach-quiz" data-widget="approach-quiz" aria-labelledby="approach-quiz-title"><div class="w-shell__head"><h3 id="approach-quiz-title">Какой подход мне подойдёт?</h3><p class="c-muted">Шесть вопросов о том, как тебе комфортнее работать.</p></div><form class="w-quiz__form" novalidate><div class="w-quiz__questions"></div><p class="c-error w-quiz__error" role="alert"></p><button class="c-button c-button--primary" type="submit">Узнать ориентир</button></form><div class="w-quiz__result c-note" aria-live="polite" aria-atomic="true" hidden></div><div class="l-row"><button class="c-button w-quiz__reset" type="button" hidden>Начать заново</button><button class="c-button w-quiz__book" type="button" hidden>Записаться</button></div></section>
+</div></div></section>
+<!-- BLOCK: about -->
+<section class="l-section" id="about" data-block="about" aria-labelledby="about-title"><div class="l-container l-two">
+<div class="l-stack"><h2 id="about-title">Мира Лесницкая</h2><p>Мне 37 лет. Последние восемь лет я работаю со взрослыми, которым трудно выдерживать напряжение, говорить о своих потребностях или осваиваться в переменах. Для меня важно, чтобы на встрече можно было говорить обычными словами, молчать и не знать ответа сразу.</p><p>Я не обещаю быстрых изменений. В начале мы уточняем, чего ты ждёшь, затем периодически обсуждаем, помогает ли наша работа. Я могу задавать вопросы и предлагать упражнения, но темп и глубину разговора мы выбираем вместе.</p><div class="b-about__facts"><p><strong>8 лет</strong>практики</p><p><strong>1 200 ч</strong>гештальт-программы</p><p><strong>18+</strong>возраст клиентов</p></div></div>
+<div><details class="c-details"><summary>Базовое образование<svg class="c-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="c-details__body"><p>2007–2012 — государственный университет, факультет психологии. Специалитет, квалификация «Психолог. Преподаватель психологии».</p><p>2013–2017 — программа по гештальт-терапии, 1 200 часов: теория, практика, учебные группы и супервизия.</p></div></details><details class="c-details"><summary>Дополнительное обучение<svg class="c-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="c-details__body"><p>2019–2020 — инструменты когнитивно-поведенческой терапии в индивидуальном консультировании, 320 часов.</p><p>2022 — психологическая поддержка при утрате, 96 часов. 2024 — работа с эмоциональным истощением и профессиональными границами, 72 часа.</p></div></details><details class="c-details"><summary>Супервизия и личная терапия<svg class="c-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="c-details__body"><p>Индивидуальная супервизия — два раза в месяц, интервизионная группа — ежемесячно. Обсуждаю профессиональные вопросы без данных, позволяющих узнать клиента.</p><p>Личная терапия с 2013 года, сейчас — одна встреча в неделю. Это часть моей профессиональной гигиены, а не гарантия результата для клиента.</p></div></details><details class="c-details"><summary>Профессиональная среда<svg class="c-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="c-details__body"><p>Участвую в независимой профессиональной группе практикующих психологов и открытых семинарах по гештальт-подходу. Формального членства в ассоциациях сейчас нет.</p></div></details></div>
+</div></section>
+<!-- BLOCK: session -->
+<section class="l-section" id="session" data-block="session" aria-labelledby="session-title"><div class="l-container">
+<div class="l-intro"><h2 id="session-title">Что происходит на встречах</h2><p class="c-muted">Понятная структура помогает ориентироваться. Это пример распределения времени, а не жёсткий регламент.</p></div>
+<div data-tabs><div class="c-tabs" role="tablist" aria-label="Структура работы"><button class="c-tab" id="session-tab-one" role="tab" aria-selected="true" aria-controls="session-one">Одна встреча</button><button class="c-tab" id="session-tab-all" role="tab" tabindex="-1" aria-selected="false" aria-controls="session-all">Весь процесс</button></div>
+<div id="session-one" role="tabpanel" aria-labelledby="session-tab-one" tabindex="0"><div class="b-session__phases" role="tablist" aria-label="Фазы встречи — 50 минут"></div><div class="b-session__descriptions"></div></div>
+<div id="session-all" role="tabpanel" aria-labelledby="session-tab-all" tabindex="0" hidden><ol class="b-session__process"><li><strong>Заявка · до первой встречи</strong><p>Уточняем запрос, формат, время и условия. Подробная личная история в переписке не нужна.</p></li><li><strong>Знакомство · 1–2 встречи</strong><p>Обсуждаем ожидания, начинаем разбирать ситуацию и проверяем, комфортно ли тебе со мной.</p></li><li><strong>Основная работа · ориентировочно 6–12 встреч и далее</strong><p>Исследуем повторяющиеся трудности, пробуем новые способы реагировать. Число встреч зависит от запроса, ресурсов и выбранного темпа.</p></li><li><strong>Промежуточный итог · каждые 4–6 встреч</strong><p>Сверяемся с целями, обсуждаем изменения и то, что пока не помогает. При необходимости меняем фокус или частоту.</p></li><li><strong>Завершение · обычно 1–2 встречи</strong><p>Подводим итоги, обсуждаем опоры и возможное возвращение. Ты можешь завершить работу раньше; итоговая встреча — предложение, а не обязательство.</p></li></ol></div></div>
+</div></section>
+<!-- BLOCK: tools -->
+<section class="l-section" id="tools" data-block="tools" aria-labelledby="tools-title"><div class="l-container">
+<div class="l-intro"><h2 id="tools-title">Немного внимания к себе</h2><p class="c-muted">Можно выбрать один инструмент и остановиться в любой момент. Здесь нет правильного результата.</p></div>
+<div data-tabs><div class="c-tabs" role="tablist" aria-label="Инструменты"><button class="c-tab" id="tools-tab-wheel" role="tab" aria-selected="true" aria-controls="tools-wheel">Колесо баланса</button><button class="c-tab" id="tools-tab-exercises" role="tab" aria-selected="false" tabindex="-1" aria-controls="tools-exercises">Упражнения</button><button class="c-tab" id="tools-tab-cards" role="tab" aria-selected="false" tabindex="-1" aria-controls="tools-cards">Вопросы для размышления</button></div>
+<div id="tools-wheel" role="tabpanel" aria-labelledby="tools-tab-wheel" tabindex="0">
+<!-- WIDGET: wheel -->
+<section class="w-shell" id="wheel" data-widget="wheel" aria-labelledby="wheel-title"><div class="w-shell__head"><h3 id="wheel-title">Колесо баланса</h3><p>Насколько тебя устраивает каждая сфера сейчас? 1 — совсем не устраивает, 10 — полностью. Равные оценки не являются целью.</p></div><div class="l-two"><div class="w-wheel__controls"></div><div class="l-stack"><svg class="w-wheel__chart" role="img" aria-labelledby="wheel-svg-title wheel-svg-desc"><title id="wheel-svg-title">Оценки восьми сфер жизни</title><desc id="wheel-svg-desc">Оценки также указаны у ползунков.</desc><g class="w-wheel__grid"></g><polygon class="w-wheel__shape"/><g class="w-wheel__points"></g></svg><div class="w-wheel__result c-note" aria-live="polite" aria-atomic="true"></div></div></div><div class="l-row"><button class="c-button w-wheel__reset" type="button">Сбросить</button><button class="c-button w-wheel__transfer" type="button">Перенести в заявку</button><button class="c-button c-button--primary w-wheel__book" type="button">Записаться</button></div></section>
+</div>
+<div id="tools-exercises" role="tabpanel" aria-labelledby="tools-tab-exercises" tabindex="0" hidden>
+<!-- WIDGET: exercises -->
+<section class="w-shell" id="exercises" data-widget="exercises" aria-labelledby="exercises-title"><h3 id="exercises-title">Упражнения</h3><div data-tabs><div class="c-tabs" role="tablist" aria-label="Выбор упражнения"><button class="c-tab" id="exercise-tab-breath" role="tab" aria-selected="true" aria-controls="exercise-breath">Дыхание</button><button class="c-tab" id="exercise-tab-ground" role="tab" aria-selected="false" tabindex="-1" aria-controls="exercise-ground">Заземление 5–4–3–2–1</button></div>
+<div id="exercise-breath" role="tabpanel" aria-labelledby="exercise-tab-breath" tabindex="0"><div class="l-two"><div class="l-stack"><p>Дыши в комфортном объёме, без усилия и глубоких вдохов. Если задержки неприятны, выбери вариант без них.</p><div class="c-note">При головокружении или дискомфорте остановись и вернись к обычному дыханию.</div><div class="c-field"><label for="breath-pattern">Ритм</label><select id="breath-pattern"><option value="calm">Вдох 4 / выдох 6</option><option value="square">4–4–4–4, с задержками</option></select></div><div class="c-field"><label for="breath-duration">Длительность</label><select id="breath-duration"><option value="60">1 минута</option><option value="120">2 минуты</option><option value="180">3 минуты</option></select></div></div><div class="c-surface l-stack-sm"><div class="w-exercises__stage" aria-hidden="true"><div class="w-exercises__circle"></div></div><p class="w-exercises__phase" aria-live="polite">Выбери ритм и нажми «Старт».</p><p class="w-exercises__clock" role="timer" aria-label="Осталось времени">01:00</p><div class="l-row"><button class="c-button c-button--primary w-exercises__start" type="button">Старт</button><button class="c-button w-exercises__pause" type="button" disabled>Пауза</button><button class="c-button w-exercises__stop" type="button" disabled>Стоп</button></div></div></div></div>
+<div id="exercise-ground" role="tabpanel" aria-labelledby="exercise-tab-ground" tabindex="0" hidden><div class="c-surface l-stack"><p class="w-exercises__progress c-muted" aria-live="polite"></p><div class="w-exercises__ground" aria-live="polite" aria-atomic="true"></div><div class="l-row"><button class="c-button w-exercises__back" type="button">Назад</button><button class="c-button c-button--primary w-exercises__next" type="button">Дальше</button><button class="c-button w-exercises__again" type="button" hidden>Начать ещё раз</button></div></div></div></div><p class="w-exercises__result c-status" aria-live="polite" aria-atomic="true"></p><div><button class="c-button w-exercises__book" type="button">Записаться</button></div></section>
+</div>
+<div id="tools-cards" role="tabpanel" aria-labelledby="tools-tab-cards" tabindex="0" hidden>
+<!-- WIDGET: cards -->
+<section class="w-shell" id="cards" data-widget="cards" aria-labelledby="cards-title"><div class="w-shell__head"><h3 id="cards-title">Вопросы для размышления</h3><p>Не нужно отвечать сразу. Отложи вопрос, к которому хочется вернуться.</p></div><div class="c-field l-measure"><label for="cards-topic">Тема</label><select id="cards-topic"><option value="all">Все темы</option><option value="self">Я и мои потребности</option><option value="relations">Отношения и границы</option><option value="work">Работа и отдых</option><option value="changes">Перемены и опоры</option></select></div><div class="c-surface"><p class="w-cards__question" aria-live="polite" aria-atomic="true"></p><p class="w-cards__counter c-small c-muted" aria-live="polite"></p></div><div class="l-row"><button class="c-button c-button--primary w-cards__next" type="button">Следующий вопрос</button><button class="c-button w-cards__save" type="button">Отложить</button><button class="c-button w-cards__transfer" type="button">Перенести в заявку</button><button class="c-button w-cards__restart" type="button" hidden>Перемешать заново</button></div><details class="c-details"><summary>Отложенные вопросы <span class="w-cards__count">0</span><svg class="c-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="c-details__body"><p class="w-cards__empty c-muted">Пока нет отложенных вопросов.</p><ul class="w-cards__saved"></ul></div></details><p class="w-cards__status c-status" aria-live="polite"></p><div><button class="c-button w-cards__book" type="button">Записаться</button></div></section>
+</div></div></div></section>
+<!-- BLOCK: pricing -->
+<section class="l-section" id="pricing" data-block="pricing" aria-labelledby="pricing-title"><div class="l-container l-stack">
+<div class="l-intro"><h2 id="pricing-title">Форматы и стоимость</h2><p class="c-muted">Начать можно с бесплатного знакомства. Покупать пакет или продолжать после первой встречи необязательно.</p></div>
+<fieldset><legend>Формат встречи</legend><div class="l-row"><label class="c-choice"><input type="radio" name="price-format" value="online" checked>Онлайн</label><label class="c-choice"><input type="radio" name="price-format" value="office">Очно в Москве</label></div></fieldset>
+<p class="b-pricing__format c-muted" aria-live="polite">Видеосвязь из тихого места. Ссылку отправляю перед встречей.</p>
+<div class="l-grid"><article class="c-surface l-stack b-pricing__card"><h3>Знакомство</h3><p>15 минут · видеозвонок</p><p class="b-pricing__price">Бесплатно</p><p>Коротко обсудим запрос и условия. Это не терапевтическая сессия.</p><a class="c-button" href="#booking" data-plan="intro">Выбрать знакомство</a></article><article class="c-surface l-stack b-pricing__card"><h3>Одна консультация</h3><p>50 минут · индивидуально</p><p class="b-pricing__price" data-price="single" aria-live="polite">4 500 ₽</p><p>Для первой полноценной встречи или работы в удобном тебе темпе.</p><a class="c-button c-button--primary" href="#booking" data-plan="single">Записаться на встречу</a></article><article class="c-surface l-stack b-pricing__card"><h3>Четыре встречи</h3><p>По 50 минут · в течение 8 недель</p><p class="b-pricing__price" data-price="package" aria-live="polite">16 000 ₽</p><p data-price="unit">4 000 ₽ за встречу. Для регулярной работы после знакомства.</p><a class="c-button" href="#booking" data-plan="package">Обсудить пакет</a></article></div>
+<details class="c-details"><summary>Оплата, отмена и перенос<svg class="c-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="c-details__body"><p>Оплата — переводом после согласования времени, не позднее чем за сутки до встречи. После оплаты выдаётся электронный чек. Бесплатное знакомство не требует оплаты.</p><p>При отмене или переносе не менее чем за 24 часа оплата переносится на новую дату либо возвращается. При более поздней отмене время считается использованным; непредвиденные обстоятельства обсуждаем отдельно.</p><p>Если встречу переношу я, выбираем другое время или возвращаю оплату. Опоздание не продлевает встречу. При сбое связи договариваемся, как восполнить потерянное время.</p><p>Неиспользованные встречи пакета можно отменить: возвращается их стоимость по цене встречи в пакете. Продление срока возможно по договорённости, например на время болезни.</p></div></details>
+</div></section>
+<!-- BLOCK: booking -->
+<section class="l-section" id="booking" data-block="booking" aria-labelledby="booking-title"><div class="l-container">
+<div class="l-intro"><h2 id="booking-title">Записаться на консультацию</h2><p>Можно написать всего пару слов. Подробности обсудим на встрече.</p><p class="c-note">Это демонстрационная форма: данные не отправляются и не сохраняются. Нажатие кнопки покажет пример подтверждения.</p></div>
+<div class="l-two"><div>
+<form id="booking-form" class="l-stack" novalidate autocomplete="off">
+<div class="c-field"><label for="booking-name">Имя</label><input id="booking-name" name="name" required maxlength="80" aria-describedby="error-name"><p class="c-error" id="error-name"></p></div>
+<div class="c-field"><label for="booking-method">Как связаться</label><select id="booking-method" name="method"><option value="messenger">Мессенджер</option><option value="phone">Телефон</option><option value="email">Почта</option></select></div>
+<div class="c-field"><label for="booking-contact" id="contact-label">Номер телефона или имя в мессенджере</label><input id="booking-contact" name="contact" type="text" maxlength="120" required aria-describedby="contact-hint error-contact"><p class="c-muted c-small" id="contact-hint">Укажи название мессенджера и номер или имя пользователя.</p><p class="c-error" id="error-contact"></p></div>
+<div class="l-grid"><div class="c-field"><label for="booking-format">Формат</label><select id="booking-format" name="format"><option value="online">Онлайн</option><option value="office">Очно в Москве</option></select></div><div class="c-field"><label for="booking-plan">Встреча</label><select id="booking-plan" name="plan"><option value="single">Консультация · 50 минут</option><option value="intro">Знакомство · 15 минут, онлайн</option><option value="package">Пакет · 4 встречи</option></select></div></div>
+<fieldset id="booking-days" aria-describedby="days-hint error-days"><legend>Удобные дни</legend><p class="c-muted c-small" id="days-hint">Ближайшие 7 будних дней, начиная с завтра. Можно выбрать несколько; праздники не учтены. Это пожелания, а не свободные слоты.</p><div class="l-row b-booking__days"></div><p class="c-error" id="error-days"></p></fieldset>
+<fieldset id="booking-periods" aria-describedby="error-periods"><legend>Удобное время · Москва (UTC+3)</legend><div class="l-row"><label class="c-choice"><input type="checkbox" name="period" value="09:00–12:00">Утро · 09–12</label><label class="c-choice"><input type="checkbox" name="period" value="12:00–17:00">День · 12–17</label><label class="c-choice"><input type="checkbox" name="period" value="17:00–20:00">Вечер · 17–20</label></div><p class="c-error" id="error-periods"></p></fieldset>
+<div class="c-field"><label for="booking-request">Коротко о запросе <span class="c-muted">· необязательно</span></label><textarea id="booking-request" name="request" maxlength="6000" aria-describedby="request-hint"></textarea><p class="c-small c-muted" id="request-hint">Пиши только то, чем сейчас комфортно поделиться.</p><p class="c-status c-small" id="booking-transfer-status" aria-live="polite"></p></div>
+<div class="l-stack-sm"><label class="c-choice"><input id="booking-consent" type="checkbox" name="consent" required aria-describedby="error-consent"><span>Согласен или согласна с обработкой указанных данных для ответа на заявку.</span></label><button class="c-button" type="button" data-dialog="privacy">Политика обработки данных</button><p class="c-error" id="error-consent"></p></div>
+<p class="c-error" id="booking-errors" role="alert"></p><button class="c-button c-button--primary" type="submit">Записаться · демо</button><p class="c-muted c-small">Обычно отвечаю в течение рабочего дня, пн–пт, 09:00–20:00 по Москве. Время считается согласованным после личного подтверждения.</p>
+</form>
+<div class="c-surface b-booking__success l-stack" id="booking-success" tabindex="-1" hidden><h3>Заявка собрана</h3><p>Проверка прошла успешно. Это демонстрация: сообщение не отправлено, встреча не забронирована.</p><p id="booking-summary"></p><p class="c-muted">Проверь выбранные дни, время и контакт. Закрытие или перезагрузка страницы очищает введённые данные.</p><button class="c-button" id="booking-edit" type="button">Вернуться к форме</button></div>
+</div>
+<!-- WIDGET: helper -->
+<section class="c-surface w-shell" id="helper" data-widget="helper" aria-labelledby="helper-title"><div class="w-shell__head"><h3 id="helper-title">Помощь с заявкой</h3><p class="c-muted">Выбери подходящие слова. Любой шаг можно пропустить — пары слов достаточно.</p></div><p class="w-helper__progress" aria-live="polite"></p><div class="w-helper__steps"></div><div class="l-row"><button class="c-button w-helper__back" type="button">Назад</button><button class="c-button c-button--primary w-helper__next" type="button">Дальше</button></div><div class="w-helper__result l-stack-sm" hidden><div class="c-field"><label for="helper-result">Текст заявки · можно отредактировать</label><textarea id="helper-result" maxlength="5000"></textarea></div><div class="l-row"><button class="c-button w-helper__copy" type="button">Скопировать</button><button class="c-button c-button--primary w-helper__insert" type="button">Вставить в форму</button><button class="c-button w-helper__book" type="button">Записаться</button></div><button class="c-button w-helper__revise" type="button">Изменить ответы</button></div><p class="w-helper__status c-status" aria-live="polite"></p></section>
+</div></div></section>
+<!-- BLOCK: faq -->
+<section class="l-section" id="faq" data-block="faq" aria-labelledby="faq-title"><div class="l-container">
+<div class="l-intro"><h2 id="faq-title">Вопросы, которые можно задать заранее</h2></div><div class="l-stack">
+<div><h3>До начала работы</h3><details class="c-details b-faq__item"><summary>Нужен ли чётко сформулированный запрос?<svg class="c-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="c-details__body"><p>Нет. Можно начать с «мне тяжело» или с конкретного эпизода. На первых встречах уточним, что хотелось бы изменить и по каким признакам ты заметишь результат.</p></div></details><details class="c-details b-faq__item"><summary>Как понять, подходим ли мы друг другу?<svg class="c-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="c-details__body"><p>Обрати внимание, можешь ли ты задавать вопросы, не соглашаться и говорить о неудобстве. После одной-двух встреч можно обсудить впечатления и решить, продолжать ли работу.</p></div></details><details class="c-details b-faq__item"><summary>Чем психолог отличается от психиатра?<svg class="c-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="c-details__body"><p>В моей практике — разговорная психологическая помощь и упражнения. Я не врач, не назначаю лекарства и не ставлю медицинские диагнозы. Вопросы диагностики и медикаментозного лечения нужно обсуждать с врачом-психиатром.</p></div></details><details class="c-details b-faq__item"><summary>С какими запросами ты не работаешь?<svg class="c-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="c-details__body"><p>Я не веду детей, пары и группы. Не оказываю экстренную помощь. Если запрос выходит за пределы моей подготовки, скажу об этом и обсудим, специалист какого профиля нужен.</p></div></details></div>
+<div><h3>Во время работы</h3><details class="c-details b-faq__item"><summary>Обязательно ли рассказывать всё?<svg class="c-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="c-details__body"><p>Нет. Ты выбираешь, чем делиться. Можно пропустить вопрос, остановить упражнение или сказать, что сейчас не хочется говорить о какой-то теме.</p></div></details><details class="c-details b-faq__item"><summary>Что если я буду плакать или молчать?<svg class="c-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="c-details__body"><p>Это допустимо. Не нужно поддерживать разговор ради разговора. Мы можем сделать паузу или обсудить, что происходит, если тебе это подходит.</p></div></details><details class="c-details b-faq__item"><summary>Будут ли домашние задания?<svg class="c-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="c-details__body"><p>Только по договорённости. Иногда я предлагаю наблюдение за конкретной ситуацией или небольшой эксперимент. Можно отказаться или обсудить, почему выполнить его трудно.</p></div></details><details class="c-details b-faq__item"><summary>Как часто встречаться и когда завершать?<svg class="c-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="c-details__body"><p>Для начала обычно предлагаю одну встречу в неделю. Частоту и продолжительность обсуждаем вместе. Можно завершить работу в любой момент; отдельная итоговая встреча помогает подвести итоги, но не обязательна.</p></div></details></div>
+<div><h3>Организационное</h3><details class="c-details b-faq__item"><summary>Как подготовиться к онлайн-встрече?<svg class="c-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="c-details__body"><p>Найди место, где можно говорить без посторонних, проверь звук и связь. Пригодятся наушники и вода. Если приватного места нет, лучше заранее обсудить другой формат или время.</p></div></details><details class="c-details b-faq__item"><summary>Можно ли перенести встречу?<svg class="c-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="c-details__body"><p>Да, напиши не менее чем за 24 часа — выберем другую дату без потери оплаты. Поздняя отмена и непредвиденные обстоятельства обсуждаются по условиям, согласованным до начала работы.</p></div></details><details class="c-details b-faq__item"><summary>Насколько конфиденциальны встречи?<svg class="c-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="c-details__body"><p>Я не записываю встречи и не публикую истории клиентов. На супервизии обсуждаю работу без узнаваемых подробностей. Границы конфиденциальности и действия при непосредственной угрозе жизни обсуждаем до начала работы.</p></div></details><details class="c-details b-faq__item"><summary>Можно ли писать между встречами?<svg class="c-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="c-details__body"><p>Да, по вопросам времени, оплаты и переноса. Терапевтическое обсуждение оставляем для встреч. Я не дежурю в переписке; в экстренной ситуации не нужно ждать моего ответа — звони 112.</p></div></details></div>
+</div></div></section>
+</main>
+<!-- BLOCK: contacts -->
+<footer class="b-footer"><section class="l-section" id="contacts" data-block="contacts" aria-labelledby="contacts-title"><div class="l-container">
+<div class="l-two"><div class="l-stack-sm"><h2 id="contacts-title">На связи</h2><p><strong>Мира Лесницкая</strong><br>Индивидуальный психолог для взрослых</p><p>Почта: <span>mira@lesnitskaya.example</span></p><p class="c-muted">Пн–пт, 09:00–20:00 по Москве. Ответ — в течение рабочего дня.</p><p>Онлайн из любого города. Очно — Москва, район Сокол; точный адрес кабинета сообщаю после согласования встречи.</p></div><div class="l-stack"><p class="c-note">Консультации не являются экстренной помощью. В экстренной ситуации звони 112.</p><div class="l-row"><button class="c-button" type="button" data-dialog="privacy">Политика обработки персональных данных</button><button class="c-button" type="button" data-dialog="terms">Условия оказания услуг</button></div><a class="c-link" href="#booking">Перейти к записи</a></div></div>
+<div class="b-footer__bottom l-stack-sm c-small c-muted"><p>© <span id="footer-year">2026</span> Мира Лесницкая</p><p>Демонстрационный сайт. Специалист, биография и условия вымышлены. Адрес в домене .example не принимает письма. Ввод и результаты остаются только на открытой странице; при перезагрузке очищаются.</p></div>
+</div></section></footer>
+<dialog class="c-dialog" id="privacy" aria-labelledby="privacy-title"><div class="l-stack"><h2 id="privacy-title">Политика обработки персональных данных</h2><p>Эта страница демонстрирует запись к вымышленному психологу Мире Лесницкой. Введённые имя, контакт, пожелания по времени и запрос обрабатываются только в памяти открытой страницы для проверки и составления текста заявки.</p><p>Данные не отправляются специалисту или на сервер, не записываются в cookies и хранилище браузера. Результаты тестов не сохраняются. Кнопка «Скопировать» переносит выбранный текст в буфер обмена только по твоему нажатию.</p><p>Чтобы удалить данные со страницы, перезагрузи или закрой её. Не вводи сведения, которые не хочешь оставлять на общем устройстве. Сайт использует шрифт Google Fonts: при загрузке шрифта браузер обращается к внешнему сервису; содержимое формы в этот запрос не включается.</p><p>В действующей практике данные нужны только для ответа и согласования встречи. Перед подключением отправки специалист должен указать свои реквизиты, получателей данных, срок хранения и способ отзыва согласия в отдельной актуальной политике.</p><form method="dialog"><button class="c-button c-button--primary">Закрыть</button></form></div></dialog>
+<dialog class="c-dialog" id="terms" aria-labelledby="terms-title"><div class="l-stack"><h2 id="terms-title">Условия оказания услуг</h2><p>Представленные условия описывают вымышленную индивидуальную практику для совершеннолетних. Страница не принимает оплату и не заключает договор. Показ экрана успеха не означает подтверждения записи.</p><p>Знакомство занимает 15 минут и бесплатно. Онлайн-встреча — 50 минут и 4 500 ₽, очная — 5 000 ₽. Пакет из четырёх встреч: 16 000 ₽ онлайн или 18 000 ₽ очно, срок использования — 8 недель с первой встречи.</p><p>В рабочей практике время согласуется лично. Оплата вносится до встречи, выдаётся чек. Отмена не менее чем за 24 часа позволяет перенести оплату или получить возврат. При более поздней отмене встреча считается использованной, кроме отдельно согласованных обстоятельств. За неиспользованные встречи пакета возвращается их стоимость по цене пакета.</p><p>Психологическая работа не гарантирует заранее определённый результат. Клиент вправе отказаться от упражнения или завершить работу. Консультации не заменяют медицинскую или экстренную помощь. Встречи не записываются без отдельного согласия.</p><form method="dialog"><button class="c-button c-button--primary">Закрыть</button></form></div></dialog>
+<noscript><p class="c-note l-container">Для тестов, вкладок, упражнений и демонстрационной записи нужен JavaScript. Информация о специалисте, формате и условиях доступна без него.</p></noscript>
+<script>
+/* BLOCK: booking */
+function transferToRequest(text) {
+  const form = document.getElementById('booking-form');
+  const field = form?.querySelector('#booking-request');
+  if (!field || !text.trim()) return;
+  const combined = [field.value.trim(), text.trim()].filter(Boolean).join('\n\n');
+  field.value = combined.slice(0, field.maxLength);
+  form.hidden = false;
+  const success = document.getElementById('booking-success');
+  if (success) success.hidden = true;
+  const status = document.getElementById('booking-transfer-status');
+  if (status) status.textContent = combined.length > field.maxLength ? 'Текст добавлен до лимита 6 000 знаков. Проверь окончание.' : 'Текст добавлен. Его можно изменить перед записью.';
+  field.dispatchEvent(new Event('input', { bubbles: true }));
+  field.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  field.focus({ preventScroll: true });
+}
+</script>
+<script>
+/* BLOCK: header */
+(() => {
+  const root = document.querySelector('.b-header');
+  const breakpoint = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--breakpoint'));
+  const update = () => {
+    document.body.dataset.wide = String(window.innerWidth >= breakpoint);
+    document.body.dataset.menuOpen = 'false';
+    root?.querySelector('.b-header__menu')?.setAttribute('aria-expanded', 'false');
+  };
+  update();
+  window.addEventListener('resize', update);
+  const year = document.getElementById('footer-year');
+  if (year) year.textContent = String(new Date().getFullYear());
+  if (!root) return;
+  const button = root.querySelector('.b-header__menu');
+  const nav = root.querySelector('nav');
+  if (!button || !nav) return;
+  button.addEventListener('click', () => {
+    const open = document.body.dataset.menuOpen !== 'true';
+    document.body.dataset.menuOpen = String(open);
+    button.setAttribute('aria-expanded', String(open));
+  });
+  nav.addEventListener('click', event => {
+    if (!event.target.closest('a')) return;
+    document.body.dataset.menuOpen = 'false';
+    button.setAttribute('aria-expanded', 'false');
+  });
+  root.addEventListener('keydown', event => {
+    if (event.key !== 'Escape' || document.body.dataset.menuOpen !== 'true') return;
+    document.body.dataset.menuOpen = 'false';
+    button.setAttribute('aria-expanded', 'false');
+    button.focus();
+  });
+})();
+</script>
+<script>
+/* WIDGET: therapy-check */
+(() => {
+  const questions = [
+    'Переживания мешали мне засыпать или отдыхать после сна.',
+    'Моё настроение мешало получать удовольствие от привычных занятий.',
+    'Напряжение оставалось со мной даже в спокойной обстановке.',
+    'Трудности в отношениях занимали много моих мыслей и сил.',
+    'Рабочие или повседневные задачи давались заметно тяжелее обычного.',
+    'Было ощущение, что я застреваю в одних и тех же ситуациях.',
+    'Внутренние переживания мешали заботиться о себе и заниматься обычными делами.',
+    'Внешне я справляюсь, но внутри мне тяжело и нужна поддержка.'
+  ];
+  const options = ['Нет', 'Иногда', 'Часто'];
+  const results = [
+    { max: 4, title: 'Можно начать с интереса к себе', text: 'По твоим ответам трудности сейчас не занимают большую часть повседневности. Это не отменяет переживаний: консультация может помочь разобраться в отдельном вопросе или лучше понять свои потребности.' },
+    { max: 10, title: 'Поддержка может быть кстати', text: 'Некоторые переживания повторяются и требуют заметных сил. На встрече можно понять, что особенно утомляет, и обсудить подходящие способы поддержки.' },
+    { max: 16, title: 'Есть смысл обсудить состояние со специалистом', text: 'По твоим ответам переживания затрагивают несколько сторон жизни. Лучше не оценивать их только по этому опросу: специалист поможет внимательнее разобраться, какая помощь сейчас нужна.' }
+  ];
+  const root = document.querySelector('[data-widget="therapy-check"]');
+  if (!root) return;
+  const form = root.querySelector('form'), host = root.querySelector('.w-quiz__questions');
+  const result = root.querySelector('.w-quiz__result'), error = root.querySelector('.w-quiz__error');
+  const submit = form.querySelector('[type=submit]'), reset = root.querySelector('.w-quiz__reset'), book = root.querySelector('.w-quiz__book');
+  const progress = document.createElement('p'); progress.className = 'c-muted c-small'; progress.setAttribute('aria-live', 'polite'); host.before(progress);
+  const back = document.createElement('button'); back.type = 'button'; back.className = 'c-button'; back.textContent = 'Назад'; const actions = document.createElement('div'); actions.className = 'l-row'; submit.before(actions); actions.append(back, submit);
+  let step = 0, summary = '';
+  const fields = questions.map((question, index) => {
+    const field = document.createElement('fieldset'); field.className = 'w-quiz__fieldset';
+    const legend = document.createElement('legend'); legend.textContent = question; field.append(legend);
+    const choices = document.createElement('div'); choices.className = 'l-row';
+    options.forEach((label, score) => {
+      const wrap = document.createElement('label'); wrap.className = 'c-choice';
+      const input = document.createElement('input'); input.type = 'radio'; input.name = `check-${index}`; input.value = String(score);
+      wrap.append(input, document.createTextNode(label)); choices.append(wrap);
+    }); field.append(choices); host.append(field); return field;
+  });
+  const render = (focus = false) => {
+    fields.forEach((field, index) => field.hidden = index !== step);
+    progress.textContent = `Вопрос ${step + 1} из ${questions.length} · о последнем месяце`;
+    submit.textContent = step === fields.length - 1 ? 'Посмотреть результат' : 'Дальше'; back.disabled = step === 0; error.textContent = '';
+    if (focus) fields[step].querySelector('input').focus();
+  };
+  back.addEventListener('click', () => { if (step > 0) { step--; render(true); } });
+  form.addEventListener('change', () => { error.textContent = ''; });
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    if (!fields[step].querySelector('input:checked')) { error.textContent = 'Выбери один ответ, чтобы продолжить.'; fields[step].querySelector('input').focus(); return; }
+    if (step < fields.length - 1) { step++; render(true); return; }
+    const score = [...form.querySelectorAll('input:checked')].reduce((sum, input) => sum + Number(input.value), 0);
+    const outcome = results.find(item => score <= item.max);
+    result.replaceChildren();
+    const heading = document.createElement('h3'); heading.textContent = outcome.title;
+    const description = document.createElement('p'); description.textContent = outcome.text;
+    const note = document.createElement('p'); note.textContent = 'Не диагноз. При резком ухудшении состояния стоит обратиться к врачу. В кризисной ситуации, когда нужна экстренная помощь, звони 112.';
+    result.append(heading, description, note); result.hidden = false; result.tabIndex = -1; form.hidden = true; reset.hidden = false; book.hidden = false;
+    summary = `Хочу обсудить своё состояние. Ориентир по опросу: «${outcome.title}».`; result.focus();
+  });
+  reset.addEventListener('click', () => { form.reset(); step = 0; form.hidden = false; result.hidden = true; reset.hidden = true; book.hidden = true; render(true); });
+  book.addEventListener('click', () => transferToRequest(summary));
+  render();
+})();
+</script>
+<script>
+/* WIDGET: approach-quiz */
+(() => {
+  const approaches = [
+    { name: 'Когнитивно-поведенческий подход', text: 'Вероятно, тебе близки понятная структура и практические шаги. На встречах можно разбирать конкретные ситуации, исследовать мысли и пробовать небольшие изменения между сессиями. В моей практике доступны отдельные инструменты КПТ внутри гештальт-подхода.' },
+    { name: 'Гештальт-подход', text: 'Вероятно, тебе важно исследовать чувства, потребности и то, что происходит в контакте здесь и сейчас. Работа может включать живой диалог и небольшие эксперименты с твоего согласия. Это основной подход моей практики.' },
+    { name: 'Психодинамический подход', text: 'Вероятно, тебе интересно подробнее исследовать повторяющиеся отношения и связь нынешнего опыта с прошлым. Работа обычно строится вокруг разговора и внимательного поиска повторяющихся смыслов. Я не работаю в этом подходе; на знакомстве можно обсудить выбор другого специалиста.' },
+    { name: 'Подход с вниманием к телесному опыту', text: 'Вероятно, тебе легче замечать ощущения, чем сразу находить слова. На встрече может быть полезно мягко исследовать напряжение, опору и связь ощущений с переживаниями. Это ориентир на формат работы, а не отдельная универсальная школа; некоторые такие инструменты я использую без прикосновений.' }
+  ];
+  const questions = [
+    { text: 'Какая организация разговора тебе ближе?', answers: [{ text: 'Понятная структура и план встречи', weights: [3, 0, 0, 0] }, { text: 'Свободный разговор о том, что появится', weights: [0, 2, 2, 1] }] },
+    { text: 'Что хочется исследовать в первую очередь?', answers: [{ text: 'То, что происходит сейчас', weights: [2, 3, 0, 1] }, { text: 'Как прошлый опыт связан с настоящим', weights: [0, 1, 3, 0] }] },
+    { text: 'Что кажется полезнее между встречами?', answers: [{ text: 'Небольшие практические задания', weights: [3, 1, 0, 1] }, { text: 'Время на размышление без заданий', weights: [0, 2, 3, 0] }] },
+    { text: 'Какой темп тебе комфортнее?', answers: [{ text: 'Переходить к конкретным шагам', weights: [3, 1, 0, 0] }, { text: 'Не спеша погружаться в переживания', weights: [0, 2, 2, 2] }] },
+    { text: 'Какую роль психолога ты предпочитаешь?', answers: [{ text: 'Активно задаёт вопросы и предлагает упражнения', weights: [3, 2, 0, 1] }, { text: 'Больше слушает и помогает находить свои смыслы', weights: [0, 1, 3, 1] }] },
+    { text: 'С чего тебе проще начинать исследование?', answers: [{ text: 'С мыслей и привычных объяснений', weights: [4, 0, 2, 0] }, { text: 'С чувств и отношений', weights: [0, 4, 2, 0] }, { text: 'С телесных ощущений', weights: [0, 1, 0, 10] }] }
+  ];
+  const root = document.querySelector('[data-widget="approach-quiz"]'); if (!root) return;
+  const form = root.querySelector('form'), host = root.querySelector('.w-quiz__questions'), result = root.querySelector('.w-quiz__result');
+  const error = root.querySelector('.w-quiz__error'), submit = form.querySelector('[type=submit]'), reset = root.querySelector('.w-quiz__reset'), book = root.querySelector('.w-quiz__book');
+  const progress = document.createElement('p'); progress.className = 'c-muted c-small'; progress.setAttribute('aria-live', 'polite'); host.before(progress);
+  const back = document.createElement('button'); back.type = 'button'; back.className = 'c-button'; back.textContent = 'Назад'; const actions = document.createElement('div'); actions.className = 'l-row'; submit.before(actions); actions.append(back, submit);
+  let step = 0, summary = '';
+  const fields = questions.map((question, index) => {
+    const field = document.createElement('fieldset'); field.className = 'w-quiz__fieldset';
+    const legend = document.createElement('legend'); legend.textContent = question.text; field.append(legend);
+    const choices = document.createElement('div'); choices.className = 'l-stack-sm';
+    question.answers.forEach((answer, number) => { const label = document.createElement('label'); label.className = 'c-choice'; const input = document.createElement('input'); input.type = 'radio'; input.name = `approach-${index}`; input.value = String(number); label.append(input, document.createTextNode(answer.text)); choices.append(label); });
+    field.append(choices); host.append(field); return field;
+  });
+  const render = (focus = false) => { fields.forEach((field, index) => field.hidden = step !== index); progress.textContent = `Вопрос ${step + 1} из ${questions.length}`; back.disabled = step === 0; submit.textContent = step === fields.length - 1 ? 'Узнать ориентир' : 'Дальше'; error.textContent = ''; if (focus) fields[step].querySelector('input').focus(); };
+  back.addEventListener('click', () => { if (step > 0) { step--; render(true); } });
+  form.addEventListener('change', () => error.textContent = '');
+  form.addEventListener('submit', event => {
+    event.preventDefault(); if (!fields[step].querySelector('input:checked')) { error.textContent = 'Выбери вариант, который тебе ближе.'; fields[step].querySelector('input').focus(); return; }
+    if (step < fields.length - 1) { step++; render(true); return; }
+    const scores = approaches.map(() => 0);
+    fields.forEach((field, index) => questions[index].answers[Number(field.querySelector('input:checked').value)].weights.forEach((weight, i) => scores[i] += weight));
+    const max = Math.max(...scores), matches = approaches.filter((_, i) => scores[i] === max), winner = matches[0];
+    result.replaceChildren(); const title = document.createElement('h4'); title.textContent = winner.name; const text = document.createElement('p'); text.textContent = winner.text;
+    const note = document.createElement('p'); note.textContent = 'Это ориентир для знакомства, а не рекомендация лечения. Окончательно подход выбирается вместе на встрече.';
+    result.append(title, text, note);
+    if (matches.length > 1) { const tie = document.createElement('p'); tie.textContent = `Ответы также близки к варианту: ${matches.slice(1).map(item => item.name).join(', ')}. При равных баллах первым показан вариант по порядку списка; обсуди оба на знакомстве.`; result.append(tie); }
+    summary = `Хочу обсудить подход к работе. По предпочтениям мне близок вариант: ${winner.name.toLowerCase()}.`;
+    form.hidden = true; result.hidden = false; reset.hidden = false; book.hidden = false; result.tabIndex = -1; result.focus();
+  });
+  reset.addEventListener('click', () => { form.reset(); step = 0; form.hidden = false; result.hidden = true; reset.hidden = true; book.hidden = true; render(true); });
+  book.addEventListener('click', () => transferToRequest(summary)); render();
+})();
+</script>
+<script>
+/* BLOCK: session */
+(() => {
+  const phases = [
+    { title: 'Начало', minutes: 5, psychologist: 'Спрашивает о состоянии и о том, что важно учесть сегодня.', client: 'Рассказывает, как проходит день и с чем приходит на встречу.', optional: 'Не нужно сразу находить «главную проблему» или демонстрировать хорошее настроение.' },
+    { title: 'Запрос', minutes: 10, psychologist: 'Помогает уточнить, чему хочется уделить внимание.', client: 'Выбирает ситуацию или тему; можно сказать, что выбрать пока трудно.', optional: 'Не нужно приносить заранее подготовленный план.' },
+    { title: 'Работа', minutes: 25, psychologist: 'Задаёт вопросы, помогает замечать чувства и реакции, предлагает подходящее упражнение.', client: 'Исследует свой опыт, пробует новые формулировки и замечает отклик.', optional: 'Необязательно соглашаться, выполнять упражнения или говорить о том, к чему нет готовности.' },
+    { title: 'Итоги', minutes: 7, psychologist: 'Предлагает отметить, что было полезно и что осталось открытым.', client: 'Делится впечатлениями; при желании выбирает небольшое наблюдение до следующей встречи.', optional: 'Необязательно уходить с готовым решением или обещать быстрые изменения.' },
+    { title: 'Далее', minutes: 3, psychologist: 'Уточняет следующую дату и организационные вопросы.', client: 'Согласует время или берёт паузу для решения.', optional: 'Необязательно записываться на следующую встречу сразу.' }
+  ];
+  const root = document.querySelector('[data-block="session"]'); if (!root) return;
+  const panel = root.querySelector('#session-one'), track = root.querySelector('.b-session__phases'), descriptions = root.querySelector('.b-session__descriptions');
+  if (!panel || !track || !descriptions) return;
+  panel.setAttribute('data-tabs', ''); let elapsed = 0;
+  phases.forEach((phase, index) => {
+    const button = document.createElement('button'); button.type = 'button'; button.className = 'c-tab b-session__phase'; button.id = `phase-tab-${index}`;
+    button.setAttribute('role', 'tab'); button.setAttribute('aria-controls', `phase-panel-${index}`); button.setAttribute('aria-selected', String(index === 0)); button.tabIndex = index === 0 ? 0 : -1; button.style.setProperty('--phase-weight', String(phase.minutes));
+    const name = document.createElement('strong'); name.textContent = phase.title; const time = document.createElement('span'); time.textContent = `${elapsed}–${elapsed + phase.minutes} мин`; elapsed += phase.minutes; button.append(name, time); track.append(button);
+    const detail = document.createElement('div'); detail.className = 'c-surface l-grid'; detail.id = `phase-panel-${index}`; detail.setAttribute('role', 'tabpanel'); detail.setAttribute('aria-labelledby', button.id); detail.tabIndex = 0; detail.hidden = index !== 0;
+    [['Психолог', phase.psychologist], ['Ты', phase.client], ['Необязательно', phase.optional]].forEach(([label, text]) => { const column = document.createElement('div'); column.className = 'l-stack-sm'; const heading = document.createElement('h3'); heading.textContent = label; const description = document.createElement('p'); description.textContent = text; column.append(heading, description); detail.append(column); }); descriptions.append(detail);
+  });
+})();
+</script>
+<script>
+/* WIDGET: wheel */
+(() => {
+  const spheres = [
+    { name: 'Здоровье', questions: ['Что сейчас больше всего влияет на моё самочувствие?', 'Какую небольшую заботу о себе я могу сделать доступной?'] },
+    { name: 'Работа', questions: ['Что в работе отнимает больше сил, чем даёт?', 'Какое изменение в нагрузке я хочу обсудить?'] },
+    { name: 'Финансы', questions: ['Какая часть финансовой неопределённости меня особенно тревожит?', 'Какой вопрос о деньгах можно прояснить первым?'] },
+    { name: 'Отношения', questions: ['Чего мне сейчас не хватает в близких отношениях?', 'О какой своей потребности я пока не говорю?'] },
+    { name: 'Семья', questions: ['Какие семейные ожидания мне трудно выдерживать?', 'Какую границу я хочу обозначить спокойнее?'] },
+    { name: 'Друзья', questions: ['С кем мне сейчас легко быть собой?', 'Какой формы общения мне не хватает?'] },
+    { name: 'Отдых', questions: ['После чего я действительно чувствую восстановление?', 'Что мешает мне разрешить себе перерыв?'] },
+    { name: 'Развитие', questions: ['Что мне интересно независимо от чужой оценки?', 'Какой небольшой опыт мне хочется попробовать?'] }
+  ];
+  const root = document.querySelector('[data-widget="wheel"]'); if (!root) return;
+  const controls = root.querySelector('.w-wheel__controls'), chart = root.querySelector('svg'), grid = chart.querySelector('.w-wheel__grid'), polygon = chart.querySelector('polygon'), dots = chart.querySelector('.w-wheel__points'), result = root.querySelector('.w-wheel__result');
+  const style = getComputedStyle(document.documentElement), size = Number(style.getPropertyValue('--wheel-viewbox')), radius = Number(style.getPropertyValue('--wheel-radius')), center = size / 2;
+  const duration = parseFloat(style.getPropertyValue('--motion-normal')), ns = 'http://www.w3.org/2000/svg';
+  chart.setAttribute('viewBox', `0 0 ${size} ${size}`);
+  let values = spheres.map(() => 5), shown = [...values], animation = 0, timer = 0;
+  const point = (index, value) => { const angle = -Math.PI / 2 + index * Math.PI / 4; return [center + Math.cos(angle) * radius * value / 10, center + Math.sin(angle) * radius * value / 10]; };
+  [2, 4, 6, 8, 10].forEach(level => { const ring = document.createElementNS(ns, 'polygon'); ring.setAttribute('points', spheres.map((_, i) => point(i, level).join(',')).join(' ')); grid.append(ring); });
+  const points = spheres.map((sphere, index) => {
+    const line = document.createElementNS(ns, 'line'); const end = point(index, 10); line.setAttribute('x1', String(center)); line.setAttribute('y1', String(center)); line.setAttribute('x2', String(end[0])); line.setAttribute('y2', String(end[1])); grid.append(line);
+    const circle = document.createElementNS(ns, 'circle'); circle.classList.add('w-wheel__point'); circle.style.r = 'var(--focus-width)'; dots.append(circle);
+    const label = document.createElementNS(ns, 'text'); const labelPoint = point(index, 11.2); label.setAttribute('x', String(labelPoint[0])); label.setAttribute('y', String(labelPoint[1])); label.setAttribute('text-anchor', 'middle'); label.setAttribute('dominant-baseline', 'central'); label.style.fontSize = 'var(--text-sm)'; label.style.fill = 'var(--text-muted)'; label.textContent = String(index + 1); chart.append(label);
+    const control = document.createElement('div'); control.className = 'w-wheel__control'; const text = document.createElement('label'); text.htmlFor = `wheel-${index}`; text.textContent = `${index + 1}. ${sphere.name}`;
+    const output = document.createElement('output'); output.htmlFor = `wheel-${index}`; output.textContent = '5 / 10'; output.setAttribute('aria-hidden', 'true');
+    const input = document.createElement('input'); input.type = 'range'; input.id = `wheel-${index}`; input.min = '1'; input.max = '10'; input.step = '1'; input.value = '5'; input.setAttribute('aria-valuetext', '5 из 10');
+    input.addEventListener('input', () => { values[index] = Number(input.value); output.textContent = `${input.value} / 10`; input.setAttribute('aria-valuetext', `${input.value} из 10`); draw(true); clearTimeout(timer); timer = setTimeout(describe, duration); });
+    control.append(text, output, input); controls.append(control); return circle;
+  });
+  const draw = (animate) => {
+    cancelAnimationFrame(animation); const start = performance.now(), from = [...shown];
+    const frame = time => { const progress = animate ? Math.min((time - start) / duration, 1) : 1; const eased = 1 - Math.pow(1 - progress, Number(style.getPropertyValue('--motion-chart-power'))); shown = values.map((value, i) => from[i] + (value - from[i]) * eased); polygon.setAttribute('points', shown.map((value, i) => point(i, value).join(',')).join(' ')); points.forEach((circle, i) => { const p = point(i, shown[i]); circle.setAttribute('cx', String(p[0])); circle.setAttribute('cy', String(p[1])); }); if (progress < 1) animation = requestAnimationFrame(frame); };
+    animation = requestAnimationFrame(frame);
+  };
+  const lowest = () => spheres.map((sphere, index) => ({ ...sphere, value: values[index], index })).sort((a, b) => a.value - b.value || a.index - b.index).slice(0, 2);
+  const describe = () => {
+    result.replaceChildren(); const heading = document.createElement('h4'); heading.textContent = 'Две сферы для внимания'; result.append(heading);
+    const tied = new Set(values).size < values.length; const note = document.createElement('p'); note.textContent = tied ? 'При равных оценках первыми показаны сферы по порядку списка. Ты можешь выбрать для обсуждения любые другие.' : 'Низкая оценка — повод для вопроса, а не оценка твоих усилий.'; result.append(note);
+    lowest().forEach(sphere => { const label = document.createElement('strong'); label.textContent = `${sphere.name} · ${sphere.value} из 10`; const list = document.createElement('ul'); sphere.questions.forEach(question => { const item = document.createElement('li'); item.textContent = question; list.append(item); }); const group = document.createElement('div'); group.append(label, list); result.append(group); });
+    chart.querySelector('desc').textContent = spheres.map((sphere, i) => `${sphere.name}: ${values[i]} из 10`).join('; ');
+  };
+  const transfer = () => transferToRequest(`Хочу обсудить баланс в повседневной жизни. Мои оценки: ${spheres.map((sphere, i) => `${sphere.name.toLowerCase()} — ${values[i]}/10`).join(', ')}. В первую очередь хочется уделить внимание сферам: ${lowest().map(sphere => sphere.name.toLowerCase()).join(', ')}.`);
+  root.querySelector('.w-wheel__reset').addEventListener('click', () => { values = spheres.map(() => 5); controls.querySelectorAll('input').forEach(input => { input.value = '5'; input.setAttribute('aria-valuetext', '5 из 10'); }); controls.querySelectorAll('output').forEach(output => output.textContent = '5 / 10'); clearTimeout(timer); draw(true); describe(); });
+  root.querySelector('.w-wheel__transfer').addEventListener('click', transfer); root.querySelector('.w-wheel__book').addEventListener('click', transfer); draw(false); describe();
+})();
+</script>
+<script>
+/* WIDGET: exercises */
+(() => {
+  const patterns = {
+    calm: [{ label: 'Вдох', seconds: 4, from: 'min', to: 'max' }, { label: 'Выдох', seconds: 6, from: 'max', to: 'min' }],
+    square: [{ label: 'Вдох', seconds: 4, from: 'min', to: 'max' }, { label: 'Задержка после вдоха', seconds: 4, from: 'max', to: 'max' }, { label: 'Выдох', seconds: 4, from: 'max', to: 'min' }, { label: 'Задержка после выдоха', seconds: 4, from: 'min', to: 'min' }]
+  };
+  const grounding = [
+    { title: '5 вещей, которые ты видишь', text: 'Посмотри вокруг и назови пять предметов. Можно заметить их цвет, форму или расположение.' },
+    { title: '4 ощущения прикосновения', text: 'Заметь четыре доступных ощущения: опору под стопами, ткань одежды, поверхность стула или температуру воздуха на коже.' },
+    { title: '3 звука', text: 'Найди три звука рядом или вдали. Не нужно искать тишину или оценивать, приятны ли эти звуки.' },
+    { title: '2 запаха', text: 'Попробуй заметить два запаха. Если запахов нет или этот шаг тебе не подходит, назови ещё две детали вокруг.' },
+    { title: '1 вкус', text: 'Заметь вкус во рту или сделай глоток воды. Если это не подходит, выбери ещё одно ощущение опоры.' }
+  ];
+  const root = document.querySelector('[data-widget="exercises"]'); if (!root) return;
+  const pattern = root.querySelector('#breath-pattern'), duration = root.querySelector('#breath-duration'), circle = root.querySelector('.w-exercises__circle'), phaseText = root.querySelector('.w-exercises__phase'), clock = root.querySelector('.w-exercises__clock');
+  const start = root.querySelector('.w-exercises__start'), pause = root.querySelector('.w-exercises__pause'), stop = root.querySelector('.w-exercises__stop'), result = root.querySelector('.w-exercises__result');
+  const tokens = getComputedStyle(document.documentElement), scales = { min: Number(tokens.getPropertyValue('--breath-min-scale')), max: Number(tokens.getPropertyValue('--breath-max-scale')) };
+  let state = 'idle', elapsed = 0, started = 0, frame = 0, animation = null, lastPhase = '', outcome = 'Хочу обсудить способы справляться с напряжением.';
+  const formatTime = seconds => `${String(Math.floor(seconds / 60)).padStart(2, '0')}:${String(seconds % 60).padStart(2, '0')}`;
+  const controls = () => { start.disabled = state === 'running'; start.textContent = state === 'paused' ? 'Продолжить' : 'Старт'; pause.disabled = state !== 'running'; stop.disabled = state === 'idle'; pattern.disabled = state !== 'idle'; duration.disabled = state !== 'idle'; };
+  const finish = completed => {
+    cancelAnimationFrame(frame); animation?.cancel(); animation = null; state = 'idle'; elapsed = 0; lastPhase = ''; controls();
+    phaseText.textContent = completed ? 'Упражнение завершено. Вернись к обычному дыханию.' : 'Упражнение остановлено. Дыши как обычно.';
+    clock.textContent = completed ? '00:00' : formatTime(Number(duration.value));
+    result.textContent = completed ? 'Можно заметить, изменилось ли твоё состояние. Изменений может и не быть — это нормально.' : 'Можно сделать паузу или выбрать другое упражнение.';
+    outcome = completed ? 'Хочу обсудить напряжение и способы поддержки. Мне интересно упражнение с дыханием.' : 'Хочу подобрать комфортные способы справляться с напряжением.';
+  };
+  const tick = now => {
+    const current = elapsed + now - started, total = Number(duration.value) * 1000;
+    if (current >= total) { finish(true); return; }
+    const sequence = patterns[pattern.value], cycle = sequence.reduce((sum, item) => sum + item.seconds, 0); let position = (current / 1000) % cycle;
+    const phase = sequence.find(item => { if (position < item.seconds) return true; position -= item.seconds; return false; }) || sequence[0];
+    if (lastPhase !== phase.label) { phaseText.textContent = phase.label; lastPhase = phase.label; }
+    clock.textContent = formatTime(Math.ceil((total - current) / 1000)); frame = requestAnimationFrame(tick);
+  };
+  const pauseExercise = (message = 'Пауза. Можно дышать как обычно.') => {
+    if (state !== 'running') return;
+    elapsed += performance.now() - started; cancelAnimationFrame(frame); animation?.pause(); state = 'paused'; lastPhase = ''; phaseText.textContent = message; controls();
+  };
+  start.addEventListener('click', () => {
+    if (state === 'running') return;
+    if (state === 'idle') {
+      elapsed = 0; const sequence = patterns[pattern.value], total = sequence.reduce((sum, item) => sum + item.seconds, 0); let offset = 0;
+      const keyframes = [{ transform: `scale(${scales[sequence[0].from]})`, offset: 0 }];
+      sequence.forEach(item => { offset += item.seconds; keyframes.push({ transform: `scale(${scales[item.to]})`, offset: offset / total }); });
+      animation = circle.animate(keyframes, { duration: total * 1000, iterations: Infinity, easing: tokens.getPropertyValue('--motion-linear').trim() });
+    } else animation?.play();
+    state = 'running'; started = performance.now(); result.textContent = ''; controls(); frame = requestAnimationFrame(tick);
+  });
+  pause.addEventListener('click', () => pauseExercise()); stop.addEventListener('click', () => finish(false));
+  duration.addEventListener('change', () => clock.textContent = formatTime(Number(duration.value)));
+  document.addEventListener('visibilitychange', () => { if (document.hidden) pauseExercise('Пауза при переключении страницы. Нажми «Продолжить», когда будет удобно.'); });
+  const hiddenObserver = new MutationObserver(() => { if (root.closest('[hidden]') || root.querySelector('#exercise-breath')?.hidden) pauseExercise('Пауза при смене инструмента. Можно продолжить в любой момент.'); });
+  for (let node = root; node; node = node.parentElement) hiddenObserver.observe(node, { attributes: true, attributeFilter: ['hidden'] });
+  hiddenObserver.observe(root.querySelector('#exercise-breath'), { attributes: true, attributeFilter: ['hidden'] });
+  const card = root.querySelector('.w-exercises__ground'), progress = root.querySelector('.w-exercises__progress'), back = root.querySelector('.w-exercises__back'), next = root.querySelector('.w-exercises__next'), again = root.querySelector('.w-exercises__again');
+  let groundStep = 0;
+  const renderGround = () => {
+    card.replaceChildren(); const title = document.createElement('h4'), text = document.createElement('p'); const complete = groundStep === grounding.length;
+    title.textContent = complete ? 'Упражнение завершено' : grounding[groundStep].title; text.textContent = complete ? 'Заметь, как тебе сейчас. Можно остаться на месте, немного подвигаться или вернуться к своим делам.' : grounding[groundStep].text;
+    card.append(title, text); progress.textContent = complete ? '5 из 5 шагов завершены' : `Шаг ${groundStep + 1} из ${grounding.length} · любой шаг можно пропустить`;
+    back.disabled = groundStep === 0; next.hidden = complete; again.hidden = !complete; next.textContent = groundStep === grounding.length - 1 ? 'Завершить' : 'Дальше';
+    if (complete) { result.textContent = 'Заземление завершено. Это способ направить внимание на окружение, а не проверка твоего состояния.'; outcome = 'Хочу обсудить способы справляться с напряжением. Мне интересно упражнение 5–4–3–2–1.'; }
+  };
+  next.addEventListener('click', () => { groundStep = Math.min(groundStep + 1, grounding.length); renderGround(); if (groundStep === grounding.length) again.focus(); });
+  back.addEventListener('click', () => { groundStep = Math.max(0, groundStep - 1); renderGround(); result.textContent = ''; });
+  again.addEventListener('click', () => { groundStep = 0; renderGround(); result.textContent = ''; next.focus(); });
+  root.querySelector('.w-exercises__book').addEventListener('click', () => transferToRequest(outcome)); renderGround(); controls();
+})();
+</script>
+<script>
+/* WIDGET: cards */
+(() => {
+  const topics = [
+    { key: 'self', name: 'Я и мои потребности', questions: ['Чего мне сейчас не хватает в обычном дне?', 'В какие моменты мне легче замечать свои желания?', 'Как я понимаю, что моей нагрузки слишком много?', 'Что я делаю из интереса, а что — из страха оценки?', 'Какую свою потребность я чаще всего откладываю?', 'Что помогает мне относиться к себе мягче?', 'Когда я чувствую, что могу быть собой?', 'Какой небольшой выбор сегодня может быть в мою пользу?'] },
+    { key: 'relations', name: 'Отношения и границы', questions: ['С кем я могу не подбирать правильные слова?', 'На что я соглашаюсь, хотя хочу отказаться?', 'Как я обычно сообщаю, что мне неприятно?', 'Чего я ожидаю от близких, но не произношу вслух?', 'Какая просьба сейчас могла бы облегчить мою жизнь?', 'Что для меня означает уважение в отношениях?', 'Как я замечаю, что мои границы нарушены?', 'В каком разговоре я хочу лучше услышать себя?'] },
+    { key: 'work', name: 'Работа и отдых', questions: ['Что в работе даёт мне ощущение смысла?', 'По каким признакам я понимаю, что пора остановиться?', 'Как выглядит отдых, после которого мне действительно легче?', 'Какие требования к себе я считаю обязательными?', 'Что я боюсь потерять, если снижу темп?', 'Какую часть нагрузки можно обсудить или разделить?', 'Чему я уделяю силы по привычке, а не по выбору?', 'Какое небольшое завершённое дело хочется признать?'] },
+    { key: 'changes', name: 'Перемены и опоры', questions: ['Что остаётся доступным мне даже в период неопределённости?', 'С какой переменой мне сейчас труднее всего освоиться?', 'О чём мне важно погрустить, прежде чем двигаться дальше?', 'Какую неопределённость можно уменьшить одним вопросом?', 'Чья поддержка сейчас была бы для меня уместной?', 'Что из прежнего опыта я хочу сохранить?', 'Какой следующий шаг достаточно мал, чтобы его попробовать?', 'По каким признакам я замечу, что мне стало немного легче?'] }
+  ];
+  const deck = topics.flatMap(topic => topic.questions.map((text, i) => ({ id: `${topic.key}-${i}`, topic: topic.key, name: topic.name, text })));
+  const root = document.querySelector('[data-widget="cards"]'); if (!root) return;
+  const filter = root.querySelector('select'), question = root.querySelector('.w-cards__question'), counter = root.querySelector('.w-cards__counter'), next = root.querySelector('.w-cards__next'), save = root.querySelector('.w-cards__save'), restart = root.querySelector('.w-cards__restart'), status = root.querySelector('.w-cards__status'), list = root.querySelector('.w-cards__saved');
+  let seen = new Set(), saved = new Set(), current = null;
+  const eligible = () => deck.filter(card => filter.value === 'all' || card.topic === filter.value);
+  const render = () => {
+    const pool = eligible().filter(card => !seen.has(card.id));
+    if (!pool.length) { current = null; question.textContent = 'Все вопросы выбранной темы уже просмотрены.'; save.disabled = true; save.textContent = 'Отложить'; counter.textContent = 'Все вопросы этой темы уже показаны. Можно выбрать другую тему или перемешать колоду заново.'; next.disabled = true; restart.hidden = false; return; }
+    current = pool[Math.floor(Math.random() * pool.length)]; seen.add(current.id); question.textContent = current.text;
+    const tokens = getComputedStyle(document.documentElement); question.animate([{ opacity: 0 }, { opacity: 1 }], { duration: parseFloat(tokens.getPropertyValue('--motion-normal')), easing: tokens.getPropertyValue('--motion-ease').trim() });
+    const remaining = eligible().filter(card => !seen.has(card.id)).length;
+    counter.textContent = `${current.name} · осталось ${remaining} из ${eligible().length} вопросов${remaining === 0 ? '. Все вопросы этой подборки показаны.' : ''}`;
+    next.disabled = remaining === 0; restart.hidden = remaining !== 0; save.disabled = saved.has(current.id); save.textContent = saved.has(current.id) ? 'Отложен' : 'Отложить';
+  };
+  const renderSaved = () => {
+    list.replaceChildren(); deck.filter(card => saved.has(card.id)).forEach(card => { const item = document.createElement('li'); const row = document.createElement('div'); row.className = 'l-row'; const text = document.createElement('span'); text.textContent = card.text; const remove = document.createElement('button'); remove.type = 'button'; remove.className = 'c-button'; remove.textContent = 'Убрать'; remove.setAttribute('aria-label', `Убрать вопрос: ${card.text}`); remove.addEventListener('click', () => { saved.delete(card.id); renderSaved(); status.textContent = 'Вопрос убран из отложенных.'; root.querySelector('summary').focus(); }); row.append(text, remove); item.append(row); list.append(item); });
+    root.querySelector('.w-cards__count').textContent = String(saved.size); root.querySelector('.w-cards__empty').hidden = saved.size > 0;
+    if (current) { save.disabled = saved.has(current.id); save.textContent = saved.has(current.id) ? 'Отложен' : 'Отложить'; }
+  };
+  next.addEventListener('click', () => { status.textContent = ''; render(); }); filter.addEventListener('change', () => { status.textContent = ''; render(); });
+  restart.addEventListener('click', () => { eligible().forEach(card => seen.delete(card.id)); render(); status.textContent = 'Вопросы выбранной темы перемешаны заново.'; next.focus(); });
+  save.addEventListener('click', () => { if (!current) return; saved.add(current.id); renderSaved(); status.textContent = 'Вопрос отложен. Список находится ниже и исчезнет при перезагрузке.'; });
+  const transfer = () => { const selected = saved.size ? deck.filter(card => saved.has(card.id)) : current ? [current] : []; if (!selected.length) { status.textContent = 'Выбери другую тему или перемешай вопросы заново.'; return; } transferToRequest(`Хочу обсудить на встрече следующие вопросы:\n${selected.map(card => `• ${card.text}`).join('\n')}`); };
+  root.querySelector('.w-cards__transfer').addEventListener('click', transfer); root.querySelector('.w-cards__book').addEventListener('click', transfer); render();
+})();
+</script>
+<script>
+/* WIDGET: helper */
+(() => {
+  const steps = [
+    { title: 'Что беспокоит?', type: 'checkbox', options: ['Тревога', 'Напряжение', 'Сниженное настроение', 'Раздражительность', 'Трудности со сном', 'Отношения', 'Границы', 'Рабочая нагрузка', 'Самооценка', 'Утрата', 'Перемены', 'Ощущение застревания'] },
+    { title: 'Как давно это продолжается?', type: 'radio', options: ['Несколько дней', 'Несколько недель', 'Несколько месяцев', 'Больше года', 'Трудно определить'] },
+    { title: 'Что уже есть в твоём опыте?', type: 'checkbox', options: ['Разговоры с близкими', 'Отдых и изменение режима', 'Самостоятельные упражнения', 'Консультации психолога', 'Обращение к врачу', 'Пока ничего из перечисленного'] },
+    { title: 'Чего хочется от работы?', type: 'checkbox', options: ['Лучше понимать себя', 'Снизить напряжение', 'Разобраться в отношениях', 'Научиться обозначать границы', 'Найти посильные изменения', 'Получить поддержку', 'Пока не знаю'] },
+    { title: 'Что ещё важно сказать?', type: 'textarea', options: [] }
+  ];
+  const root = document.querySelector('[data-widget="helper"]'); if (!root) return;
+  const host = root.querySelector('.w-helper__steps'), progress = root.querySelector('.w-helper__progress'), back = root.querySelector('.w-helper__back'), next = root.querySelector('.w-helper__next'), result = root.querySelector('.w-helper__result'), text = root.querySelector('#helper-result'), status = root.querySelector('.w-helper__status');
+  let step = 0;
+  const fields = steps.map((data, index) => {
+    const field = document.createElement('fieldset'); field.className = 'w-helper__step'; const legend = document.createElement('legend'); legend.textContent = data.title; field.append(legend);
+    if (data.type === 'textarea') { const label = document.createElement('label'); label.htmlFor = 'helper-comment'; label.textContent = 'Свободный комментарий · необязательно'; const comment = document.createElement('textarea'); comment.id = 'helper-comment'; comment.maxLength = 1500; field.append(label, comment); }
+    else { const row = document.createElement('div'); row.className = 'l-row'; data.options.forEach((option, optionIndex) => { const label = document.createElement('label'); label.className = 'c-choice'; const input = document.createElement('input'); input.type = data.type; input.name = `helper-${index}`; input.value = option; label.append(input, document.createTextNode(option)); row.append(label);
+      if (index === 2 || index === 3) input.addEventListener('change', () => { if (!input.checked) return; const inputs = [...row.querySelectorAll('input')]; const last = inputs[inputs.length - 1]; if (optionIndex === data.options.length - 1) inputs.slice(0, -1).forEach(item => item.checked = false); else last.checked = false; });
+    }); field.append(row); }
+    host.append(field); return field;
+  });
+  const render = (focus = false) => { fields.forEach((field, index) => field.hidden = index !== step); progress.textContent = `Шаг ${step + 1} из ${steps.length}`; back.disabled = step === 0; next.textContent = step === steps.length - 1 ? 'Собрать текст' : 'Дальше'; if (focus) fields[step].querySelector('input, textarea')?.focus(); };
+  const compose = () => {
+    const answers = fields.map(field => [...field.querySelectorAll('input:checked')].map(input => input.value.toLowerCase()));
+    const parts = ['Хочу записаться на консультацию.'];
+    if (answers[0].length) parts.push(`Меня беспокоят следующие темы: ${answers[0].join(', ')}.`);
+    if (answers[1].length) parts.push(answers[1][0] === 'трудно определить' ? 'Мне трудно определить, как давно это продолжается.' : `Это продолжается ${answers[1][0]}.`);
+    if (answers[2].length) parts.push(answers[2][0] === 'пока ничего из перечисленного' ? 'Пока не получается найти подходящий способ поддержки.' : `В моём опыте уже есть: ${answers[2].join(', ')}.`);
+    if (answers[3].length) parts.push(answers[3][0] === 'пока не знаю' ? 'Ожидания от работы хочется уточнить вместе.' : `От работы хочется следующего: ${answers[3].join(', ')}.`);
+    const comment = fields[4].querySelector('textarea').value.trim(); if (comment) parts.push(`Ещё важно: ${comment}`);
+    return parts.join('\n\n');
+  };
+  back.addEventListener('click', () => { if (step > 0) { step--; render(true); } });
+  next.addEventListener('click', () => { if (step < steps.length - 1) { step++; render(true); return; } text.value = compose(); result.hidden = false; host.hidden = true; back.hidden = true; next.hidden = true; progress.textContent = 'Текст готов — проверь и при желании измени'; status.textContent = 'Текст составлен из выбранных ответов.'; text.focus(); });
+  root.querySelector('.w-helper__revise').addEventListener('click', () => { result.hidden = true; host.hidden = false; back.hidden = false; next.hidden = false; step = 0; status.textContent = 'При повторной сборке текст будет составлен заново из ответов.'; render(true); });
+  root.querySelector('.w-helper__copy').addEventListener('click', async () => {
+    if (!text.value.trim()) { status.textContent = 'Сначала добавь хотя бы пару слов.'; text.focus(); return; }
+    try { if (!navigator.clipboard?.writeText) throw new Error('Clipboard unavailable'); await navigator.clipboard.writeText(text.value); status.textContent = 'Текст скопирован.'; }
+    catch { text.focus(); text.select(); let copied = false; try { copied = document.execCommand('copy'); } catch {} status.textContent = copied ? 'Текст скопирован.' : 'Текст выделен. Нажми Ctrl+C или ⌘C, либо выбери «Копировать» в меню выделения.'; }
+  });
+  const insert = () => { if (!text.value.trim()) { status.textContent = 'Напиши пару слов, чтобы перенести их в форму.'; text.focus(); return; } transferToRequest(text.value); status.textContent = document.getElementById('booking-form') ? 'Текст добавлен в поле запроса.' : 'Текст готов. Его можно скопировать.'; };
+  root.querySelector('.w-helper__insert').addEventListener('click', insert); root.querySelector('.w-helper__book').addEventListener('click', insert); render();
+})();
+</script>
+<script>
+/* BLOCK: pricing */
+(() => {
+  const formats = { online: { single: '4 500 ₽', package: '16 000 ₽', unit: '4 000 ₽ за встречу. Для регулярной работы после знакомства.', description: 'Видеосвязь из тихого места. Ссылку отправляю перед встречей.' }, office: { single: '5 000 ₽', package: '18 000 ₽', unit: '4 500 ₽ за встречу. Аренда кабинета включена в стоимость.', description: 'Москва, район Сокол. Адрес кабинета сообщаю после согласования времени. Знакомство — онлайн.' } };
+  const root = document.querySelector('[data-block="pricing"]'); if (!root) return;
+  root.querySelectorAll('[name=price-format]').forEach(input => input.addEventListener('change', () => { const format = formats[input.value]; root.querySelectorAll('[data-price]').forEach(element => element.textContent = format[element.dataset.price]); root.querySelector('.b-pricing__format').textContent = format.description; }));
+  root.querySelectorAll('[data-plan]').forEach(link => link.addEventListener('click', () => {
+    const form = document.getElementById('booking-form'); if (!form) return;
+    const plan = form.querySelector('#booking-plan'), format = form.querySelector('#booking-format');
+    if (plan) plan.value = link.dataset.plan;
+    if (format) { format.value = link.dataset.plan === 'intro' ? 'online' : root.querySelector('[name=price-format]:checked').value; format.dispatchEvent(new Event('change')); }
+    plan?.dispatchEvent(new Event('change')); form.hidden = false; const success = document.getElementById('booking-success'); if (success) success.hidden = true;
+  }));
+})();
+</script>
+<script>
+/* BLOCK: booking */
+(() => {
+  const contactTypes = {
+    messenger: { label: 'Номер телефона или имя в мессенджере', hint: 'Укажи название мессенджера и номер или имя пользователя.', type: 'text', inputmode: 'text' },
+    phone: { label: 'Номер телефона', hint: 'Укажи знак +, код страны и номер телефона.', type: 'tel', inputmode: 'tel' },
+    email: { label: 'Адрес электронной почты', hint: 'Проверь адрес: ответ будет направлен на него в рабочей версии сайта.', type: 'email', inputmode: 'email' }
+  };
+  const root = document.querySelector('[data-block="booking"]'), form = root?.querySelector('#booking-form'); if (!root || !form) return;
+  const daysHost = form.querySelector('.b-booking__days'), method = form.querySelector('#booking-method'), contact = form.querySelector('#booking-contact'), name = form.querySelector('#booking-name'), format = form.querySelector('#booking-format'), plan = form.querySelector('#booking-plan'), consent = form.querySelector('#booking-consent');
+  const success = root.querySelector('#booking-success'), summary = root.querySelector('#booking-summary'), errors = root.querySelector('#booking-errors');
+  let dateKey = '';
+  const moscowDate = () => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Moscow', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+  const makeDays = () => {
+    const today = moscowDate(); if (today === dateKey) return;
+    dateKey = today; const selected = new Set([...daysHost.querySelectorAll('input:checked')].map(input => input.value)); daysHost.replaceChildren();
+    const cursor = new Date(`${today}T12:00:00Z`); let added = 0;
+    while (added < 7) { cursor.setUTCDate(cursor.getUTCDate() + 1); if (cursor.getUTCDay() === 0 || cursor.getUTCDay() === 6) continue;
+      const value = cursor.toISOString().slice(0, 10), label = document.createElement('label'); label.className = 'c-choice'; const input = document.createElement('input'); input.type = 'checkbox'; input.name = 'day'; input.value = value; input.checked = selected.has(value);
+      const full = new Intl.DateTimeFormat('ru-RU', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' }).format(cursor); input.setAttribute('aria-label', full);
+      label.append(input, document.createTextNode(new Intl.DateTimeFormat('ru-RU', { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC' }).format(cursor))); daysHost.append(label); added++;
+    }
+  };
+  const setContact = () => { const data = contactTypes[method.value]; root.querySelector('#contact-label').textContent = data.label; root.querySelector('#contact-hint').textContent = data.hint; contact.type = data.type; contact.inputMode = data.inputmode; contact.removeAttribute('aria-invalid'); root.querySelector('#error-contact').textContent = ''; };
+  method.addEventListener('change', setContact);
+  plan.addEventListener('change', () => { if (plan.value === 'intro') format.value = 'online'; format.disabled = plan.value === 'intro'; });
+  const showError = (key, message, target) => { root.querySelector(`#error-${key}`).textContent = message; target.setAttribute('aria-invalid', String(Boolean(message))); };
+  const validate = () => {
+    makeDays(); const issues = [];
+    const check = (key, invalid, message, target) => { showError(key, invalid ? message : '', target); if (invalid) issues.push(target); };
+    check('name', !name.value.trim(), 'Напиши имя или то, как к тебе обращаться.', name);
+    const value = contact.value.trim(), digits = value.replace(/\D/g, '');
+    let contactValid = value.length >= 3 && value.length <= 120;
+    if (method.value === 'email') contactValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value);
+    if (method.value === 'phone') contactValid = /^\+?[\d\s()\-]+$/.test(value) && digits.length >= 10 && digits.length <= 15;
+    if (method.value === 'messenger') contactValid = value.length >= 5 && /[\p{L}\d]/u.test(value) && (value.includes('@') || /\d{3}/.test(value.replace(/[\s()\-]/g, '')) || value.split(/\s+/).length > 1);
+    check('contact', !contactValid, method.value === 'email' ? 'Проверь почту: нужен адрес с @ и доменом.' : method.value === 'phone' ? 'Укажи телефон: от 10 до 15 цифр, с кодом страны.' : 'Укажи мессенджер и контакт: номер, @имя или имя пользователя.', contact);
+    const dayGroup = root.querySelector('#booking-days'), periodGroup = root.querySelector('#booking-periods');
+    check('days', !form.querySelector('[name=day]:checked'), 'Выбери хотя бы один удобный день.', dayGroup);
+    check('periods', !form.querySelector('[name=period]:checked'), 'Выбери хотя бы одну часть дня.', periodGroup);
+    check('consent', !consent.checked, 'Подтверди согласие, чтобы проверить заявку.', consent);
+    return issues;
+  };
+  form.addEventListener('input', event => { const target = event.target; if (target === name) showError('name', '', name); if (target === contact) showError('contact', '', contact); errors.textContent = ''; });
+  form.addEventListener('change', event => { const target = event.target; if (target.name === 'day') showError('days', '', root.querySelector('#booking-days')); if (target.name === 'period') showError('periods', '', root.querySelector('#booking-periods')); if (target === consent) showError('consent', '', consent); });
+  form.addEventListener('submit', event => {
+    event.preventDefault(); const issues = validate();
+    if (issues.length) { errors.textContent = `Нужно проверить поля: ${issues.length}. Подсказки показаны рядом с ними.`; (issues[0].querySelector('input') || issues[0]).focus(); return; }
+    const days = [...form.querySelectorAll('[name=day]:checked')].map(input => input.getAttribute('aria-label'));
+    const periods = [...form.querySelectorAll('[name=period]:checked')].map(input => input.value);
+    summary.textContent = `${name.value.trim()}, выбран формат: ${format.value === 'office' ? 'очно в Москве' : 'онлайн'}. ${plan.options[plan.selectedIndex].text}. Пожелания: ${days.join('; ')}; ${periods.join(', ')} по Москве. Контакт: ${contact.value.trim()}.`;
+    form.hidden = true; success.hidden = false; success.focus();
+  });
+  root.querySelector('#booking-edit')?.addEventListener('click', () => { success.hidden = true; form.hidden = false; name.focus(); });
+  const reset = () => { form.reset(); format.disabled = false; dateKey = ''; makeDays(); setContact(); form.hidden = false; success.hidden = true; form.querySelectorAll('[aria-invalid]').forEach(element => element.removeAttribute('aria-invalid')); form.querySelectorAll('.c-error, .c-status').forEach(element => element.textContent = ''); };
+  window.addEventListener('pageshow', event => { if (event.persisted) { reset(); } else makeDays(); });
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) makeDays(); });
+  makeDays(); setContact();
+})();
+</script>
+<script>
+/* BLOCK: tabs */
+(() => {
+  document.querySelectorAll('[data-tabs]').forEach(root => {
+    const list = [...root.querySelectorAll('[role=tablist]')].find(element => element.closest('[data-tabs]') === root); if (!list) return;
+    const tabs = [...list.querySelectorAll('[role=tab]')].filter(tab => document.getElementById(tab.getAttribute('aria-controls')));
+    if (!tabs.length) { list.hidden = true; return; }
+    const activate = (tab, focus = false) => {
+      tabs.forEach(item => { const selected = item === tab; item.setAttribute('aria-selected', String(selected)); item.tabIndex = selected ? 0 : -1; const panel = document.getElementById(item.getAttribute('aria-controls')); if (panel) panel.hidden = !selected; });
+      if (focus) tab.focus();
+    };
+    tabs.forEach((tab, index) => {
+      tab.addEventListener('click', () => activate(tab));
+      tab.addEventListener('keydown', event => {
+        const vertical = list.getAttribute('aria-orientation') === 'vertical'; const prev = vertical ? 'ArrowUp' : 'ArrowLeft', next = vertical ? 'ArrowDown' : 'ArrowRight'; let target;
+        if (event.key === prev) target = tabs[(index - 1 + tabs.length) % tabs.length];
+        if (event.key === next) target = tabs[(index + 1) % tabs.length];
+        if (event.key === 'Home') target = tabs[0]; if (event.key === 'End') target = tabs[tabs.length - 1];
+        if (target) { event.preventDefault(); activate(target, true); }
+      });
+    });
+    activate(tabs.find(tab => tab.getAttribute('aria-selected') === 'true') || tabs[0]);
+  });
+})();
+</script>
+<script>
+/* BLOCK: dialogs */
+(() => {
+  document.querySelectorAll('[data-dialog]').forEach(button => {
+    const dialog = document.getElementById(button.dataset.dialog); if (!(dialog instanceof HTMLDialogElement)) return;
+    button.addEventListener('click', () => { if (!dialog.open) dialog.showModal(); });
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "name": "mini-tools",
+  "private": true,
+  "description": "Проверки первого экрана и типографики для референсов и демо Mini",
+  "scripts": {
+    "check:hero": "node check-hero.js",
+    "check:type": "node check-type.js"
+  },
+  "dependencies": { "playwright": "*" }
+}

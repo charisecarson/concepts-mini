@@ -1,0 +1,1310 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Алина Северцева — гештальт-терапевт, онлайн-консультации</title>
+<meta name="description" content="Индивидуальная онлайн-терапия для взрослых: тревога и эмоции, самооценка, отношения с близкими, решения и перемены. Бесплатное знакомство 15 минут.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --c-bg:#F7F3EE;
+  --c-surface:#FFFDF9;
+  --c-sand:#EFE7DC;
+  --c-sand-deep:#E0D2BF;
+  --c-sage:#7F9474;
+  --c-sage-soft:#E2E8DA;
+  --c-sage-deep:#3D4A39;
+  --c-sage-ink:#2E382B;
+  --c-clay:#B06C4B;
+  --c-clay-text:#94553A;
+  --c-clay-soft:#F4E4D9;
+  --c-ink:#272522;
+  --c-muted:#5D5952;
+  --c-line:#E1D8CC;
+  --c-on-dark:#F7F3EE;
+  --c-on-dark-muted:#D0D8C9;
+  --c-error:#A63D2A;
+  --c-error-soft:#FBEFEB;
+
+  --f-serif:"Lora",Georgia,"Times New Roman",serif;
+  --f-sans:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+
+  --fs-xl:clamp(2.375rem,1.65rem + 3.1vw,4.25rem);
+  --fs-l:clamp(1.875rem,1.5rem + 1.6vw,2.75rem);
+  --fs-m:clamp(1.25rem,1.15rem + .45vw,1.5rem);
+  --fs-base:1.0625rem;
+  --fs-s:.9375rem;
+
+  --r-s:12px;
+  --r-m:20px;
+  --r-l:32px;
+  --r-xl:clamp(32px,5vw,56px);
+  --r-full:999px;
+
+  --shadow-s:0 2px 10px -4px rgba(46,56,43,.14);
+  --shadow-m:0 22px 48px -24px rgba(46,56,43,.32);
+  --maxw:1200px;
+  --gutter:clamp(16px,4vw,40px);
+  --sec:clamp(72px,10vw,128px);
+  --ease:cubic-bezier(.22,.61,.36,1);
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:88px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--c-bg);color:var(--c-ink);font:400 var(--fs-base)/1.65 var(--f-sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+h1,h2,h3,h4{font-family:var(--f-serif);font-weight:500;line-height:1.15;margin:0;letter-spacing:-.01em}
+h1{font-size:var(--fs-xl);line-height:1.08}
+h2{font-size:var(--fs-l)}
+h3,h4{font-size:var(--fs-m)}
+p{margin:0 0 1em}
+p:last-child{margin-bottom:0}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:.2em;text-decoration-color:var(--c-sand-deep);transition:text-decoration-color .25s,color .25s}
+a:hover{text-decoration-color:currentColor}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--c-clay);outline-offset:3px;border-radius:6px}
+em.accent{font-style:italic;color:var(--c-clay)}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.wrap{max-width:var(--maxw);margin-inline:auto;padding-inline:var(--gutter)}
+.sec{padding-block:var(--sec)}
+.sec__head{max-width:720px;margin-bottom:clamp(32px,5vw,56px)}
+.lead{color:var(--c-muted);margin-top:16px}
+.muted{color:var(--c-muted)}
+.small{font-size:var(--fs-s)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:14px 26px;border-radius:var(--r-full);border:1.5px solid transparent;font-size:var(--fs-s);font-weight:600;line-height:1.2;text-decoration:none;text-align:center;cursor:pointer;transition:background-color .25s,color .25s,border-color .25s,box-shadow .25s}
+.btn--primary{background:var(--c-sage-deep);color:var(--c-on-dark)}
+.btn--primary:hover{background:var(--c-sage-ink);box-shadow:var(--shadow-s)}
+.btn--ghost{border-color:var(--c-ink);color:var(--c-ink);background:transparent}
+.btn--ghost:hover{background:var(--c-ink);color:var(--c-on-dark)}
+.btn--light{background:var(--c-on-dark);color:var(--c-sage-deep)}
+.btn--light:hover{background:var(--c-sand)}
+.btn--outline-light{border-color:var(--c-on-dark-muted);color:var(--c-on-dark)}
+.btn--outline-light:hover{background:var(--c-on-dark);color:var(--c-sage-deep)}
+.btn[disabled]{opacity:.7;cursor:progress}
+
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:var(--d,0s)}
+.js .rv.in{opacity:1;transform:none}
+
+/* header */
+.hdr{position:sticky;top:0;z-index:60;background:rgba(247,243,238,.9);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid transparent;transition:border-color .3s}
+.hdr.scrolled{border-color:var(--c-line)}
+.hdr__in{display:flex;align-items:center;justify-content:space-between;gap:24px;height:72px}
+.logo{display:inline-flex;align-items:center;gap:12px;font-family:var(--f-serif);font-size:var(--fs-m);line-height:1;text-decoration:none;color:var(--c-ink);white-space:nowrap}
+.logo svg{width:30px;height:30px;flex:none;color:var(--c-sage-deep)}
+.nav{display:none}
+.nav ul{display:flex;gap:clamp(16px,2vw,30px);list-style:none;margin:0;padding:0}
+.nav a{font-size:var(--fs-s);font-weight:500;text-decoration:none;padding:6px 0;border-bottom:1.5px solid transparent;transition:border-color .25s,color .25s}
+.nav a:hover{border-color:var(--c-clay)}
+.hdr__cta{display:none}
+.burger{width:48px;height:48px;border:1.5px solid var(--c-line);border-radius:50%;background:transparent;display:grid;place-content:center;gap:6px;cursor:pointer;transition:border-color .25s,background-color .25s}
+.burger:hover{border-color:var(--c-sand-deep);background:var(--c-sand)}
+.burger span{display:block;width:18px;height:1.5px;background:var(--c-ink);transition:transform .35s var(--ease)}
+.burger[aria-expanded="true"] span:first-child{transform:translateY(3.75px) rotate(45deg)}
+.burger[aria-expanded="true"] span:last-child{transform:translateY(-3.75px) rotate(-45deg)}
+.mnav{position:absolute;left:0;right:0;top:100%;display:grid;grid-template-rows:0fr;background:var(--c-bg);border-bottom:1px solid transparent;transition:grid-template-rows .45s var(--ease),border-color .3s}
+.mnav.open{grid-template-rows:1fr;border-color:var(--c-line)}
+.mnav__in{overflow:hidden}
+.mnav__pad{padding:8px var(--gutter) 28px}
+.mnav ul{list-style:none;margin:0 0 20px;padding:0}
+.mnav li a{display:block;padding:12px 0;font-family:var(--f-serif);font-size:var(--fs-m);text-decoration:none;border-bottom:1px solid var(--c-line)}
+.mnav .btn{width:100%}
+@media(min-width:1080px){
+  .nav,.hdr__cta{display:block}
+  .hdr__cta{display:inline-flex;min-height:46px;padding:10px 22px}
+  .burger,.mnav{display:none}
+}
+
+/* photo placeholders */
+.ph{position:relative;overflow:hidden;background:var(--c-sand);isolation:isolate}
+.ph::before{content:"";position:absolute;inset:12px;border:1px solid rgba(93,89,82,.16);border-radius:inherit;z-index:2;pointer-events:none}
+.ph__sil{position:absolute;left:0;right:0;bottom:0;width:100%;height:auto;color:var(--c-sand-deep);z-index:0}
+.ph__cap{position:absolute;left:50%;bottom:24px;transform:translateX(-50%);z-index:3;font-size:var(--fs-s);font-weight:500;color:var(--c-muted);background:rgba(255,253,249,.82);padding:6px 14px;border-radius:var(--r-full);white-space:nowrap}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+
+/* hero */
+.hero{padding-block:clamp(36px,6vw,80px) var(--sec)}
+.hero__grid{display:grid;gap:56px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;margin-bottom:24px;font-size:var(--fs-s);font-weight:600;color:var(--c-muted)}
+.eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--c-sage)}
+.hero__lead{max-width:560px;margin:24px 0 32px;color:var(--c-muted)}
+.hero__actions{display:flex;flex-wrap:wrap;gap:12px}
+.hero__note{margin-top:14px;font-size:var(--fs-s);color:var(--c-muted)}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:44px 0 0;padding-top:28px;border-top:1px solid var(--c-line)}
+.facts div{min-width:0}
+.facts dt{font-family:var(--f-serif);font-size:var(--fs-m);line-height:1.2;white-space:nowrap}
+.facts dd{margin:4px 0 0;font-size:var(--fs-s);color:var(--c-muted);line-height:1.4}
+.hero__visual{position:relative;width:100%;max-width:470px;justify-self:center;margin-bottom:48px}
+.hero__disc{position:absolute;top:8%;right:-10px;width:58%;aspect-ratio:1;border-radius:50%;background:var(--c-sage-soft);z-index:-1}
+.ph--arch{aspect-ratio:4/5;border-radius:var(--r-full) var(--r-full) var(--r-l) var(--r-l)}
+.slots{position:absolute;left:14px;bottom:-40px;z-index:4;width:min(290px,84%);padding:20px 22px;background:var(--c-surface);border-radius:var(--r-m);box-shadow:var(--shadow-m)}
+.slots__t{display:flex;align-items:center;gap:10px;margin-bottom:10px;font-size:var(--fs-s);font-weight:700}
+.slots__t::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--c-sage);box-shadow:0 0 0 4px var(--c-sage-soft);animation:pulse 2.6s ease-in-out infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 7px rgba(226,232,218,.35)}}
+.slots ul{list-style:none;margin:0 0 10px;padding:0}
+.slots li{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px dashed var(--c-line);font-size:var(--fs-s)}
+.slots li:last-child{border-bottom:0}
+.slots li b{font-weight:600}
+.slots__f{font-size:var(--fs-s);color:var(--c-muted);line-height:1.45}
+@media(min-width:960px){
+  .hero__grid{grid-template-columns:1.08fr .92fr;align-items:center;gap:72px}
+  .hero__visual{margin-bottom:0}
+  .hero__disc{right:-36px}
+  .slots{left:-48px;bottom:56px}
+}
+
+/* requests */
+.req-grid{display:grid;gap:20px}
+.req{padding:clamp(26px,3.4vw,40px);background:var(--c-surface);border:1px solid var(--c-line);border-radius:var(--r-l)}
+.req__top{display:flex;align-items:baseline;gap:14px;margin-bottom:12px}
+.req__num{font-family:var(--f-serif);font-style:italic;font-size:var(--fs-m);color:var(--c-clay-text)}
+.req p{color:var(--c-muted)}
+.quotes{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:20px 0 0;padding:0}
+.quotes li{padding:9px 16px;background:var(--c-bg);border-radius:var(--r-m) var(--r-m) var(--r-m) 4px;font-size:var(--fs-s);line-height:1.45}
+.req-more{margin-top:28px;max-width:820px}
+@media(min-width:760px){.req-grid{grid-template-columns:1fr 1fr}}
+
+/* accordion */
+.acc{border-bottom:1px solid var(--c-line)}
+.acc:first-child{border-top:1px solid var(--c-line)}
+.acc__h{margin:0;font:inherit}
+.acc__btn{width:100%;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:20px 0;background:none;border:0;text-align:left;font-size:var(--fs-base);font-weight:600;cursor:pointer;transition:color .25s}
+.acc__btn:hover{color:var(--c-clay-text)}
+.acc--lg .acc__btn{font-family:var(--f-serif);font-size:var(--fs-m);font-weight:500;line-height:1.3;padding:24px 0}
+.acc__ic{position:relative;flex:none;width:34px;height:34px;border:1px solid var(--c-sand-deep);border-radius:50%;transition:background-color .3s,border-color .3s}
+.acc__btn:hover .acc__ic{background:var(--c-sand)}
+.acc__ic::before,.acc__ic::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:1.5px;margin:-.75px 0 0 -6px;background:currentColor;transition:transform .4s var(--ease)}
+.acc__ic::after{transform:rotate(90deg)}
+.acc.open .acc__ic{background:var(--c-sage-deep);border-color:var(--c-sage-deep);color:var(--c-on-dark)}
+.acc.open .acc__ic::after{transform:rotate(0)}
+.acc__panel{display:grid;grid-template-rows:1fr;transition:grid-template-rows .45s var(--ease)}
+.js .acc:not(.open) .acc__panel{grid-template-rows:0fr}
+.acc__inner{overflow:hidden}
+.acc__body{padding:0 0 24px;color:var(--c-muted);max-width:68ch}
+.acc__body ul{margin:0;padding-left:20px}
+.acc__body li{margin-bottom:6px}
+.edu{list-style:none;margin:0;padding:0!important}
+.edu li{display:grid;grid-template-columns:96px 1fr;gap:12px;padding:10px 0;border-bottom:1px dashed var(--c-line)}
+.edu li:last-child{border-bottom:0}
+.edu b{font-weight:600;color:var(--c-ink)}
+
+/* about */
+.about{display:grid;gap:56px}
+.about__media{position:relative;width:100%;max-width:440px;margin-bottom:40px}
+.ph--about{aspect-ratio:3/4;border-radius:220px 220px var(--r-l) var(--r-l)}
+.ph--round{position:absolute;right:-4%;bottom:-40px;width:42%;aspect-ratio:1;border-radius:50%;border:8px solid var(--c-bg);background:var(--c-sage-soft)}
+.ph--round .ph__cap{bottom:50%;transform:translate(-50%,50%)}
+.about__text h2{margin-bottom:24px}
+.about__sign{font-family:var(--f-serif);font-style:italic;font-size:var(--fs-m);color:var(--c-clay-text);margin:8px 0 36px}
+@media(min-width:960px){
+  .about{grid-template-columns:.85fr 1.15fr;gap:88px;align-items:start}
+  .about__media{position:sticky;top:110px;margin-bottom:0}
+  .ph--round{right:-14%}
+}
+
+/* process */
+.panel-sec{margin-inline:clamp(0px,1.6vw,24px);border-radius:var(--r-xl)}
+.panel-sec--sand{background:var(--c-sand)}
+.steps{display:grid;gap:28px;list-style:none;margin:0 0 clamp(48px,6vw,72px);padding:0;counter-reset:st}
+.steps li{position:relative;padding-left:64px;counter-increment:st}
+.steps li::before{content:counter(st);position:absolute;left:0;top:-4px;width:44px;height:44px;display:grid;place-items:center;border:1px solid var(--c-sand-deep);border-radius:50%;background:var(--c-bg);font-family:var(--f-serif);font-size:var(--fs-m)}
+.steps h3{font-family:var(--f-sans);font-size:var(--fs-base);font-weight:700;margin-bottom:6px;letter-spacing:0}
+.steps p{color:var(--c-muted)}
+@media(min-width:900px){
+  .steps{grid-template-columns:repeat(4,1fr);gap:32px}
+  .steps li{padding:68px 0 0}
+  .steps li::after{content:"";position:absolute;top:18px;left:56px;right:-20px;height:1px;background:var(--c-sand-deep)}
+  .steps li:last-child::after{display:none}
+}
+.first{padding:clamp(24px,4vw,48px);background:var(--c-surface);border-radius:var(--r-l)}
+.first__head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 24px}
+.first__head p{margin:0;color:var(--c-muted);font-size:var(--fs-s)}
+.tl{margin:28px 0 8px}
+.tl__bar{display:flex;gap:4px;height:16px}
+.tl__seg{border-radius:var(--r-full);background:var(--c-sand-deep);cursor:pointer;transition:background-color .35s}
+.tl__seg:hover{background:var(--c-sage)}
+.tl__seg.is-active{background:var(--c-clay)}
+.tl__scale{position:relative;height:26px;margin-top:10px;font-size:var(--fs-s);color:var(--c-muted)}
+.tl__scale span{position:absolute;top:0;transform:translateX(-50%);white-space:nowrap}
+.tl__scale span:first-child{transform:none}
+.tl__scale span:last-child{transform:translateX(-100%)}
+.tl-tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+.tl-tab{display:grid;gap:2px;padding:14px 16px;text-align:left;background:transparent;border:1.5px solid var(--c-line);border-radius:var(--r-m);cursor:pointer;transition:background-color .3s,border-color .3s}
+.tl-tab:hover{border-color:var(--c-sage)}
+.tl-tab[aria-selected="true"]{background:var(--c-clay-soft);border-color:var(--c-clay)}
+.tl-tab__min{font-size:var(--fs-s);color:var(--c-muted)}
+.tl-tab__t{font-size:var(--fs-base);font-weight:600;line-height:1.3}
+.tl-panels{display:grid;margin-top:24px}
+.tl-panel{grid-area:1/1;opacity:0;visibility:hidden;transition:opacity .45s var(--ease),visibility .45s}
+.tl-panel.is-active{opacity:1;visibility:visible}
+.tl-panel p{color:var(--c-muted);max-width:70ch}
+.tl-ex{margin-top:14px;padding-left:18px;border-left:2px solid var(--c-clay);font-family:var(--f-serif);font-style:italic;color:var(--c-ink)}
+@media(min-width:900px){.tl-tabs{grid-template-columns:repeat(4,1fr)}}
+.prep{display:grid;gap:32px;margin-top:clamp(48px,6vw,72px)}
+.prep > div{padding-top:24px;border-top:1px solid var(--c-sand-deep)}
+.prep h3{margin-bottom:12px}
+.prep p{color:var(--c-muted)}
+@media(min-width:900px){.prep{grid-template-columns:repeat(3,1fr);gap:40px}}
+
+/* prices */
+.prices__top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:40px}
+.prices__top .sec__head{margin-bottom:0}
+.seg{position:relative;display:grid;grid-template-columns:1fr 1fr;padding:4px;background:var(--c-sand);border-radius:var(--r-full)}
+.seg::before{content:"";position:absolute;top:4px;bottom:4px;left:4px;width:calc(50% - 4px);background:var(--c-surface);border-radius:var(--r-full);box-shadow:var(--shadow-s);transition:transform .4s var(--ease)}
+.seg[data-cur="eur"]::before{transform:translateX(100%)}
+.seg__btn{position:relative;z-index:1;min-height:44px;padding:8px 18px;background:none;border:0;border-radius:var(--r-full);font-size:var(--fs-s);font-weight:600;color:var(--c-muted);cursor:pointer;white-space:nowrap;transition:color .3s}
+.seg__btn[aria-pressed="true"]{color:var(--c-ink)}
+.seg__btn:hover{color:var(--c-ink)}
+.plans{display:grid;gap:20px}
+.plan{display:flex;flex-direction:column;gap:18px;padding:clamp(28px,3vw,40px);background:var(--c-surface);border:1px solid var(--c-line);border-radius:var(--r-l);transition:box-shadow .3s}
+.plan:hover{box-shadow:var(--shadow-m)}
+.plan--main{background:var(--c-sage-deep);border-color:transparent;color:var(--c-on-dark)}
+.plan__meta{font-size:var(--fs-s);color:var(--c-muted);margin-top:4px}
+.plan--main .plan__meta,.plan--main .plan__desc{color:var(--c-on-dark-muted)}
+.price{display:block;font-family:var(--f-serif);font-size:var(--fs-l);line-height:1.1;transition:opacity .2s}
+.swap{opacity:0}
+.plan__desc{color:var(--c-muted)}
+.plan ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.plan li{position:relative;padding-left:24px}
+.plan li::before{content:"";position:absolute;left:4px;top:.68em;width:8px;height:8px;border-radius:50%;background:var(--c-sage)}
+.plan--main li::before{background:var(--c-clay-soft)}
+.plan .btn{margin-top:auto}
+.soft-note{margin-top:28px;padding:20px 24px;background:var(--c-sage-soft);border-radius:var(--r-m);max-width:820px}
+.terms{margin-top:28px;max-width:820px}
+.terms dl{margin:0;display:grid;gap:14px}
+.terms dt{font-weight:600;color:var(--c-ink)}
+.terms dd{margin:2px 0 0}
+@media(min-width:960px){.plans{grid-template-columns:repeat(3,1fr)}}
+
+/* wheel */
+.wheel{display:grid;gap:40px;grid-template-areas:"list" "dia" "res"}
+.wheel__list{grid-area:list;display:grid;gap:20px}
+.sl{display:grid;gap:10px}
+.sl__top{display:flex;align-items:center;gap:12px}
+.sl__num{flex:none;width:30px;height:30px;display:grid;place-items:center;border-radius:50%;background:var(--c-sand);font-size:var(--fs-s);font-weight:700;transition:background-color .3s,color .3s}
+.sl.is-low .sl__num{background:var(--c-clay);color:var(--c-surface)}
+.sl__name{flex:1;font-weight:500}
+.sl__val{font-family:var(--f-serif);font-size:var(--fs-m);min-width:2ch;text-align:right}
+.range{-webkit-appearance:none;appearance:none;width:100%;height:28px;margin:0;background:transparent;cursor:pointer;--p:44.4%}
+.range::-webkit-slider-runnable-track{height:6px;border-radius:var(--r-full);background:linear-gradient(to right,var(--c-sage-deep) var(--p),var(--c-sand-deep) var(--p))}
+.range::-moz-range-track{height:6px;border-radius:var(--r-full);background:var(--c-sand-deep)}
+.range::-moz-range-progress{height:6px;border-radius:var(--r-full);background:var(--c-sage-deep)}
+.range::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;margin-top:-10px;border-radius:50%;background:var(--c-surface);border:2px solid var(--c-sage-deep);box-shadow:var(--shadow-s);transition:box-shadow .25s}
+.range::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:var(--c-surface);border:2px solid var(--c-sage-deep);box-shadow:var(--shadow-s);transition:box-shadow .25s}
+.range:hover::-webkit-slider-thumb{box-shadow:0 0 0 6px rgba(127,148,116,.22)}
+.range:hover::-moz-range-thumb{box-shadow:0 0 0 6px rgba(127,148,116,.22)}
+.range:focus-visible{outline:none}
+.range:focus-visible::-webkit-slider-thumb{box-shadow:0 0 0 4px var(--c-clay)}
+.range:focus-visible::-moz-range-thumb{box-shadow:0 0 0 4px var(--c-clay)}
+.wheel__dia{grid-area:dia}
+.dia{position:relative;width:100%;max-width:440px;aspect-ratio:1;margin-inline:auto}
+.dia svg{display:block;width:100%;height:100%;cursor:crosshair;touch-action:manipulation}
+.dia .g{fill:none;stroke:var(--c-line);stroke-width:1}
+.dia .g--strong{stroke:var(--c-sand-deep);stroke-width:1.4}
+.dia .spoke{stroke:var(--c-sand-deep);stroke-width:1}
+.sector{transform-box:view-box;transform-origin:0 0;stroke:var(--c-surface);stroke-width:2;transition:transform .55s var(--ease),fill .45s,opacity .3s}
+.dia.has-hi .sector{opacity:.55}
+.dia.has-hi .sector.is-hi{opacity:1}
+.dia__num{position:absolute;width:30px;height:30px;margin:-15px 0 0 -15px;display:grid;place-items:center;border-radius:50%;background:var(--c-surface);border:1px solid var(--c-line);font-size:var(--fs-s);font-weight:700;pointer-events:none;transition:background-color .3s,color .3s,border-color .3s}
+.dia__num.is-hi{background:var(--c-ink);color:var(--c-surface);border-color:var(--c-ink)}
+.dia__read{margin-top:16px;text-align:center;color:var(--c-muted);min-height:1.65em}
+.wheel__res{grid-area:res}
+.res{padding:clamp(24px,4vw,44px);background:var(--c-surface);border:1px solid var(--c-line);border-radius:var(--r-l)}
+.res__empty{color:var(--c-muted);margin:0}
+.res__body{animation:fadeUp .6s var(--ease)}
+@keyframes fadeUp{from{opacity:0;transform:translateY(10px)}}
+.res__sum{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:12px;padding-bottom:20px;margin-bottom:8px;border-bottom:1px solid var(--c-line)}
+.res__sum strong{font-family:var(--f-serif);font-size:var(--fs-l);font-weight:500;line-height:1}
+.res__grid{display:grid;gap:8px}
+.res__item{padding:22px 0;border-bottom:1px dashed var(--c-line);animation:fadeUp .5s var(--ease)}
+.res__item h4{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.res__score{font-family:var(--f-sans);font-size:var(--fs-s);font-weight:700;padding:3px 10px;border-radius:var(--r-full);background:var(--c-clay-soft);color:var(--c-clay-text)}
+.res__item ol{margin:0;padding-left:22px;color:var(--c-muted)}
+.res__item li{margin-bottom:6px}
+.res__note{margin:20px 0 24px;color:var(--c-muted);font-size:var(--fs-s)}
+.res__actions{display:flex;flex-wrap:wrap;gap:12px}
+@media(min-width:960px){
+  .wheel{grid-template-columns:1fr 1fr;grid-template-areas:"list dia" "res res";column-gap:72px}
+  .wheel__dia{position:sticky;top:110px;align-self:start}
+}
+
+/* reviews */
+.rev-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:40px}
+.rev-head .sec__head{margin-bottom:0}
+.rev-ctrl{display:flex;align-items:center;gap:12px}
+.rev-btn{width:52px;height:52px;display:grid;place-items:center;border:1.5px solid var(--c-ink);border-radius:50%;background:transparent;cursor:pointer;transition:background-color .25s,color .25s,opacity .25s}
+.rev-btn:hover{background:var(--c-ink);color:var(--c-on-dark)}
+.rev-btn[disabled]{opacity:.3;cursor:default;background:transparent;color:var(--c-ink)}
+.rev-btn svg{width:18px;height:18px}
+.rev-count{min-width:52px;text-align:center;font-size:var(--fs-s);color:var(--c-muted)}
+.rev-track{display:grid;grid-auto-flow:column;grid-auto-columns:min(86%,400px);gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;padding-bottom:4px}
+.rev-track::-webkit-scrollbar{display:none}
+.rev{scroll-snap-align:start;display:flex;flex-direction:column;padding:clamp(26px,3vw,36px);background:var(--c-surface);border:1px solid var(--c-line);border-radius:var(--r-l)}
+.rev__q{font-family:var(--f-serif);font-size:var(--fs-xl);line-height:.6;height:.4em;color:var(--c-clay);margin-bottom:18px}
+.rev p{flex:1}
+.rev footer{margin-top:20px;padding-top:16px;border-top:1px solid var(--c-line);font-size:var(--fs-s);color:var(--c-muted);line-height:1.5}
+.rev footer b{color:var(--c-ink);font-weight:600}
+
+/* faq */
+.faq{display:grid;gap:40px}
+.faq__side p{color:var(--c-muted)}
+@media(min-width:960px){.faq{grid-template-columns:.8fr 1.2fr;gap:88px}.faq__side{position:sticky;top:110px;align-self:start}}
+
+/* booking */
+.panel-sec--dark{background:var(--c-sage-deep);color:var(--c-on-dark)}
+.book{display:grid;gap:48px}
+.book__info .lead{color:var(--c-on-dark-muted)}
+.next{list-style:none;margin:36px 0;padding:0;display:grid;gap:18px;counter-reset:nx}
+.next li{position:relative;padding-left:52px;color:var(--c-on-dark-muted);counter-increment:nx}
+.next li b{display:block;color:var(--c-on-dark);font-weight:600}
+.next li::before{content:counter(nx);position:absolute;left:0;top:0;width:34px;height:34px;display:grid;place-items:center;border:1px solid rgba(208,216,201,.5);border-radius:50%;font-family:var(--f-serif)}
+.direct{padding-top:24px;border-top:1px solid rgba(208,216,201,.25);color:var(--c-on-dark-muted)}
+.direct a{color:var(--c-on-dark);text-decoration-color:rgba(247,243,238,.4)}
+.direct a:hover{text-decoration-color:var(--c-on-dark)}
+.formcard{padding:clamp(24px,4vw,44px);background:var(--c-surface);color:var(--c-ink);border-radius:var(--r-l);box-shadow:var(--shadow-m)}
+.field{display:grid;gap:8px;margin:0 0 22px;border:0;padding:0;min-width:0}
+.lbl{font-size:var(--fs-s);font-weight:600}
+.lbl small{font-size:inherit;font-weight:400;color:var(--c-muted)}
+.inp{width:100%;min-height:54px;padding:12px 16px;border:1.5px solid var(--c-line);border-radius:var(--r-s);background:var(--c-bg);font-size:var(--fs-base);transition:border-color .25s,box-shadow .25s,background-color .25s}
+.inp:hover{border-color:var(--c-sand-deep)}
+.inp:focus{outline:none;border-color:var(--c-sage-deep);box-shadow:0 0 0 4px rgba(127,148,116,.25);background:var(--c-surface)}
+textarea.inp{min-height:120px;resize:vertical;line-height:1.5}
+select.inp{-webkit-appearance:none;appearance:none;padding-right:44px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' fill='none'%3E%3Cpath d='M1 1.5l6 6 6-6' stroke='%23272522' stroke-width='1.6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 18px center;cursor:pointer}
+.field.invalid .inp{border-color:var(--c-error);background-color:var(--c-error-soft)}
+.err{margin:0;font-size:var(--fs-s);color:var(--c-error);line-height:1.4}
+.err:empty{display:none}
+.hint{margin:0;font-size:var(--fs-s);color:var(--c-muted);line-height:1.45}
+.hint--row{display:flex;justify-content:space-between;gap:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{position:relative}
+.chip input{position:absolute;opacity:0;width:1px;height:1px}
+.chip span{display:inline-flex;align-items:center;min-height:44px;padding:9px 18px;border:1.5px solid var(--c-line);border-radius:var(--r-full);font-size:var(--fs-s);font-weight:500;cursor:pointer;transition:background-color .25s,border-color .25s,color .25s}
+.chip span:hover{border-color:var(--c-sage)}
+.chip input:checked + span{background:var(--c-sage-deep);border-color:var(--c-sage-deep);color:var(--c-on-dark)}
+.chip input:focus-visible + span{outline:3px solid var(--c-clay);outline-offset:2px}
+.consent{display:flex;gap:12px;align-items:flex-start;font-size:var(--fs-s);line-height:1.5;cursor:pointer}
+.consent input{flex:none;width:22px;height:22px;margin:1px 0 0;accent-color:var(--c-sage-deep);cursor:pointer}
+.field.invalid .consent input{outline:2px solid var(--c-error);outline-offset:2px}
+.linkbtn{padding:0;background:none;border:0;font:inherit;color:inherit;text-decoration:underline;text-decoration-color:var(--c-sand-deep);text-underline-offset:.2em;cursor:pointer;transition:text-decoration-color .25s}
+.linkbtn:hover{text-decoration-color:currentColor}
+.form__submit{width:100%;margin-top:6px}
+.success{animation:fadeUp .6s var(--ease)}
+.success__ic{width:56px;height:56px;display:grid;place-items:center;margin-bottom:20px;border-radius:50%;background:var(--c-sage-soft);color:var(--c-sage-deep)}
+.success__ic svg{width:26px;height:26px}
+.success h3{margin-bottom:14px}
+.success p{color:var(--c-muted)}
+.success .btn{margin-top:12px}
+@media(min-width:960px){.book{grid-template-columns:.9fr 1.1fr;gap:80px;align-items:start}}
+
+/* footer */
+.ftr{padding:clamp(56px,7vw,88px) 0 40px}
+.ftr__grid{display:grid;gap:36px}
+.ftr__brand p{margin-top:14px;color:var(--c-muted);max-width:340px}
+.ftr__col h3{font-family:var(--f-sans);font-size:var(--fs-s);font-weight:700;margin-bottom:12px;letter-spacing:0}
+.ftr__col ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.ftr__col a{text-decoration:none;border-bottom:1px solid transparent;transition:border-color .25s}
+.ftr__col a:hover{border-color:var(--c-clay)}
+.sos{margin-top:44px;padding:22px 26px;border:1.5px solid var(--c-clay);border-radius:var(--r-m);background:var(--c-clay-soft)}
+.sos b{font-weight:700}
+.ftr__bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:32px;font-size:var(--fs-s);color:var(--c-muted)}
+@media(min-width:760px){.ftr__grid{grid-template-columns:1.4fr 1fr 1fr}}
+
+/* mobile cta */
+.mcta{position:fixed;left:0;right:0;bottom:0;z-index:55;padding:12px var(--gutter) calc(12px + env(safe-area-inset-bottom));background:rgba(247,243,238,.94);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-top:1px solid var(--c-line);transform:translateY(110%);transition:transform .45s var(--ease)}
+.mcta.show{transform:none}
+.mcta .btn{width:100%}
+@media(min-width:960px){.mcta{display:none}}
+@media(max-width:959px){.ftr{padding-bottom:110px}}
+
+/* dialog */
+.dlg{width:min(640px,calc(100% - 32px));max-height:min(80vh,720px);padding:0;border:0;border-radius:var(--r-l);background:var(--c-surface);color:var(--c-ink);box-shadow:var(--shadow-m)}
+.dlg[open]{animation:fadeUp .4s var(--ease)}
+.dlg::backdrop{background:rgba(39,37,34,.45)}
+.dlg[open]::backdrop{animation:fade .4s}
+@keyframes fade{from{opacity:0}}
+.dlg__in{padding:clamp(24px,4vw,40px)}
+.dlg__head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-bottom:20px}
+.dlg__close{flex:none;width:44px;height:44px;border:1.5px solid var(--c-line);border-radius:50%;background:transparent;cursor:pointer;display:grid;place-items:center;transition:background-color .25s,border-color .25s}
+.dlg__close:hover{background:var(--c-sand);border-color:var(--c-sand-deep)}
+.dlg p{color:var(--c-muted)}
+.dlg p b{color:var(--c-ink)}
+</style>
+</head>
+<body>
+
+<header class="hdr" id="hdr">
+  <div class="wrap hdr__in">
+    <a class="logo" href="#top" aria-label="Алина Северцева — на главную">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M16 1.75a14.25 14.25 0 0 1 0 28.5z" fill="#7F9474"/></svg>
+      Алина Северцева
+    </a>
+    <nav class="nav" aria-label="Основная навигация">
+      <ul>
+        <li><a href="#requests">Запросы</a></li>
+        <li><a href="#about">Обо мне</a></li>
+        <li><a href="#process">Как проходит</a></li>
+        <li><a href="#prices">Стоимость</a></li>
+        <li><a href="#wheel">Колесо баланса</a></li>
+        <li><a href="#faq">Вопросы</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn--primary hdr__cta" href="#booking">Записаться</a>
+    <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Открыть меню"><span></span><span></span></button>
+  </div>
+  <div class="mnav" id="mnav">
+    <div class="mnav__in">
+      <div class="mnav__pad">
+        <ul>
+          <li><a href="#requests">С чем приходят</a></li>
+          <li><a href="#about">Обо мне</a></li>
+          <li><a href="#process">Как проходит работа</a></li>
+          <li><a href="#prices">Форматы и стоимость</a></li>
+          <li><a href="#wheel">Колесо баланса</a></li>
+          <li><a href="#faq">Частые вопросы</a></li>
+        </ul>
+        <a class="btn btn--primary" href="#booking">Записаться на знакомство</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero" id="hero">
+  <div class="wrap hero__grid">
+    <div>
+      <p class="eyebrow rv">Гештальт-терапевт · онлайн-консультации</p>
+      <h1 class="rv" style="--d:.08s">Можно прийти, даже если <em class="accent">не знаете</em>, с&nbsp;чего начать</h1>
+      <p class="hero__lead rv" style="--d:.16s">Я Алина Северцева, гештальт-терапевт. Семь лет работаю со взрослыми: тревога и сильные эмоции, самооценка, отношения с близкими, решения, которые трудно принять. Консультирую онлайн — из любого города и страны.</p>
+      <div class="rv" style="--d:.24s">
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#booking">Записаться на знакомство</a>
+          <a class="btn btn--ghost" href="#first">Как проходит первая встреча</a>
+        </div>
+        <p class="hero__note">Знакомство — 15 минут по видеосвязи, бесплатно и ни к чему не обязывает.</p>
+      </div>
+      <dl class="facts rv" style="--d:.32s">
+        <div><dt>7 лет</dt><dd>частной практики</dd></div>
+        <div><dt>3&nbsp;000+</dt><dd>часов консультаций</dd></div>
+        <div><dt>4&nbsp;500&nbsp;₽</dt><dd>сессия 50&nbsp;минут</dd></div>
+      </dl>
+    </div>
+
+    <div class="hero__visual rv" style="--d:.2s">
+      <div class="hero__disc" aria-hidden="true"></div>
+      <div class="ph ph--arch" role="img" aria-label="Портрет Алины Северцевой">
+        <svg class="ph__sil" viewBox="0 0 400 500" aria-hidden="true"><circle cx="200" cy="215" r="74" fill="currentColor"/><path d="M48 500c0-118 68-178 152-178s152 60 152 178z" fill="currentColor"/></svg>
+        <span class="ph__cap">Фото 4:5</span>
+      </div>
+      <div class="slots" aria-label="Ближайшие свободные окна">
+        <p class="slots__t">Свободные окна</p>
+        <ul id="slotsList">
+          <li><b>вт</b><span>19:00</span></li>
+          <li><b>чт</b><span>12:00</span></li>
+          <li><b>сб</b><span>11:00</span></li>
+        </ul>
+        <p class="slots__f">Время московское. <a href="#booking">Выбрать время</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="requests" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec__head rv">
+      <h2>С чем ко мне приходят</h2>
+      <p class="lead">Редко с готовой формулировкой. Чаще — с ощущением, что так больше не хочется. На первой встрече это обычно звучит примерно так:</p>
+    </div>
+    <div class="req-grid">
+      <article class="req rv">
+        <div class="req__top"><span class="req__num">01</span><h3>Эмоции</h3></div>
+        <p>Тревога, раздражение, вина, апатия — когда чувства мешают жить или, наоборот, кажется, что вы почти ничего не чувствуете.</p>
+        <ul class="quotes">
+          <li>«Срываюсь на близких, а потом стыдно»</li>
+          <li>«Тревожусь без повода, особенно по вечерам»</li>
+          <li>«Как будто живу на автопилоте»</li>
+        </ul>
+      </article>
+      <article class="req rv" style="--d:.08s">
+        <div class="req__top"><span class="req__num">02</span><h3>Самооценка</h3></div>
+        <p>Постоянная самокритика, сравнение с другими, трудно отказать, попросить о помощи или признать свой успех.</p>
+        <ul class="quotes">
+          <li>«Мне сложно сказать „нет“, даже когда очень надо»</li>
+          <li>«Хвалят на работе, а я жду, что вот-вот разоблачат»</li>
+          <li>«Всё время сравниваю себя с другими»</li>
+        </ul>
+      </article>
+      <article class="req rv">
+        <div class="req__top"><span class="req__num">03</span><h3>Отношения с близкими</h3></div>
+        <p>Партнёр, родители, дети, друзья: повторяющиеся ссоры, обиды, которые не проговариваются, одиночество рядом с людьми.</p>
+        <ul class="quotes">
+          <li>«С мамой любой разговор заканчивается ссорой»</li>
+          <li>«Мы с мужем общаемся только по делу»</li>
+          <li>«Вокруг много людей, а поделиться не с кем»</li>
+        </ul>
+      </article>
+      <article class="req rv" style="--d:.08s">
+        <div class="req__top"><span class="req__num">04</span><h3>Решения и перемены</h3></div>
+        <p>Смена работы, переезд, расставание, рождение ребёнка — или ощущение, что пора что-то менять, но непонятно, что именно.</p>
+        <ul class="quotes">
+          <li>«Хочу уйти с работы, но страшно ошибиться»</li>
+          <li>«Переехали полгода назад, и я никак не освоюсь»</li>
+          <li>«Мне тридцать, и я не понимаю, чего хочу»</li>
+        </ul>
+      </article>
+    </div>
+
+    <div class="req-more rv">
+      <div class="acc">
+        <h3 class="acc__h"><button class="acc__btn" type="button" aria-expanded="false" aria-controls="acc-not">Когда я порекомендую другого специалиста<span class="acc__ic" aria-hidden="true"></span></button></h3>
+        <div class="acc__panel" id="acc-not"><div class="acc__inner"><div class="acc__body">
+          <p>Я работаю индивидуально со взрослыми от 18 лет. В некоторых ситуациях честнее сразу направить к коллеге — и я помогу его найти:</p>
+          <ul>
+            <li>нужна парная или семейная терапия — порекомендую специалистов, которые работают с парами;</li>
+            <li>активная зависимость от алкоголя, веществ или азартных игр — сначала нужна помощь профильного специалиста;</li>
+            <li>острое состояние: мысли о самоубийстве, психоз, тяжёлая депрессия, выраженное расстройство пищевого поведения — здесь важна очная помощь врача-психиатра или психотерапевта.</li>
+          </ul>
+          <p>Если вам или кому-то рядом угрожает опасность прямо сейчас, звоните 112.</p>
+        </div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="about" style="padding-top:0">
+  <div class="wrap about">
+    <div class="about__media rv">
+      <div class="ph ph--about" role="img" aria-label="Алина Северцева за работой">
+        <svg class="ph__sil" viewBox="0 0 400 500" aria-hidden="true"><circle cx="200" cy="225" r="70" fill="currentColor"/><path d="M56 500c0-112 64-170 144-170s144 58 144 170z" fill="currentColor"/></svg>
+        <span class="ph__cap">Фото 3:4</span>
+      </div>
+      <div class="ph ph--round" role="img" aria-label="Рабочее место для онлайн-консультаций">
+        <span class="ph__cap">Фото 1:1</span>
+      </div>
+    </div>
+
+    <div class="about__text">
+      <h2 class="rv">Меня зовут Алина Северцева</h2>
+      <div class="rv" style="--d:.08s">
+        <p>Я психолог и гештальт-терапевт. Мне 36, живу в Санкт-Петербурге и с 2019 года консультирую онлайн — ко мне приходят из разных городов и часовых поясов.</p>
+        <p>В психологию я пришла не сразу. Пять лет работала в HR и много разговаривала с людьми, которые застряли: в должности, в отношениях, в чужих ожиданиях. Однажды поняла, что хочу заниматься этим всерьёз, и пошла учиться заново. Поэтому хорошо знаю, каково это — менять жизнь, когда страшно.</p>
+        <p>В работе мне важно, чтобы вам было безопасно. Я не даю советов «как правильно» и не оцениваю. Помогаю заметить, что с вами происходит, и найти решения, которые подходят именно вам, а не кому-то в среднем.</p>
+      </div>
+      <p class="about__sign rv">Алина</p>
+
+      <div class="rv">
+        <div class="acc">
+          <h3 class="acc__h"><button class="acc__btn" type="button" aria-expanded="false" aria-controls="acc-edu">Образование и квалификация<span class="acc__ic" aria-hidden="true"></span></button></h3>
+          <div class="acc__panel" id="acc-edu"><div class="acc__inner"><div class="acc__body">
+            <ul class="edu">
+              <li><b>2012</b><span>Санкт-Петербургский государственный университет, факультет психологии</span></li>
+              <li><b>2016–2020</b><span>Санкт-Петербургский институт гештальта, полная программа подготовки гештальт-терапевтов</span></li>
+              <li><b>2021</b><span>«Работа с тревогой и паническими атаками», 72 часа</span></li>
+              <li><b>2023</b><span>«Психотерапия горя и утраты», 48 часов</span></li>
+              <li><b>2024</b><span>Эмоционально-фокусированный подход в работе с отношениями, вводный курс, 40 часов</span></li>
+            </ul>
+            <p style="margin-top:14px">Член Общероссийской профессиональной психотерапевтической лиги. Дипломы и сертификаты покажу на знакомстве или пришлю по запросу.</p>
+          </div></div></div>
+        </div>
+        <div class="acc">
+          <h3 class="acc__h"><button class="acc__btn" type="button" aria-expanded="false" aria-controls="acc-gest">Гештальт-подход простыми словами<span class="acc__ic" aria-hidden="true"></span></button></h3>
+          <div class="acc__panel" id="acc-gest"><div class="acc__inner"><div class="acc__body">
+            <p>Гештальт-терапия смотрит не столько на то, «почему так вышло», сколько на то, что происходит с вами сейчас: что вы чувствуете, чего хотите и как обычно себя останавливаете.</p>
+            <p>Мы много внимания уделяем чувствам и телесным ощущениям, а ещё — тому, что происходит между нами на сессии. Часто там повторяется то же, что и в жизни, и это можно спокойно исследовать.</p>
+            <p>Тестов и домашних заданий нет. Иногда я предлагаю небольшие эксперименты — например, сказать вслух то, что обычно держите при себе. Любой из них можно не делать.</p>
+          </div></div></div>
+        </div>
+        <div class="acc">
+          <h3 class="acc__h"><button class="acc__btn" type="button" aria-expanded="false" aria-controls="acc-sup">Личная терапия и супервизия<span class="acc__ic" aria-hidden="true"></span></button></h3>
+          <div class="acc__panel" id="acc-sup"><div class="acc__inner"><div class="acc__body">
+            <p>За плечами больше 300 часов личной терапии — я знаю, каково волноваться перед первой встречей по ту сторону экрана.</p>
+            <p>Дважды в месяц разбираю свою работу с супервизором. Это профессиональный стандарт: он помогает видеть слепые пятна и не переносить своё на клиентов. Случаи обсуждаются без имён и деталей, по которым вас можно узнать.</p>
+          </div></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec panel-sec panel-sec--sand" id="process">
+  <div class="wrap">
+    <div class="sec__head rv">
+      <h2>Как проходит работа</h2>
+      <p class="lead">Больше всего неизвестного в самом начале. Поэтому рассказываю подробно — от заявки до того, что происходит на первой сессии.</p>
+    </div>
+
+    <ol class="steps">
+      <li class="rv"><h3>Заявка</h3><p>Оставляете заявку на сайте или пишете в Телеграм. Отвечаю в течение суток.</p></li>
+      <li class="rv" style="--d:.08s"><h3>Знакомство</h3><p>15 минут по видеосвязи, бесплатно. Задаёте вопросы, коротко рассказываете, что беспокоит, и решаете, хотите ли продолжать.</p></li>
+      <li class="rv" style="--d:.16s"><h3>Первые встречи</h3><p>Три-четыре сессии уходят на то, чтобы разобраться, что происходит, и сформулировать, чего вы хотите от терапии.</p></li>
+      <li class="rv" style="--d:.24s"><h3>Регулярная работа</h3><p>Раз в неделю в одно время. Каждые полтора-два месяца сверяемся, что меняется. Завершаем, когда вы решите.</p></li>
+    </ol>
+
+    <div class="first rv" id="first">
+      <div class="first__head">
+        <h3>Первая сессия: что происходит за 50 минут</h3>
+        <p>Нажмите на этап, чтобы узнать подробнее</p>
+      </div>
+      <div class="tl" aria-hidden="true">
+        <div class="tl__bar">
+          <div class="tl__seg is-active" data-i="0" style="flex:5"></div>
+          <div class="tl__seg" data-i="1" style="flex:25"></div>
+          <div class="tl__seg" data-i="2" style="flex:12"></div>
+          <div class="tl__seg" data-i="3" style="flex:8"></div>
+        </div>
+        <div class="tl__scale">
+          <span style="left:0">0</span><span style="left:10%">5</span><span style="left:60%">30</span><span style="left:84%">42</span><span style="left:100%">50 мин</span>
+        </div>
+      </div>
+      <div class="tl-tabs" role="tablist" aria-label="Этапы первой сессии">
+        <button class="tl-tab" role="tab" type="button" id="tlt0" aria-selected="true" aria-controls="tlp0" data-i="0"><span class="tl-tab__min">0–5 минут</span><span class="tl-tab__t">Знакомимся</span></button>
+        <button class="tl-tab" role="tab" type="button" id="tlt1" aria-selected="false" aria-controls="tlp1" data-i="1" tabindex="-1"><span class="tl-tab__min">5–30 минут</span><span class="tl-tab__t">Вы рассказываете</span></button>
+        <button class="tl-tab" role="tab" type="button" id="tlt2" aria-selected="false" aria-controls="tlp2" data-i="2" tabindex="-1"><span class="tl-tab__min">30–42 минуты</span><span class="tl-tab__t">Смотрим вместе</span></button>
+        <button class="tl-tab" role="tab" type="button" id="tlt3" aria-selected="false" aria-controls="tlp3" data-i="3" tabindex="-1"><span class="tl-tab__min">42–50 минут</span><span class="tl-tab__t">Договариваемся</span></button>
+      </div>
+      <div class="tl-panels">
+        <div class="tl-panel is-active" role="tabpanel" id="tlp0" aria-labelledby="tlt0">
+          <p>Напомню о конфиденциальности и правилах — оплате, переносах, связи между встречами. Спрошу, как к вам обращаться. Если есть вопросы ко мне — об образовании, подходе, опыте, — можно начать с них.</p>
+          <p class="tl-ex">Можно сказать: «Я волнуюсь и не очень понимаю, как это всё устроено».</p>
+        </div>
+        <div class="tl-panel" role="tabpanel" id="tlp1" aria-labelledby="tlt1" inert>
+          <p>Рассказываете о том, что привело вас сейчас, — в любом порядке и любыми словами. Я слушаю и задаю уточняющие вопросы. Можно сбиваться, молчать, возвращаться назад: так и задумано. Говорить о том, к чему вы не готовы, не нужно.</p>
+          <p class="tl-ex">Можно сказать: «Не знаю, с чего начать, но в последнее время мне тяжело».</p>
+        </div>
+        <div class="tl-panel" role="tabpanel" id="tlp2" aria-labelledby="tlt2" inert>
+          <p>Я делюсь тем, что заметила: что повторяется, где больше всего чувств, о чём вы говорили особенно осторожно. Проверяем вместе, насколько это совпадает с вашим ощущением. Без диагнозов, оценок и готовых объяснений.</p>
+          <p class="tl-ex">Можно сказать: «Нет, мне кажется, дело не в этом».</p>
+        </div>
+        <div class="tl-panel" role="tabpanel" id="tlp3" aria-labelledby="tlt3" inert>
+          <p>Обсуждаем, что хочется изменить и как часто встречаться. Спрошу, как вам было на сессии. Решение о продолжении не обязательно принимать сразу: можно подумать и написать мне позже.</p>
+          <p class="tl-ex">Можно сказать: «Мне нужно время, чтобы решить».</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="prep">
+      <div class="rv">
+        <h3>Как подготовиться</h3>
+        <p>Найдите место, где вас никто не услышит в течение часа: отдельную комнату, машину, парк с наушниками. Проверьте интернет и зарядку. Готовить рассказ не нужно. Если волнуетесь, можно начать прямо с этого.</p>
+      </div>
+      <div class="rv" style="--d:.08s">
+        <h3>Если мы не подойдём друг другу</h3>
+        <p>Так бывает, и это не ваша ошибка. Скажите об этом в конце любой встречи или напишите сообщение. Я не обижусь и не буду уговаривать — порекомендую двух-трёх коллег с другим подходом.</p>
+      </div>
+      <div class="rv" style="--d:.16s">
+        <h3>Что останется между нами</h3>
+        <p>Всё, что вы рассказываете. Я не записываю сессии и не храню переписку с подробностями. Исключение одно — прямая угроза жизни, вашей или чужой.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="prices">
+  <div class="wrap">
+    <div class="prices__top">
+      <div class="sec__head rv">
+        <h2>Форматы и стоимость</h2>
+        <p class="lead">Все встречи проходят по видеосвязи: Zoom, Телеграм или WhatsApp — как вам удобнее.</p>
+      </div>
+      <div class="seg rv" id="curSeg" data-cur="rub" role="group" aria-label="Откуда вы оплачиваете">
+        <button class="seg__btn" type="button" data-cur="rub" aria-pressed="true">Из России, ₽</button>
+        <button class="seg__btn" type="button" data-cur="eur" aria-pressed="false">Из-за рубежа, €</button>
+      </div>
+    </div>
+
+    <div class="plans">
+      <article class="plan rv">
+        <div><h3>Знакомство</h3><p class="plan__meta">15 минут</p></div>
+        <span class="price" data-rub="Бесплатно" data-eur="Бесплатно">Бесплатно</span>
+        <p class="plan__desc">Чтобы задать вопросы, коротко рассказать о запросе и понять, комфортно ли вам со мной.</p>
+        <ul><li>Видеозвонок без подготовки</li><li>Ни к чему не обязывает</li></ul>
+        <a class="btn btn--ghost" href="#booking" data-format="intro">Записаться на знакомство</a>
+      </article>
+      <article class="plan plan--main rv" style="--d:.08s">
+        <div><h3>Сессия</h3><p class="plan__meta">50 минут</p></div>
+        <span class="price" data-rub="4&nbsp;500&nbsp;₽" data-eur="55&nbsp;€">4&nbsp;500&nbsp;₽</span>
+        <p class="plan__desc">Основной формат индивидуальной работы.</p>
+        <ul><li>Обычно раз в неделю, в одно время</li><li>Оплата перед встречей</li><li>Перенос бесплатно за 24 часа</li></ul>
+        <a class="btn btn--light" href="#booking" data-format="session">Записаться на сессию</a>
+      </article>
+      <article class="plan rv" style="--d:.16s">
+        <div><h3>Четыре сессии</h3><p class="plan__meta">4 × 50 минут</p></div>
+        <span class="price" data-rub="16&nbsp;800&nbsp;₽" data-eur="200&nbsp;€">16&nbsp;800&nbsp;₽</span>
+        <p class="plan__desc">Для тех, кто уже понял, что хочет регулярной работы.</p>
+        <ul><li><span class="price-inline" data-rub="4&nbsp;200&nbsp;₽ за встречу" data-eur="50&nbsp;€ за встречу">4&nbsp;200&nbsp;₽ за встречу</span></li><li>Действует 6 недель</li><li>Неиспользованные сессии возвращаю</li></ul>
+        <a class="btn btn--ghost" href="#booking" data-format="pack">Выбрать пакет</a>
+      </article>
+    </div>
+
+    <p class="soft-note rv">Если сейчас сложно с деньгами, напишите об этом в заявке. У меня есть два места по сниженной цене — <span class="price-inline" data-rub="3&nbsp;000&nbsp;₽" data-eur="35&nbsp;€">3&nbsp;000&nbsp;₽</span> за сессию.</p>
+
+    <div class="terms rv">
+      <div class="acc">
+        <h3 class="acc__h"><button class="acc__btn" type="button" aria-expanded="false" aria-controls="acc-terms">Оплата, переносы и отмена<span class="acc__ic" aria-hidden="true"></span></button></h3>
+        <div class="acc__panel" id="acc-terms"><div class="acc__inner"><div class="acc__body">
+          <dl>
+            <div><dt>Оплата</dt><dd>По ссылке или переводом до начала сессии. Работаю как самозанятая и отправляю чек. Из-за рубежа — картой иностранного банка по ссылке.</dd></div>
+            <div><dt>Перенос и отмена</dt><dd>Бесплатно, если предупредить не позднее чем за 24 часа. Позже сессия оплачивается полностью. Если внезапно заболели — один раз в квартал перенесём без оплаты.</dd></div>
+            <div><dt>Опоздание</dt><dd>Сессия заканчивается в назначенное время, даже если началась позже.</dd></div>
+            <div><dt>Связь между встречами</dt><dd>Пишите в Телеграм по организационным вопросам — отвечаю в рабочие часы. Переписка не заменяет сессию.</dd></div>
+          </dl>
+        </div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec panel-sec panel-sec--sand" id="wheel">
+  <div class="wrap">
+    <div class="sec__head rv">
+      <h2>Колесо баланса</h2>
+      <p class="lead">Упражнение на три минуты. Оцените, насколько вы довольны каждой сферой жизни сейчас — от 1 до 10. Не думайте долго: первая цифра обычно самая честная.</p>
+    </div>
+    <div class="wheel">
+      <div class="wheel__list rv" id="wheelList"></div>
+      <div class="wheel__dia rv" style="--d:.1s">
+        <div class="dia" id="dia">
+          <svg id="wheelSvg" viewBox="-200 -200 400 400" role="img" aria-label="Диаграмма колеса баланса">
+            <g id="wheelSectors"></g>
+            <g id="wheelGrid"></g>
+          </svg>
+          <div id="wheelLabels" aria-hidden="true"></div>
+        </div>
+        <p class="dia__read" id="wheelRead">Нажмите на сектор или двигайте ползунки</p>
+      </div>
+      <div class="wheel__res rv">
+        <div class="res" id="wheelRes">
+          <p class="res__empty" id="resEmpty">Передвиньте хотя бы один ползунок — здесь появятся вопросы для размышления по сферам с самыми низкими оценками.</p>
+          <div class="res__body" id="resBody" hidden>
+            <div class="res__sum"><h3>На что стоит посмотреть внимательнее</h3><div><span class="muted small">Средняя оценка&nbsp;</span><strong id="resAvg">5,0</strong></div></div>
+            <div class="res__grid" id="resList"></div>
+            <p class="res__note">Это упражнение для самонаблюдения, а не тест и не диагноз. Низкая оценка не значит, что что-то не так, — только то, что этой сфере сейчас может не хватать внимания. Если захочется обсудить результаты, приходите на знакомство.</p>
+            <div class="res__actions">
+              <a class="btn btn--primary" href="#booking">Обсудить на знакомстве</a>
+              <button class="btn btn--ghost" type="button" id="wheelReset">Начать заново</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="reviews">
+  <div class="wrap">
+    <div class="rev-head">
+      <div class="sec__head rv">
+        <h2>Отзывы</h2>
+        <p class="lead">Публикую с разрешения клиентов. Без имён — только запрос и срок работы.</p>
+      </div>
+      <div class="rev-ctrl rv">
+        <button class="rev-btn" id="revPrev" type="button" aria-label="Предыдущий отзыв"><svg viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M11 3L5 9l6 6" stroke="currentColor" stroke-width="1.6"/></svg></button>
+        <span class="rev-count" id="revCount" aria-live="polite">1 / 6</span>
+        <button class="rev-btn" id="revNext" type="button" aria-label="Следующий отзыв"><svg viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M7 3l6 6-6 6" stroke="currentColor" stroke-width="1.6"/></svg></button>
+      </div>
+    </div>
+    <div class="rev-track rv" id="revTrack" tabindex="0" aria-label="Отзывы клиентов">
+      <article class="rev">
+        <div class="rev__q" aria-hidden="true">“</div>
+        <p>Шла с ощущением, что проблема несерьёзная и я отниму чужое время. На первой встрече Алина сказала, что несерьёзных запросов не бывает, и я выдохнула. За полгода научилась замечать, что злюсь, раньше, чем начинаю кричать на сына. Срывы не исчезли совсем, но их стало заметно меньше, и я больше не грызу себя неделями.</p>
+        <footer><b>Е., 34 года</b><br>Вспышки раздражения · 6 месяцев</footer>
+      </article>
+      <article class="rev">
+        <div class="rev__q" aria-hidden="true">“</div>
+        <p>Впервые пошёл к психологу в 34. Больше всего боялся, что будут давать советы или копаться в детстве ради галочки. Ничего такого. Алина много спрашивает и почти не делает выводов за меня. Через три месяца я ушёл с работы, на которой выгорал два года, — и сделал это без паники.</p>
+        <footer><b>М., 34 года</b><br>Решение о смене работы · 3 месяца</footer>
+      </article>
+      <article class="rev">
+        <div class="rev__q" aria-hidden="true">“</div>
+        <p>Мне нравится, что всё прозрачно: время, оплата, правила переноса. Когда я пропустила сессию из-за температуры, мы спокойно перенесли её. Мелочь, но для тревожного человека это значит много. Сейчас тревога не управляет моими днями, хотя иногда возвращается — и я знаю, что с ней делать.</p>
+        <footer><b>О., 27 лет</b><br>Тревога · 1 год</footer>
+      </article>
+      <article class="rev">
+        <div class="rev__q" aria-hidden="true">“</div>
+        <p>Работали над отношениями с мамой. Я думала, что научусь её правильно переубеждать, а в итоге научилась заканчивать разговор до того, как он превращается в ссору. Мама, кстати, тоже стала мягче.</p>
+        <footer><b>А., 39 лет</b><br>Отношения с родителями · 8 месяцев</footer>
+      </article>
+      <article class="rev">
+        <div class="rev__q" aria-hidden="true">“</div>
+        <p>Было несколько встреч, на которых я злилась на Алину и прямо об этом сказала. Она не обиделась и не стала оправдываться — мы разобрали, что произошло. Для меня это оказалось самым важным за всю терапию: я впервые увидела, что конфликт не обязательно всё разрушает.</p>
+        <footer><b>Н., 31 год</b><br>Самооценка · 1,5 года</footer>
+      </article>
+      <article class="rev">
+        <div class="rev__q" aria-hidden="true">“</div>
+        <p>После переезда в другую страну всё казалось чужим, и я не понимала, что со мной. Удобно, что можно заниматься из любого часового пояса и платить в евро. Сейчас снова нормально сплю и завела здесь первых друзей.</p>
+        <footer><b>Д., 29 лет</b><br>Адаптация после переезда · 5 месяцев</footer>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="faq" style="padding-top:0">
+  <div class="wrap faq">
+    <div class="faq__side rv">
+      <h2>Частые вопросы</h2>
+      <p class="lead">Если вашего вопроса здесь нет, задайте его на бесплатном знакомстве или напишите мне в <a href="https://t.me/severtseva_gestalt" target="_blank" rel="noopener noreferrer">Телеграм</a>.</p>
+    </div>
+    <div class="rv">
+      <div class="acc acc--lg">
+        <h3 class="acc__h"><button class="acc__btn" type="button" aria-expanded="false" aria-controls="f1">Как понять, что мне нужен психолог?<span class="acc__ic" aria-hidden="true"></span></button></h3>
+        <div class="acc__panel" id="f1"><div class="acc__inner"><div class="acc__body"><p>Если что-то мешает жить так, как хочется, и это длится больше нескольких недель — повод прийти. Не обязательно ждать кризиса или «серьёзной причины». Иногда достаточно желания лучше понимать себя.</p></div></div></div>
+      </div>
+      <div class="acc acc--lg">
+        <h3 class="acc__h"><button class="acc__btn" type="button" aria-expanded="false" aria-controls="f2">Чем психолог отличается от психиатра и психотерапевта?<span class="acc__ic" aria-hidden="true"></span></button></h3>
+        <div class="acc__panel" id="f2"><div class="acc__inner"><div class="acc__body"><p>Психиатр и врач-психотерапевт — врачи: они ставят диагнозы и могут назначать лекарства. Я психолог-консультант с подготовкой в гештальт-терапии: работаю разговором, не ставлю диагнозов и не назначаю препараты. Если увижу, что вам нужна консультация врача, скажу об этом прямо. Терапия и лечение часто идут параллельно.</p></div></div></div>
+      </div>
+      <div class="acc acc--lg">
+        <h3 class="acc__h"><button class="acc__btn" type="button" aria-expanded="false" aria-controls="f3">Сколько встреч понадобится?<span class="acc__ic" aria-hidden="true"></span></button></h3>
+        <div class="acc__panel" id="f3"><div class="acc__inner"><div class="acc__body"><p>С конкретным вопросом — например, принять решение или пережить сложный период — обычно хватает 8–12 встреч. Изменения в самооценке и отношениях занимают от полугода. Каждые полтора-два месяца мы сверяемся, что меняется. Продолжать или нет, решаете вы.</p></div></div></div>
+      </div>
+      <div class="acc acc--lg">
+        <h3 class="acc__h"><button class="acc__btn" type="button" aria-expanded="false" aria-controls="f4">Что, если я не знаю, о чём говорить?<span class="acc__ic" aria-hidden="true"></span></button></h3>
+        <div class="acc__panel" id="f4"><div class="acc__inner"><div class="acc__body"><p>Это нормально, особенно в начале. Я буду задавать вопросы, а начать можно с того, что заставило вас записаться именно сейчас. Паузы и молчание на сессии тоже допустимы.</p></div></div></div>
+      </div>
+      <div class="acc acc--lg">
+        <h3 class="acc__h"><button class="acc__btn" type="button" aria-expanded="false" aria-controls="f5">Онлайн работает так же, как вживую?<span class="acc__ic" aria-hidden="true"></span></button></h3>
+        <div class="acc__panel" id="f5"><div class="acc__inner"><div class="acc__body"><p>Для большинства запросов — да: исследования показывают сопоставимые результаты онлайн- и очной терапии. Куда важнее доверие к терапевту и регулярность встреч. Плюс онлайна — не нужно тратить время на дорогу, а знакомая обстановка многим помогает расслабиться.</p></div></div></div>
+      </div>
+      <div class="acc acc--lg">
+        <h3 class="acc__h"><button class="acc__btn" type="button" aria-expanded="false" aria-controls="f6">Можно ли без камеры?<span class="acc__ic" aria-hidden="true"></span></button></h3>
+        <div class="acc__panel" id="f6"><div class="acc__inner"><div class="acc__body"><p>Да, особенно поначалу. Но видео помогает мне замечать то, что не звучит в словах, поэтому со временем я предложу попробовать включить камеру. Если не захотите — найдём вариант, удобный вам.</p></div></div></div>
+      </div>
+      <div class="acc acc--lg">
+        <h3 class="acc__h"><button class="acc__btn" type="button" aria-expanded="false" aria-controls="f7">Что, если после сессии станет хуже?<span class="acc__ic" aria-hidden="true"></span></button></h3>
+        <div class="acc__panel" id="f7"><div class="acc__inner"><div class="acc__body"><p>Иногда в начале терапии бывает тяжелее: всплывают чувства, которые долго не замечались. Терпеть молча не нужно — скажите мне, и мы сбавим темп. Если состояние резко ухудшилось, я помогу найти очную помощь.</p></div></div></div>
+      </div>
+      <div class="acc acc--lg">
+        <h3 class="acc__h"><button class="acc__btn" type="button" aria-expanded="false" aria-controls="f8">Как часто нужно встречаться?<span class="acc__ic" aria-hidden="true"></span></button></h3>
+        <div class="acc__panel" id="f8"><div class="acc__inner"><div class="acc__body"><p>Оптимально — раз в неделю в одно и то же время: так легче сохранять нить разговора. Раз в две недели тоже возможно, но изменения обычно идут медленнее. Частоту обсуждаем на первой сессии.</p></div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec panel-sec panel-sec--dark" id="booking">
+  <div class="wrap book">
+    <div class="book__info rv">
+      <h2>Запишитесь на знакомство</h2>
+      <p class="lead">15 минут по видеосвязи, бесплатно. Можно просто задать вопросы — решать что-то про терапию сразу не нужно.</p>
+      <ol class="next">
+        <li><b>Отвечу в течение суток</b>Обычно в тот же день. В воскресенье не работаю.</li>
+        <li><b>Предложу два-три варианта времени</b>С учётом вашего часового пояса, и пришлю ссылку на звонок.</li>
+        <li><b>Познакомимся</b>И решим, хотите ли вы продолжать.</li>
+      </ol>
+      <p class="direct">Если удобнее написать напрямую:<br>Телеграм <a href="https://t.me/severtseva_gestalt" target="_blank" rel="noopener noreferrer">@severtseva_gestalt</a><br>Почта <a href="mailto:hello@severtseva-psy.ru">hello@severtseva-psy.ru</a></p>
+    </div>
+
+    <div class="formcard rv" style="--d:.1s">
+      <form id="bookForm" novalidate>
+        <div class="field" id="fld-name">
+          <label class="lbl" for="fName">Как к вам обращаться</label>
+          <input class="inp" id="fName" name="name" type="text" autocomplete="given-name" maxlength="40" aria-describedby="err-name" required>
+          <p class="err" id="err-name"></p>
+        </div>
+
+        <fieldset class="field">
+          <legend class="lbl" style="margin-bottom:8px">Где вам удобнее общаться</legend>
+          <div class="chips">
+            <label class="chip"><input type="radio" name="method" value="tg" checked><span>Телеграм</span></label>
+            <label class="chip"><input type="radio" name="method" value="wa"><span>WhatsApp</span></label>
+            <label class="chip"><input type="radio" name="method" value="email"><span>Почта</span></label>
+          </div>
+        </fieldset>
+
+        <div class="field" id="fld-contact">
+          <label class="lbl" for="fContact" id="fContactLbl">Ник или номер в Телеграме</label>
+          <input class="inp" id="fContact" name="contact" type="text" maxlength="64" autocomplete="off" placeholder="@ник или номер телефона" aria-describedby="err-contact" required>
+          <p class="err" id="err-contact"></p>
+        </div>
+
+        <div class="field">
+          <label class="lbl" for="fFormat">Формат</label>
+          <select class="inp" id="fFormat" name="format">
+            <option value="intro">Знакомство, 15 минут — бесплатно</option>
+            <option value="session">Сессия, 50 минут</option>
+            <option value="pack">Четыре сессии</option>
+          </select>
+        </div>
+
+        <fieldset class="field">
+          <legend class="lbl" style="margin-bottom:8px">Удобное время <small>— можно несколько</small></legend>
+          <div class="chips">
+            <label class="chip"><input type="checkbox" name="time" value="morning"><span>Утро, 9–12</span></label>
+            <label class="chip"><input type="checkbox" name="time" value="day"><span>День, 12–17</span></label>
+            <label class="chip"><input type="checkbox" name="time" value="evening"><span>Вечер, 17–21</span></label>
+            <label class="chip"><input type="checkbox" name="time" value="weekend"><span>Суббота</span></label>
+          </div>
+          <p class="hint" id="fTz">Время подберу с учётом вашего часового пояса.</p>
+        </fieldset>
+
+        <div class="field">
+          <label class="lbl" for="fMsg">Что вас беспокоит <small>— необязательно</small></label>
+          <textarea class="inp" id="fMsg" name="message" maxlength="1000" placeholder="Пара слов, если хочется. Можно оставить пустым." aria-describedby="fMsgCount"></textarea>
+          <p class="hint hint--row"><span>Это увижу только я.</span><span id="fMsgCount">0 / 1000</span></p>
+        </div>
+
+        <div class="field" id="fld-consent">
+          <label class="consent">
+            <input type="checkbox" id="fConsent" name="consent" aria-describedby="err-consent" required>
+            <span>Даю согласие на обработку персональных данных в соответствии с <button class="linkbtn" type="button" data-policy>политикой конфиденциальности</button></span>
+          </label>
+          <p class="err" id="err-consent"></p>
+        </div>
+
+        <button class="btn btn--primary form__submit" type="submit" id="submitBtn">Отправить заявку</button>
+      </form>
+
+      <div class="success" id="bookSuccess" hidden tabindex="-1">
+        <div class="success__ic" aria-hidden="true"><svg viewBox="0 0 26 26" fill="none"><path d="M5 13.5l5.2 5L21 7.5" stroke="currentColor" stroke-width="2"/></svg></div>
+        <h3>Спасибо, <span id="sName"></span>!</h3>
+        <p>Заявка отправлена. Напишу вам <span id="sMethod"></span> — <b id="sContact"></b> — в течение суток и предложу варианты времени.</p>
+        <p>Если не увидите сообщения, проверьте папку «Спам» или запросы на переписку в мессенджере.</p>
+        <button class="btn btn--ghost" type="button" id="sReset">Заполнить заново</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr__grid">
+      <div class="ftr__brand">
+        <a class="logo" href="#top">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M16 1.75a14.25 14.25 0 0 1 0 28.5z" fill="#7F9474"/></svg>
+          Алина Северцева
+        </a>
+        <p>Гештальт-терапевт. Индивидуальная онлайн-терапия для взрослых.</p>
+      </div>
+      <div class="ftr__col">
+        <h3>Разделы</h3>
+        <ul>
+          <li><a href="#requests">С чем приходят</a></li>
+          <li><a href="#process">Как проходит работа</a></li>
+          <li><a href="#prices">Стоимость</a></li>
+          <li><a href="#faq">Вопросы</a></li>
+        </ul>
+      </div>
+      <div class="ftr__col">
+        <h3>Контакты</h3>
+        <ul>
+          <li><a href="https://t.me/severtseva_gestalt" target="_blank" rel="noopener noreferrer">Телеграм @severtseva_gestalt</a></li>
+          <li><a href="mailto:hello@severtseva-psy.ru">hello@severtseva-psy.ru</a></li>
+          <li class="muted">Пн–сб, 9:00–21:00 по Москве</li>
+        </ul>
+      </div>
+    </div>
+    <p class="sos"><b>Консультации психолога не являются экстренной помощью.</b> Если вам или кому-то рядом угрожает опасность, звоните 112.</p>
+    <div class="ftr__bottom">
+      <span>© <span id="year">2026</span> Алина Северцева · Психолог-консультант, самозанятая</span>
+      <button class="linkbtn" type="button" data-policy>Политика конфиденциальности</button>
+    </div>
+  </div>
+</footer>
+
+<div class="mcta" id="mcta"><a class="btn btn--primary" href="#booking">Записаться на бесплатное знакомство</a></div>
+
+<dialog class="dlg" id="policy" aria-labelledby="policyTitle">
+  <div class="dlg__in">
+    <div class="dlg__head">
+      <h3 id="policyTitle">Политика конфиденциальности</h3>
+      <button class="dlg__close" type="button" id="policyClose" aria-label="Закрыть"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M1 1l12 12M13 1L1 13" stroke="currentColor" stroke-width="1.6"/></svg></button>
+    </div>
+    <p><b>Оператор данных.</b> Северцева Алина Сергеевна, психолог-консультант, самозанятая. Обработка ведётся в соответствии с Федеральным законом № 152-ФЗ «О персональных данных».</p>
+    <p><b>Какие данные.</b> Имя, контакт для связи, удобное время и текст сообщения, если вы его оставили.</p>
+    <p><b>Зачем.</b> Только чтобы связаться с вами и договориться о встрече. Данные не передаются третьим лицам и не используются для рассылок и рекламы.</p>
+    <p><b>Сколько храню.</b> На время работы и не дольше года после последнего контакта.</p>
+    <p><b>Как отозвать согласие.</b> Напишите на hello@severtseva-psy.ru — удалю данные в течение 10 дней и подтвержу это ответным письмом.</p>
+  </div>
+</dialog>
+
+<script>
+(()=>{
+'use strict';
+document.documentElement.classList.add('js');
+const $=(s,c=document)=>c.querySelector(s);
+const $$=(s,c=document)=>[...c.querySelectorAll(s)];
+const el=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text!=null)n.textContent=text;return n;};
+
+const hdr=$('#hdr');
+const onScroll=()=>hdr.classList.toggle('scrolled',window.scrollY>8);
+onScroll();window.addEventListener('scroll',onScroll,{passive:true});
+
+const burger=$('#burger'),mnav=$('#mnav');
+mnav.inert=true;
+const setMenu=open=>{burger.setAttribute('aria-expanded',String(open));burger.setAttribute('aria-label',open?'Закрыть меню':'Открыть меню');mnav.classList.toggle('open',open);mnav.inert=!open;};
+burger.addEventListener('click',()=>setMenu(burger.getAttribute('aria-expanded')!=='true'));
+$$('a',mnav).forEach(a=>a.addEventListener('click',()=>setMenu(false)));
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&mnav.classList.contains('open')){setMenu(false);burger.focus();}});
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.12,rootMargin:'0px 0px -5% 0px'});
+$$('.rv').forEach(n=>io.observe(n));
+
+$$('.acc').forEach(acc=>{
+  const btn=$('.acc__btn',acc),panel=$('.acc__panel',acc);
+  panel.inert=true;
+  btn.addEventListener('click',()=>{const open=!acc.classList.contains('open');acc.classList.toggle('open',open);btn.setAttribute('aria-expanded',String(open));panel.inert=!open;});
+});
+
+const tabs=$$('.tl-tab'),panels=$$('.tl-panel'),segs=$$('.tl__seg');
+const selectStep=(i,focus)=>{
+  tabs.forEach((t,j)=>{const on=j===i;t.setAttribute('aria-selected',String(on));t.tabIndex=on?0:-1;});
+  panels.forEach((p,j)=>{const on=j===i;p.classList.toggle('is-active',on);p.inert=!on;});
+  segs.forEach((s,j)=>s.classList.toggle('is-active',j===i));
+  if(focus)tabs[i].focus();
+};
+tabs.forEach((t,i)=>{
+  t.addEventListener('click',()=>selectStep(i));
+  t.addEventListener('keydown',e=>{
+    let n=null;
+    if(e.key==='ArrowRight'||e.key==='ArrowDown')n=(i+1)%tabs.length;
+    else if(e.key==='ArrowLeft'||e.key==='ArrowUp')n=(i-1+tabs.length)%tabs.length;
+    else if(e.key==='Home')n=0;else if(e.key==='End')n=tabs.length-1;
+    if(n!==null){e.preventDefault();selectStep(n,true);}
+  });
+});
+segs.forEach((s,i)=>s.addEventListener('click',()=>selectStep(i)));
+
+(()=>{
+  const schedule={1:['19:00'],2:['10:00','18:30'],3:['12:00'],4:['11:00','20:00'],5:['09:30'],6:['11:00']};
+  const fmt=new Intl.DateTimeFormat('ru-RU',{weekday:'short',day:'numeric',month:'short'});
+  const list=$('#slotsList'),out=[];
+  const d=new Date();d.setHours(0,0,0,0);
+  for(let k=1;k<=21&&out.length<3;k++){
+    const day=new Date(d);day.setDate(d.getDate()+k);
+    const times=schedule[day.getDay()];
+    if(times&&!(k%3===0&&out.length)){out.push([day,times[(k)%times.length]]);}
+  }
+  if(out.length){
+    list.replaceChildren(...out.map(([day,t])=>{const li=el('li');li.append(el('b',null,fmt.format(day).replace('.','')),el('span',null,t));return li;}));
+  }
+})();
+
+const curSeg=$('#curSeg');
+$$('.seg__btn',curSeg).forEach(b=>b.addEventListener('click',()=>{
+  const cur=b.dataset.cur;
+  if(curSeg.dataset.cur===cur)return;
+  curSeg.dataset.cur=cur;
+  $$('.seg__btn',curSeg).forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
+  const items=$$('.price,.price-inline');
+  items.forEach(p=>p.classList.add('swap'));
+  setTimeout(()=>items.forEach(p=>{p.textContent=p.dataset[cur];p.classList.remove('swap');}),200);
+}));
+$$('.price-inline').forEach(p=>p.style.transition='opacity .2s');
+
+$$('[data-format]').forEach(a=>a.addEventListener('click',()=>{$('#fFormat').value=a.dataset.format;}));
+
+/* wheel */
+(()=>{
+  const SPH=[
+    {n:'Здоровье и энергия',q:['Когда вы в последний раз просыпались с ощущением, что выспались? Что тогда было иначе?','Каким сигналам тела вы обычно не придаёте значения?','Какое одно небольшое изменение в режиме вы готовы попробовать на этой неделе?']},
+    {n:'Работа и дело',q:['Что в работе забирает больше сил, чем даёт?','Если бы не нужно было никому ничего доказывать, что бы вы оставили, а от чего отказались?','Как вы поймёте, что ваша оценка этой сферы выросла хотя бы на балл?']},
+    {n:'Деньги',q:['Какое чувство чаще всего возникает, когда вы думаете о деньгах?','Какие правила о деньгах вы усвоили в семье? Какие из них вам до сих пор подходят?','Какая сумма или ситуация дала бы ощущение «мне спокойно»?']},
+    {n:'Партнёрство и любовь',q:['О чём вам сложно говорить с партнёром — или было сложно в прошлых отношениях?','Чего вам сейчас не хватает: близости, свободы, поддержки, ясности?','Что вы обычно делаете, когда чувствуете обиду, и что происходит потом?']},
+    {n:'Семья и близкие',q:['После встречи с кем из близких вы чувствуете себя опустошённо, а с кем — наполненно?','Какой разговор вы давно откладываете?','Где вы делаете то, чего от вас ждут, а не то, чего хотите сами?']},
+    {n:'Друзья и общение',q:['Кому вы можете позвонить в два часа ночи?','Каких людей вам хотелось бы видеть чаще и что этому мешает?','Что вам даётся легче: просить о помощи или предлагать её? Как вы думаете, почему?']},
+    {n:'Отдых и удовольствия',q:['Что радовало вас несколько лет назад и куда это делось?','Получается ли отдыхать без чувства вины? Если нет — откуда оно берётся?','Что вы сделаете в ближайшие выходные просто для удовольствия, не ради пользы?']},
+    {n:'Смысл и развитие',q:['Чем вам хочется заниматься, даже если это не приносит денег?','Чему вы научились за последний год — не по работе?','Какой вы хотите видеть свою жизнь через три года и что из этого уже есть сейчас?']}
+  ];
+  const NS='http://www.w3.org/2000/svg',R=150,N=SPH.length,STEP=360/N,START=-90-STEP/2;
+  const vals=SPH.map(()=>5);
+  let touched=false,lastKey='',hiIdx=null;
+  const list=$('#wheelList'),svg=$('#wheelSvg'),gS=$('#wheelSectors'),gG=$('#wheelGrid'),labels=$('#wheelLabels'),dia=$('#dia'),read=$('#wheelRead');
+  const resEmpty=$('#resEmpty'),resBody=$('#resBody'),resAvg=$('#resAvg'),resList=$('#resList');
+  const readDefault=read.textContent;
+  const pt=(a,r)=>[Math.cos(a*Math.PI/180)*r,Math.sin(a*Math.PI/180)*r].map(n=>+n.toFixed(2));
+  const svgEl=(tag,attrs)=>{const n=document.createElementNS(NS,tag);for(const k in attrs)n.setAttribute(k,attrs[k]);return n;};
+  const stops=[[201,138,106],[222,200,170],[127,148,116]];
+  const color=v=>{const t=(v-1)/9,seg=t<.5?0:1,lt=t<.5?t*2:(t-.5)*2,a=stops[seg],b=stops[seg+1];return `rgb(${a.map((c,i)=>Math.round(c+(b[i]-c)*lt)).join(',')})`;};
+
+  for(let k=1;k<=10;k++)gG.append(svgEl('circle',{r:k*15,class:k%5?'g':'g g--strong'}));
+  const sectors=[],nums=[],inputs=[],vEls=[],rows=[];
+  SPH.forEach((sp,i)=>{
+    const a0=START+i*STEP,a1=a0+STEP,[x0,y0]=pt(a0,R),[x1,y1]=pt(a1,R);
+    const p=svgEl('path',{d:`M0 0L${x0} ${y0}A${R} ${R} 0 0 1 ${x1} ${y1}Z`,class:'sector'});
+    gS.append(p);sectors.push(p);
+    gG.append(svgEl('line',{x1:0,y1:0,x2:x0,y2:y0,class:'spoke'}));
+    const [lx,ly]=pt(a0+STEP/2,178);
+    const b=el('span','dia__num',String(i+1));b.style.left=(50+lx/4)+'%';b.style.top=(50+ly/4)+'%';labels.append(b);nums.push(b);
+
+    const row=el('div','sl');
+    const top=el('div','sl__top');
+    const lab=el('label','sl__top');lab.htmlFor='sph'+i;lab.style.flex='1';
+    lab.append(el('span','sl__num',String(i+1)),el('span','sl__name',sp.n));
+    const v=el('span','sl__val','5');v.setAttribute('aria-hidden','true');
+    top.append(lab,v);
+    const inp=el('input','range');
+    Object.assign(inp,{type:'range',id:'sph'+i,min:1,max:10,step:1,value:5});
+    inp.addEventListener('input',()=>{touched=true;setVal(i,+inp.value);hi(i);render();});
+    inp.addEventListener('focus',()=>hi(i));
+    inp.addEventListener('blur',()=>hi(null));
+    row.append(top,inp);list.append(row);
+    rows.push(row);inputs.push(inp);vEls.push(v);
+  });
+
+  function setVal(i,v){
+    vals[i]=v;inputs[i].value=v;vEls[i].textContent=v;
+    inputs[i].setAttribute('aria-valuetext',`${v} из 10`);
+    inputs[i].style.setProperty('--p',((v-1)/9*100)+'%');
+    sectors[i].style.transform=`scale(${v/10})`;
+    sectors[i].style.fill=color(v);
+    if(hiIdx===i)read.textContent=`${SPH[i].n} — ${v} из 10`;
+  }
+  function hi(i){
+    hiIdx=i;
+    dia.classList.toggle('has-hi',i!=null);
+    sectors.forEach((s,j)=>s.classList.toggle('is-hi',j===i));
+    nums.forEach((s,j)=>s.classList.toggle('is-hi',j===i));
+    read.textContent=i==null?readDefault:`${SPH[i].n} — ${vals[i]} из 10`;
+  }
+  const locate=e=>{
+    const r=svg.getBoundingClientRect();
+    const x=(e.clientX-r.left)/r.width*400-200,y=(e.clientY-r.top)/r.height*400-200;
+    const dist=Math.hypot(x,y);if(dist>R+12)return null;
+    const ang=(Math.atan2(y,x)*180/Math.PI-START+720)%360;
+    return {i:Math.floor(ang/STEP)%N,v:Math.min(10,Math.max(1,Math.ceil(dist/15)))};
+  };
+  svg.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;const h=locate(e);hi(h?h.i:null);});
+  svg.addEventListener('pointerleave',()=>hi(null));
+  svg.addEventListener('click',e=>{const h=locate(e);if(!h)return;touched=true;setVal(h.i,h.v);hi(h.i);render();});
+
+  function render(){
+    if(!touched)return;
+    resEmpty.hidden=true;resBody.hidden=false;
+    const avg=vals.reduce((a,b)=>a+b,0)/N;
+    resAvg.textContent=avg.toFixed(1).replace('.',',');
+    const min=Math.min(...vals),max=Math.max(...vals);
+    let pick=[];
+    if(max!==min){
+      const order=vals.map((v,i)=>[v,i]).sort((a,b)=>a[0]-b[0]||a[1]-b[1]);
+      const second=order[1][0];
+      pick=order.filter(([v])=>v<=second).slice(0,3).map(x=>x[1]);
+    }
+    rows.forEach((r,i)=>r.classList.toggle('is-low',pick.includes(i)));
+    const key=pick.join(',');
+    if(key===lastKey){pick.forEach(i=>{const s=resList.querySelector(`[data-sc="${i}"]`);if(s)s.textContent=`${vals[i]} из 10`;});return;}
+    lastKey=key;
+    if(!pick.length){
+      resList.replaceChildren(el('p','muted','Все сферы оценены одинаково. Попробуйте ещё раз пройтись по списку: даже разница в один балл помогает увидеть, куда хочется направить внимание.'));
+      return;
+    }
+    resList.replaceChildren(...pick.map(i=>{
+      const item=el('div','res__item');
+      const h=el('h4');h.append(document.createTextNode(SPH[i].n));
+      const sc=el('span','res__score',`${vals[i]} из 10`);sc.dataset.sc=i;h.append(sc);
+      const ol=el('ol');SPH[i].q.forEach(q=>ol.append(el('li',null,q)));
+      item.append(h,ol);return item;
+    }));
+  }
+  $('#wheelReset').addEventListener('click',()=>{
+    touched=false;lastKey='';
+    SPH.forEach((_,i)=>setVal(i,5));
+    rows.forEach(r=>r.classList.remove('is-low'));
+    resBody.hidden=true;resEmpty.hidden=false;resList.replaceChildren();
+    inputs[0].focus();
+  });
+  SPH.forEach((_,i)=>setVal(i,5));
+})();
+
+/* reviews */
+(()=>{
+  const track=$('#revTrack'),prev=$('#revPrev'),next=$('#revNext'),count=$('#revCount');
+  const cards=$$('.rev',track);
+  const step=()=>cards.length>1?cards[1].offsetLeft-cards[0].offsetLeft:track.clientWidth;
+  const update=()=>{
+    const s=step(),idx=Math.round(track.scrollLeft/s),maxScroll=track.scrollWidth-track.clientWidth;
+    count.textContent=`${Math.min(idx+1,cards.length)} / ${cards.length}`;
+    prev.disabled=track.scrollLeft<=4;
+    next.disabled=track.scrollLeft>=maxScroll-4;
+  };
+  prev.addEventListener('click',()=>track.scrollBy({left:-step()}));
+  next.addEventListener('click',()=>track.scrollBy({left:step()}));
+  let raf;track.addEventListener('scroll',()=>{cancelAnimationFrame(raf);raf=requestAnimationFrame(update);},{passive:true});
+  window.addEventListener('resize',update);
+  update();
+})();
+
+/* form */
+(()=>{
+  const form=$('#bookForm'),success=$('#bookSuccess'),btn=$('#submitBtn');
+  const fName=$('#fName'),fContact=$('#fContact'),fLbl=$('#fContactLbl'),fConsent=$('#fConsent'),fMsg=$('#fMsg'),fCount=$('#fMsgCount');
+  const M={
+    tg:{lbl:'Ник или номер в Телеграме',ph:'@ник или номер телефона',mode:'text',ac:'off',to:'в Телеграм'},
+    wa:{lbl:'Номер в WhatsApp',ph:'Номер с кодом страны',mode:'tel',ac:'tel',to:'в WhatsApp'},
+    email:{lbl:'Адрес почты',ph:'Адрес электронной почты',mode:'email',ac:'email',to:'на почту'}
+  };
+  const method=()=>form.elements.method.value;
+  const touchedF=new Set();
+  const isPhone=v=>/^\+?[\d\s()\-]{10,20}$/.test(v)&&(()=>{const d=v.replace(/\D/g,'');return d.length>=10&&d.length<=15;})();
+  const rules={
+    name:()=>{const v=fName.value.trim();if(!v)return 'Напишите, как к вам обращаться';if(v.length<2)return 'Слишком коротко — хотя бы две буквы';if(!/^[A-Za-zА-Яа-яЁё][A-Za-zА-Яа-яЁё\s'-]*$/.test(v))return 'Можно использовать буквы, пробел и дефис';return '';},
+    contact:()=>{const v=fContact.value.trim(),m=method();
+      if(!v)return m==='email'?'Укажите адрес почты':m==='wa'?'Укажите номер телефона':'Укажите ник или номер телефона';
+      if(m==='email')return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)?'':'Похоже, в адресе ошибка — проверьте, пожалуйста';
+      if(m==='wa')return isPhone(v)?'':'Номер должен содержать от 10 до 15 цифр, с кодом страны';
+      return (/^@?[A-Za-z0-9_]{5,32}$/.test(v)||isPhone(v))?'':'Ник — от 5 латинских букв, цифр или «_», либо номер телефона';},
+    consent:()=>fConsent.checked?'':'Без согласия я не смогу с вами связаться'
+  };
+  const fields={name:[$('#fld-name'),$('#err-name'),fName],contact:[$('#fld-contact'),$('#err-contact'),fContact],consent:[$('#fld-consent'),$('#err-consent'),fConsent]};
+  const check=k=>{const msg=rules[k]();const [wrap,err,inp]=fields[k];wrap.classList.toggle('invalid',!!msg);err.textContent=msg;inp.setAttribute('aria-invalid',String(!!msg));return !msg;};
+
+  const applyMethod=()=>{const m=M[method()];fLbl.textContent=m.lbl;fContact.placeholder=m.ph;fContact.inputMode=m.mode;fContact.autocomplete=m.ac;fContact.type=m.mode==='email'?'email':m.mode==='tel'?'tel':'text';if(touchedF.has('contact')&&fContact.value)check('contact');};
+  $$('input[name="method"]',form).forEach(r=>r.addEventListener('change',applyMethod));
+  applyMethod();
+
+  [['name',fName],['contact',fContact]].forEach(([k,inp])=>{
+    inp.addEventListener('blur',()=>{if(inp.value.trim()){touchedF.add(k);check(k);}});
+    inp.addEventListener('input',()=>{if(touchedF.has(k))check(k);});
+  });
+  fConsent.addEventListener('change',()=>{touchedF.add('consent');check('consent');});
+  fMsg.addEventListener('input',()=>{fCount.textContent=`${fMsg.value.length} / 1000`;});
+
+  try{
+    const tz=Intl.DateTimeFormat().resolvedOptions().timeZone;
+    const off=-new Date().getTimezoneOffset()/60;
+    if(tz)$('#fTz').textContent=`Ваш часовой пояс: ${tz.replace(/_/g,' ')} (UTC${off>=0?'+':'−'}${Math.abs(off)}). Учту при подборе времени.`;
+  }catch(e){}
+
+  form.addEventListener('submit',e=>{
+    e.preventDefault();
+    ['name','contact','consent'].forEach(k=>touchedF.add(k));
+    const ok=['name','contact','consent'].map(check);
+    const firstBad=['name','contact','consent'].find((k,i)=>!ok[i]);
+    if(firstBad){fields[firstBad][2].focus();return;}
+    btn.disabled=true;btn.setAttribute('aria-busy','true');btn.textContent='Отправляю…';
+    setTimeout(()=>{
+      $('#sName').textContent=fName.value.trim();
+      $('#sMethod').textContent=M[method()].to;
+      $('#sContact').textContent=fContact.value.trim();
+      form.hidden=true;success.hidden=false;success.focus();
+      btn.disabled=false;btn.removeAttribute('aria-busy');btn.textContent='Отправить заявку';
+    },900);
+  });
+  $('#sReset').addEventListener('click',()=>{
+    form.reset();touchedF.clear();applyMethod();fCount.textContent='0 / 1000';
+    Object.values(fields).forEach(([w,err,inp])=>{w.classList.remove('invalid');err.textContent='';inp.removeAttribute('aria-invalid');});
+    success.hidden=true;form.hidden=false;fName.focus();
+  });
+})();
+
+const dlg=$('#policy');
+$$('[data-policy]').forEach(b=>b.addEventListener('click',()=>{if(typeof dlg.showModal==='function')dlg.showModal();}));
+$('#policyClose').addEventListener('click',()=>dlg.close());
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close();});
+
+(()=>{
+  const mcta=$('#mcta'),vis={hero:true,booking:false};
+  const upd=()=>mcta.classList.toggle('show',!vis.hero&&!vis.booking);
+  const o=new IntersectionObserver(es=>{es.forEach(e=>{vis[e.target.id]=e.isIntersecting;});upd();},{threshold:0});
+  o.observe($('#hero'));o.observe($('#booking'));
+})();
+
+$('#year').textContent=String(new Date().getFullYear());
+})();
+</script>
+</body>
+</html>

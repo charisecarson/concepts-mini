@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Портрет на пол-экрана слева, текст внизу справа (TOP-8) — референс</title>
+<style>
+:root{
+  --font:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --c-bg:#ffffff;
+  --c-surface:#f2f2f2;
+  --c-ph:#dcdcdc;
+  --c-border:#c4c4c4;
+  --c-border-strong:#8a8a8a;
+  --c-text:#1c1c1c;
+  --c-muted:#575757;
+  --c-accent:#2c5a85;
+  --c-on-accent:#ffffff;
+  --c-focus:#b35c00;
+  --radius:4px;
+  --s-1:4px;--s-2:8px;--s-3:16px;--s-4:24px;--s-5:40px;--s-6:64px;
+  --gutter:32px;
+  --container:1120px;
+  --tap:44px;
+  --fs-body:17px;--fs-small:14px;--fs-h3:19px;--fs-h2:38px;--fs-h1:52px;
+  --lh-tight:1.2;
+}
+@media (max-width:767px){
+  :root{--gutter:16px;--s-6:40px;--s-5:32px;--fs-body:16px;--fs-h3:17px;--fs-h2:28px;--fs-h1:30px}
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--font);font-size:var(--fs-body);line-height:1.5;color:var(--c-text);background:var(--c-bg);overflow-wrap:break-word}
+h1,h2,h3,p,ul,ol,figure{margin:0}
+ul,ol{padding:0;list-style:none}
+a{color:var(--c-accent)}
+a:focus-visible,summary:focus-visible,.btn:focus-visible{outline:3px solid var(--c-focus);outline-offset:2px}
+.wrap{max-width:var(--container);margin:0 auto;padding:0 var(--gutter)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:var(--tap);padding:0 var(--s-4);border:2px solid var(--c-accent);border-radius:var(--radius);font:inherit;font-weight:600;line-height:1.2;text-align:center;text-decoration:none;color:var(--c-accent);background:transparent}
+.btn--primary{background:var(--c-accent);color:var(--c-on-accent)}
+.ph{display:flex;align-items:center;justify-content:center;width:100%;aspect-ratio:var(--ratio,3/4);background:var(--c-ph);border:1px dashed var(--c-border-strong);border-radius:var(--radius);color:var(--c-muted);font-size:var(--fs-small);text-align:center}
+.link-row{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s-1) var(--s-3);font-size:var(--fs-small);color:var(--c-muted)}
+.link-row a{display:inline-flex;align-items:center;min-height:var(--tap)}
+
+/* --- референс-обвязка (не часть блока) --- */
+.ref-nav{display:flex;flex-wrap:wrap;gap:var(--s-2) var(--s-3);align-items:center;padding:var(--s-2) var(--gutter);background:var(--c-surface);border-bottom:1px solid var(--c-border);font-size:var(--fs-small)}
+.ref-nav a{display:inline-flex;align-items:center;min-height:var(--tap)}
+.ref-nav strong{margin-right:var(--s-3)}
+.ref-label{padding:var(--s-2) var(--gutter);background:var(--c-surface);border-top:1px solid var(--c-border);border-bottom:1px solid var(--c-border);font-size:var(--fs-small);color:var(--c-muted)}
+.state{margin-bottom:var(--s-5)}
+.ref-states:has(.state:target) .state:not(:target){display:none}
+body:has(.state:target) .ref-nav,body:has(.state:target) .ref-label{display:none}
+
+/* --- TOP: общая часть (шапка) --- */
+.blk-top__bar{display:flex;align-items:center;justify-content:space-between;gap:var(--s-3) var(--s-4);padding:var(--s-3) 0;border-bottom:1px solid var(--c-border)}
+.blk-top__brand{display:flex;flex-direction:column;min-width:0;flex:1 1 200px}
+.blk-top__name{font-weight:700;font-size:var(--fs-h3);line-height:var(--lh-tight)}
+.blk-top__role{color:var(--c-muted);font-size:var(--fs-small)}
+.blk-top__menu{flex:0 0 auto}
+.blk-top__menu ul{display:flex;flex-wrap:nowrap;justify-content:flex-end;align-items:center;gap:var(--s-1) var(--s-2)}
+.blk-top__menu li{white-space:nowrap}
+.blk-top__menu li a:not(.btn){display:inline-flex;align-items:center;min-height:var(--tap);padding:0 var(--s-2);color:var(--c-text);text-decoration:none}
+.blk-top__menu li a:not(.btn):hover{text-decoration:underline}
+.blk-top__menu summary{display:none}
+.blk-top__menu::details-content{content-visibility:visible}
+.blk-top__hero h1{font-size:var(--fs-h1);line-height:var(--lh-tight);font-weight:700}
+.blk-top__sub{margin-top:var(--s-3);color:var(--c-muted);font-size:var(--fs-body)}
+.blk-top__actions{display:flex;flex-wrap:wrap;gap:var(--s-2) var(--s-3);margin-top:var(--s-4)}
+.blk-top__facts{display:flex;flex-wrap:wrap;gap:var(--s-2);margin-top:var(--s-4)}
+.blk-top__facts li{padding:var(--s-1) var(--s-3);border:1px solid var(--c-border);border-radius:var(--radius);font-size:var(--fs-small)}
+.blk-top__plt{margin-top:var(--s-3)}
+@media (max-width:767px){
+  .blk-top__bar{flex-wrap:wrap}
+  .blk-top__menu summary{display:flex;align-items:center;min-height:var(--tap);padding:0 var(--s-3);border:1px solid var(--c-border-strong);border-radius:var(--radius);cursor:pointer;list-style:none;margin-left:auto;width:fit-content}
+  .blk-top__menu summary::-webkit-details-marker{display:none}
+  .blk-top__menu::details-content{content-visibility:hidden}
+  .blk-top__menu[open]::details-content{content-visibility:visible}
+  .blk-top__menu[open]{flex:1 0 100%}
+  .blk-top__menu ul{flex-direction:column;align-items:stretch;padding-top:var(--s-2)}
+  .blk-top__menu li a:not(.btn){width:100%;border-bottom:1px solid var(--c-border)}
+  .blk-top__menu li .btn{width:100%;margin-top:var(--s-2)}
+  .blk-top__actions .btn{width:100%}
+}
+
+.blk-top--v8 .blk-top__split{display:grid;grid-template-columns:5fr 7fr;min-height:720px}
+.blk-top--v8 .blk-top__photo{margin:0;height:100%}
+.blk-top--v8 .ph{aspect-ratio:auto;height:100%;border-radius:0;border-width:0 1px 0 0}
+.blk-top--v8 .blk-top__panel{display:flex;flex-direction:column;justify-content:space-between;gap:var(--s-6);padding:0 var(--gutter) var(--s-6) var(--s-6)}
+.blk-top--v8 .blk-top__hero h1{font-size:var(--fs-h1)}
+@media (max-width:767px){
+  .blk-top--v8 .blk-top__split{grid-template-columns:1fr;min-height:0}
+  .blk-top--v8 .blk-top__panel{padding:0 var(--gutter) var(--s-5);gap:var(--s-5)}
+  .blk-top--v8 .blk-top__photo{order:2;height:300px}
+  .blk-top--v8 .blk-top__hero h1{font-size:var(--fs-h1)}
+}
+
+/* --- правило «первый экран ≤ 100svh» (шапка + TOP). Проверка: docs/mini/tools/check-hero.mjs --- */
+.blk-top[class] .blk-top__hero{padding-block:clamp(12px,3.5svh,40px)}
+.blk-top[class] .blk-top__photo{max-width:min(var(--pw,400px),calc((100svh - 230px) * .75))}
+.blk-top[class] .blk-top__hero h1{font-size:min(var(--fs-h1),6.2svh)}
+.blk-top[class] .blk-top__sub{margin-top:var(--s-3)}
+.blk-top[class] .blk-top__actions{margin-top:clamp(12px,2.6svh,24px)}
+.blk-top[class] .blk-top__facts{margin-top:clamp(10px,2.4svh,24px)}
+@media (max-width:767px){
+  .blk-top[class] .blk-top__hero{padding-block:clamp(10px,2.4svh,24px)}
+  .blk-top[class] .blk-top__hero h1{font-size:min(var(--fs-h1),4.2svh)}
+  .blk-top[class] .blk-top__photo{max-width:min(var(--pw,160px),calc(15svh * .75))}
+  .blk-top[class] .blk-top__facts li:nth-child(n+3),.blk-top[class] .blk-top__plt{display:none}
+  .blk-top[class] .blk-top__actions .btn:nth-child(n+2){display:none}
+}
+.blk-top--v8 .blk-top__split{min-height:0;height:min(720px,100svh)}.blk-top--v8 .blk-top__panel{padding-bottom:clamp(12px,3svh,40px);gap:var(--s-3)}
+@media (max-width:767px){.blk-top--v8 .blk-top__split{height:auto}.blk-top--v8 .blk-top__panel{gap:var(--s-3);padding-bottom:var(--s-3)}.blk-top--v8 .blk-top__photo{height:14svh}}
+</style>
+</head>
+<body>
+<nav class="ref-nav" aria-label="Состояния референса"><strong>Портрет на пол-экрана слева, текст внизу справа <span style="font-weight:400;color:var(--c-muted)">(TOP-8)</span></strong><a href="#typ">Типичное</a><a href="#min">Минимум</a><a href="#max">Максимум по лимитам</a><span>Фото-режим: нужно (версии без фото нет) · вне каталога, черновик</span></nav>
+<main class="ref-states">
+<article class="state" id="typ"><p class="ref-label"><strong>Портрет на пол-экрана слева, текст внизу справа</strong> (TOP-8) · Типичное · 4 якоря, 2 факта</p><header class="blk-top blk-top--v8"><div class="blk-top__split"><figure class="blk-top__photo" data-field="hero_photo" data-alt-field="hero_photo_alt"><div class="ph" role="img" aria-label="Заглушка фото, пропорции 3:4" style="--ratio:3/4">Портрет, на всю высоту 3:4</div></figure>
+<div class="blk-top__panel"><div class="blk-top__bar"><div class="blk-top__brand"><span class="blk-top__name" data-field="top_name">Анна Громова</span></div><details class="blk-top__menu"><summary>Меню</summary><ul><li data-repeat="menu_item"><a data-field="menu_item" href="#">С чем я работаю</a></li><li data-repeat="menu_item"><a data-field="menu_item" href="#">Подход</a></li><li data-repeat="menu_item"><a data-field="menu_item" href="#">Обо мне</a></li><li data-repeat="menu_item"><a data-field="menu_item" href="#">Контакты</a></li><li><a class="btn btn--primary" href="#" data-field="header_cta">Написать мне</a></li></ul></details></div>
+<div class="blk-top__hero"><h1 data-field="hero_title">Психолог для взрослых: консультации в Казани и онлайн</h1>
+<p class="blk-top__sub" data-field="hero_subtitle">Индивидуальные консультации по 50 минут, очно в Казани и онлайн. Запись через мессенджер, первое сообщение ни к чему не обязывает.</p>
+<div class="blk-top__actions"><a class="btn btn--primary" href="#" data-field="hero_cta_primary">Написать мне в Telegram</a></div><ul class="blk-top__facts"><li data-repeat="hero_fact"><span data-field="hero_fact">Практика с 2015 года</span></li><li data-repeat="hero_fact"><span data-field="hero_fact">Очно в Казани и онлайн</span></li></ul></div></div></div></header></article>
+<article class="state" id="min"><p class="ref-label"><strong>Портрет на пол-экрана слева, текст внизу справа</strong> (TOP-8) · Минимум · без фактов</p><header class="blk-top blk-top--v8"><div class="blk-top__split"><figure class="blk-top__photo" data-field="hero_photo" data-alt-field="hero_photo_alt"><div class="ph" role="img" aria-label="Заглушка фото, пропорции 3:4" style="--ratio:3/4">Портрет, на всю высоту 3:4</div></figure>
+<div class="blk-top__panel"><div class="blk-top__bar"><div class="blk-top__brand"><span class="blk-top__name" data-field="top_name">Анна Громова</span></div><details class="blk-top__menu"><summary>Меню</summary><ul><li data-repeat="menu_item"><a data-field="menu_item" href="#">Подход</a></li><li data-repeat="menu_item"><a data-field="menu_item" href="#">Обо мне</a></li><li data-repeat="menu_item"><a data-field="menu_item" href="#">Контакты</a></li><li><a class="btn btn--primary" href="#" data-field="header_cta">Написать мне</a></li></ul></details></div>
+<div class="blk-top__hero"><h1 data-field="hero_title">Психолог для взрослых: консультации в Казани и онлайн</h1>
+<p class="blk-top__sub" data-field="hero_subtitle">Индивидуальные консультации по 50 минут, очно в Казани и онлайн. Запись через мессенджер, первое сообщение ни к чему не обязывает.</p>
+<div class="blk-top__actions"><a class="btn btn--primary" href="#" data-field="hero_cta_primary">Написать мне</a></div></div></div></div></header></article>
+<article class="state" id="max"><p class="ref-label"><strong>Портрет на пол-экрана слева, текст внизу справа</strong> (TOP-8) · Максимум по лимитам · всё по лимитам</p><header class="blk-top blk-top--v8"><div class="blk-top__split"><figure class="blk-top__photo" data-field="hero_photo" data-alt-field="hero_photo_alt"><div class="ph" role="img" aria-label="Заглушка фото, пропорции 3:4" style="--ratio:3/4">Портрет, на всю высоту 3:4</div></figure>
+<div class="blk-top__panel"><div class="blk-top__bar"><div class="blk-top__brand"><span class="blk-top__name" data-field="top_name">Анна Александровна Громова-Вознесенская</span><span class="blk-top__role" data-field="top_role">Психолог-консультант, работа со взрослыми и парами</span></div><details class="blk-top__menu"><summary>Меню</summary><ul><li data-repeat="menu_item"><a data-field="menu_item" href="#">С чем я работаю</a></li><li data-repeat="menu_item"><a data-field="menu_item" href="#">Подход</a></li><li data-repeat="menu_item"><a data-field="menu_item" href="#">Обо мне</a></li><li data-repeat="menu_item"><a data-field="menu_item" href="#">Стоимость и формат</a></li><li data-repeat="menu_item"><a data-field="menu_item" href="#">Контакты</a></li><li><a class="btn btn--primary" href="#" data-field="header_cta">Написать мне</a></li></ul></details></div>
+<div class="blk-top__hero"><h1 data-field="hero_title">Психолог для взрослых и пар: бережная работа с тревогой и переменами</h1>
+<p class="blk-top__sub" data-field="hero_subtitle">Консультации по 50 минут и встречи для пар по 80 минут: очно в Казани и онлайн. Гештальт-подход, без оценок и готовых советов.</p>
+<div class="blk-top__actions"><a class="btn btn--primary" href="#" data-field="hero_cta_primary">Написать мне в Telegram</a><a class="btn" href="#" data-field="hero_cta_secondary">Посмотреть цены</a></div><ul class="blk-top__facts"><li data-repeat="hero_fact"><span data-field="hero_fact">Практика с 2015 года</span></li><li data-repeat="hero_fact"><span data-field="hero_fact">Очно в Казани и онлайн</span></li><li data-repeat="hero_fact"><span data-field="hero_fact">Взрослые и пары</span></li><li data-repeat="hero_fact"><span data-field="hero_fact">Высшее психологическое образование</span></li></ul><div class="link-row blk-top__plt"><span>Я на площадках:</span><a href="#" data-repeat="plt_item" data-field="plt_name">b17.ru</a><a href="#" data-repeat="plt_item" data-field="plt_name">Профи.ру</a></div></div></div></div></header></article>
+</main>
+</body>
+</html>

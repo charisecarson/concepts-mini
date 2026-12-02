@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Журнальный разворот: портрет, текст, образование (ABT-6) — референс</title>
+<style>
+:root{
+  --font:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --c-bg:#ffffff;
+  --c-surface:#f2f2f2;
+  --c-ph:#dcdcdc;
+  --c-border:#c4c4c4;
+  --c-border-strong:#8a8a8a;
+  --c-text:#1c1c1c;
+  --c-muted:#575757;
+  --c-accent:#2c5a85;
+  --c-on-accent:#ffffff;
+  --c-focus:#b35c00;
+  --radius:4px;
+  --s-1:4px;--s-2:8px;--s-3:16px;--s-4:24px;--s-5:40px;--s-6:64px;
+  --gutter:32px;
+  --container:1120px;
+  --tap:44px;
+  --fs-body:17px;--fs-small:14px;--fs-h3:19px;--fs-h2:38px;--fs-h1:52px;
+  --lh-tight:1.2;
+}
+@media (max-width:767px){
+  :root{--gutter:16px;--s-6:40px;--s-5:32px;--fs-body:16px;--fs-h3:17px;--fs-h2:28px;--fs-h1:30px}
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--font);font-size:var(--fs-body);line-height:1.5;color:var(--c-text);background:var(--c-bg);overflow-wrap:break-word}
+h1,h2,h3,p,ul,ol,figure{margin:0}
+ul,ol{padding:0;list-style:none}
+a{color:var(--c-accent)}
+a:focus-visible,summary:focus-visible,.btn:focus-visible{outline:3px solid var(--c-focus);outline-offset:2px}
+.wrap{max-width:var(--container);margin:0 auto;padding:0 var(--gutter)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:var(--tap);padding:0 var(--s-4);border:2px solid var(--c-accent);border-radius:var(--radius);font:inherit;font-weight:600;line-height:1.2;text-align:center;text-decoration:none;color:var(--c-accent);background:transparent}
+.btn--primary{background:var(--c-accent);color:var(--c-on-accent)}
+.ph{display:flex;align-items:center;justify-content:center;width:100%;aspect-ratio:var(--ratio,3/4);background:var(--c-ph);border:1px dashed var(--c-border-strong);border-radius:var(--radius);color:var(--c-muted);font-size:var(--fs-small);text-align:center}
+.link-row{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s-1) var(--s-3);font-size:var(--fs-small);color:var(--c-muted)}
+.link-row a{display:inline-flex;align-items:center;min-height:var(--tap)}
+
+/* --- референс-обвязка (не часть блока) --- */
+.ref-nav{display:flex;flex-wrap:wrap;gap:var(--s-2) var(--s-3);align-items:center;padding:var(--s-2) var(--gutter);background:var(--c-surface);border-bottom:1px solid var(--c-border);font-size:var(--fs-small)}
+.ref-nav a{display:inline-flex;align-items:center;min-height:var(--tap)}
+.ref-nav strong{margin-right:var(--s-3)}
+.ref-label{padding:var(--s-2) var(--gutter);background:var(--c-surface);border-top:1px solid var(--c-border);border-bottom:1px solid var(--c-border);font-size:var(--fs-small);color:var(--c-muted)}
+.state{margin-bottom:var(--s-5)}
+.ref-states:has(.state:target) .state:not(:target){display:none}
+body:has(.state:target) .ref-nav,body:has(.state:target) .ref-label{display:none}
+
+/* --- TOP: общая часть (шапка) --- */
+.blk-top__bar{display:flex;align-items:center;justify-content:space-between;gap:var(--s-3) var(--s-4);padding:var(--s-3) 0;border-bottom:1px solid var(--c-border)}
+.blk-top__brand{display:flex;flex-direction:column;min-width:0;flex:1 1 200px}
+.blk-top__name{font-weight:700;font-size:var(--fs-h3);line-height:var(--lh-tight)}
+.blk-top__role{color:var(--c-muted);font-size:var(--fs-small)}
+.blk-top__menu{flex:0 0 auto}
+.blk-top__menu ul{display:flex;flex-wrap:nowrap;justify-content:flex-end;align-items:center;gap:var(--s-1) var(--s-2)}
+.blk-top__menu li{white-space:nowrap}
+.blk-top__menu li a:not(.btn){display:inline-flex;align-items:center;min-height:var(--tap);padding:0 var(--s-2);color:var(--c-text);text-decoration:none}
+.blk-top__menu li a:not(.btn):hover{text-decoration:underline}
+.blk-top__menu summary{display:none}
+.blk-top__menu::details-content{content-visibility:visible}
+.blk-top__hero h1{font-size:var(--fs-h1);line-height:var(--lh-tight);font-weight:700}
+.blk-top__sub{margin-top:var(--s-3);color:var(--c-muted);font-size:var(--fs-body)}
+.blk-top__actions{display:flex;flex-wrap:wrap;gap:var(--s-2) var(--s-3);margin-top:var(--s-4)}
+.blk-top__facts{display:flex;flex-wrap:wrap;gap:var(--s-2);margin-top:var(--s-4)}
+.blk-top__facts li{padding:var(--s-1) var(--s-3);border:1px solid var(--c-border);border-radius:var(--radius);font-size:var(--fs-small)}
+.blk-top__plt{margin-top:var(--s-3)}
+@media (max-width:767px){
+  .blk-top__bar{flex-wrap:wrap}
+  .blk-top__menu summary{display:flex;align-items:center;min-height:var(--tap);padding:0 var(--s-3);border:1px solid var(--c-border-strong);border-radius:var(--radius);cursor:pointer;list-style:none;margin-left:auto;width:fit-content}
+  .blk-top__menu summary::-webkit-details-marker{display:none}
+  .blk-top__menu::details-content{content-visibility:hidden}
+  .blk-top__menu[open]::details-content{content-visibility:visible}
+  .blk-top__menu[open]{flex:1 0 100%}
+  .blk-top__menu ul{flex-direction:column;align-items:stretch;padding-top:var(--s-2)}
+  .blk-top__menu li a:not(.btn){width:100%;border-bottom:1px solid var(--c-border)}
+  .blk-top__menu li .btn{width:100%;margin-top:var(--s-2)}
+  .blk-top__actions .btn{width:100%}
+}
+
+.blk-abt{padding:var(--s-6) 0}
+.blk-abt h2{font-size:var(--fs-h2);line-height:var(--lh-tight)}
+.blk-abt h3{font-size:var(--fs-h3);line-height:var(--lh-tight)}
+.blk-abt__name{display:block;font-weight:700;font-size:var(--fs-h2);line-height:var(--lh-tight)}
+.blk-abt__role{display:block;margin-top:var(--s-1);color:var(--c-muted)}
+.blk-abt__intro{margin-top:var(--s-3);font-size:var(--fs-h3)}
+.blk-abt__personal{margin-top:var(--s-3);color:var(--c-muted)}
+.blk-abt__quote{margin:var(--s-3) 0 0;padding-left:var(--s-3);border-left:4px solid var(--c-accent)}
+.blk-abt__quote p{font-size:var(--fs-h3)}
+.blk-abt__quote cite{display:block;margin-top:var(--s-2);font-style:normal;color:var(--c-muted);font-size:var(--fs-small)}
+.blk-abt__facts{margin-top:var(--s-3)}
+.blk-abt__facts li{padding:var(--s-2) 0;border-bottom:1px solid var(--c-border)}
+.blk-abt__facts li:first-child{border-top:1px solid var(--c-border)}
+.blk-abt__edu li{display:grid;grid-template-columns:130px minmax(0,1fr);gap:var(--s-3);padding:var(--s-3) 0;border-bottom:1px solid var(--c-border)}
+.blk-abt__edu li>span:first-child{font-weight:700;white-space:nowrap}
+.blk-abt__edu-wrap h3{margin-bottom:var(--s-2)}
+.blk-abt__more summary{display:flex;align-items:center;min-height:var(--tap);color:var(--c-accent);font-weight:600;cursor:pointer}
+.blk-abt__more ul{margin-top:0}
+.blk-abt__dipl{display:flex;flex-wrap:wrap;gap:var(--s-2);margin-top:var(--s-3)}
+.blk-abt__dipl a{display:block;width:72px;min-height:var(--tap);text-decoration:none}
+.blk-abt__dipl .ph{font-size:var(--fs-small)}
+.blk-abt__tags{display:flex;flex-wrap:wrap;gap:var(--s-2);margin-top:var(--s-3)}
+.blk-abt__tags li{display:inline-flex;align-items:center;min-height:36px;padding:0 var(--s-3);border:1px solid var(--c-border-strong);border-radius:var(--radius);font-size:var(--fs-small)}
+.blk-abt__plt{margin-top:var(--s-3)}
+@media (max-width:767px){
+  .blk-abt__edu li{grid-template-columns:1fr;gap:var(--s-1)}
+}
+
+.blk-abt--v6 .blk-abt__grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr) minmax(0,1.2fr);gap:var(--s-5);margin-top:var(--s-5);align-items:start}
+.blk-abt--v6 .blk-abt__photo{margin:0 0 var(--s-3)}
+.blk-abt--v6 .blk-abt__facts{margin-top:0}
+.blk-abt--v6 .blk-abt__lead{margin-top:var(--s-3);font-size:var(--fs-h3);line-height:1.4}
+.blk-abt--v6 .blk-abt__edu li{grid-template-columns:1fr;gap:2px;padding:var(--s-2) 0}
+.blk-abt--v6 .blk-abt__right h3{margin-bottom:var(--s-2)}
+@media (max-width:767px){
+  .blk-abt--v6 .blk-abt__grid{grid-template-columns:1fr;gap:var(--s-5)}
+  .blk-abt--v6 .blk-abt__mid{order:1}
+  .blk-abt--v6 .blk-abt__left{order:2}
+  .blk-abt--v6 .blk-abt__right{order:3}
+  .blk-abt--v6 .blk-abt__photo{max-width:200px}
+}
+</style>
+</head>
+<body>
+<nav class="ref-nav" aria-label="Состояния референса"><strong>Журнальный разворот: портрет, текст, образование <span style="font-weight:400;color:var(--c-muted)">(ABT-6)</span></strong><a href="#typ">Типичное</a><a href="#min">Минимум</a><a href="#max">Максимум по лимитам</a><a href="#nophoto">Без фото</a><span>Фото-режим: можно (портрет 3:4) · вне каталога, черновик</span></nav>
+<main class="ref-states">
+<article class="state" id="typ"><p class="ref-label"><strong>Журнальный разворот: портрет, текст, образование</strong> (ABT-6) · Типичное · портрет, 4 факта, личная часть</p><section class="blk-abt blk-abt--v6"><div class="wrap"><h2 data-field="abt_title">О психологе</h2>
+<div class="blk-abt__grid"><div class="blk-abt__left"><figure class="blk-abt__photo" data-field="abt_photo" data-alt-field="abt_photo_alt"><div class="ph" role="img" aria-label="Заглушка фото, пропорции 3:4" style="--ratio:3/4">Портрет 3:4</div></figure><ul class="blk-abt__facts"><li data-repeat="abt_fact"><span data-field="abt_fact">Практика с 2015 года</span></li><li data-repeat="abt_fact"><span data-field="abt_fact">Очно в Казани и онлайн</span></li><li data-repeat="abt_fact"><span data-field="abt_fact">Взрослые и пары</span></li><li data-repeat="abt_fact"><span data-field="abt_fact">Русский и английский языки</span></li></ul></div>
+<div class="blk-abt__mid"><span class="blk-abt__name" data-field="abt_name">Анна Громова</span><span class="blk-abt__role" data-field="abt_role">Психолог-консультант</span><p class="blk-abt__lead" data-field="abt_intro">Я психолог-консультант, работаю со взрослыми и парами с 2015 года. Веду приём очно в Казани и онлайн, в спокойном темпе и без оценок. Помогаю разобраться в сложных жизненных ситуациях, в отношениях с близкими и в своих внутренних состояниях.</p><p class="blk-abt__personal" data-field="abt_personal" data-mode="neutral">В профессию я пришла после нескольких лет работы в сфере образования. Там я часто видела, как людям не хватает места, где можно спокойно разобраться в своих чувствах. Это привело меня к учёбе в психологии, а затем к частной практике. Сегодня я работаю в гештальт-подходе, регулярно обсуждаю свои случаи с супервизором и продолжаю учиться. Для меня важно, чтобы на встречах вы чувствовали себя безопасно и могли говорить о том, что действительно беспокоит.</p></div>
+<div class="blk-abt__right"><div class="blk-abt__edu-wrap"><h3>Образование</h3><ul class="blk-abt__edu"><li data-repeat="edu_item"><span data-field="edu_year">2012–2017</span><span data-field="edu_text">Психология, специалитет — Казанский университет</span></li><li data-repeat="edu_item"><span data-field="edu_year">2018</span><span data-field="edu_text">Гештальт-подход: базовая программа — Институт практической психологии</span></li><li data-repeat="edu_item"><span data-field="edu_year">2019–2021</span><span data-field="edu_text">Гештальт-подход: углублённая программа — Институт практической психологии</span></li><li data-repeat="edu_item"><span data-field="edu_year">2020</span><span data-field="edu_text">Работа с парами: курс повышения квалификации — Центр семейной психологии</span></li></ul></div><ul class="blk-abt__tags"><li data-repeat="sup_item"><span data-field="sup_item">Регулярная супервизия с 2016 года</span></li><li data-repeat="sup_item"><span data-field="sup_item">Личный опыт консультирования</span></li></ul></div></div></div></section></article>
+<article class="state" id="min"><p class="ref-label"><strong>Журнальный разворот: портрет, текст, образование</strong> (ABT-6) · Минимум · без личной части</p><section class="blk-abt blk-abt--v6"><div class="wrap"><h2 data-field="abt_title">О психологе</h2>
+<div class="blk-abt__grid"><div class="blk-abt__left"><figure class="blk-abt__photo" data-field="abt_photo" data-alt-field="abt_photo_alt"><div class="ph" role="img" aria-label="Заглушка фото, пропорции 3:4" style="--ratio:3/4">Портрет 3:4</div></figure><ul class="blk-abt__facts"><li data-repeat="abt_fact"><span data-field="abt_fact">Практика с 2015 года</span></li><li data-repeat="abt_fact"><span data-field="abt_fact">Очно в Казани и онлайн</span></li><li data-repeat="abt_fact"><span data-field="abt_fact">Взрослые и пары</span></li></ul></div>
+<div class="blk-abt__mid"><span class="blk-abt__name" data-field="abt_name">Анна Громова</span><span class="blk-abt__role" data-field="abt_role">Психолог-консультант</span><p class="blk-abt__lead" data-field="abt_intro">Я психолог-консультант, работаю со взрослыми и парами. Веду приём очно в Казани и онлайн, в спокойном темпе и без оценок. Помогаю разобраться в сложных ситуациях, в отношениях и во внутренних состояниях.</p></div>
+<div class="blk-abt__right"><div class="blk-abt__edu-wrap"><h3>Образование</h3><ul class="blk-abt__edu"><li data-repeat="edu_item"><span data-field="edu_year">2012–2017</span><span data-field="edu_text">Психология, специалитет — Казанский университет</span></li><li data-repeat="edu_item"><span data-field="edu_year">2018</span><span data-field="edu_text">Гештальт-подход: базовая программа — Институт практической психологии</span></li><li data-repeat="edu_item"><span data-field="edu_year">2019–2021</span><span data-field="edu_text">Гештальт-подход: углублённая программа — Институт практической психологии</span></li></ul></div></div></div></div></section></article>
+<article class="state" id="max"><p class="ref-label"><strong>Журнальный разворот: портрет, текст, образование</strong> (ABT-6) · Максимум по лимитам · всё по лимитам</p><section class="blk-abt blk-abt--v6"><div class="wrap"><h2 data-field="abt_title">О психологе</h2>
+<div class="blk-abt__grid"><div class="blk-abt__left"><figure class="blk-abt__photo" data-field="abt_photo" data-alt-field="abt_photo_alt"><div class="ph" role="img" aria-label="Заглушка фото, пропорции 3:4" style="--ratio:3/4">Портрет 3:4</div></figure><ul class="blk-abt__facts"><li data-repeat="abt_fact"><span data-field="abt_fact">Практика с 2015 года</span></li><li data-repeat="abt_fact"><span data-field="abt_fact">Очно в Казани и онлайн</span></li><li data-repeat="abt_fact"><span data-field="abt_fact">Взрослые и пары</span></li><li data-repeat="abt_fact"><span data-field="abt_fact">Русский и английский языки</span></li><li data-repeat="abt_fact"><span data-field="abt_fact">Высшее психологическое образование</span></li></ul></div>
+<div class="blk-abt__mid"><span class="blk-abt__name" data-field="abt_name">Анна Александровна Громова-Вознесенская</span><span class="blk-abt__role" data-field="abt_role">Психолог-консультант, работа со взрослыми и парами</span><p class="blk-abt__lead" data-field="abt_intro">Я психолог-консультант, работаю со взрослыми и парами с 2015 года. Веду приём очно в Казани и онлайн, в спокойном темпе и без оценок. Помогаю разобраться в сложных жизненных ситуациях, в отношениях с близкими и в своих внутренних состояниях. Работаю в гештальт-подходе, регулярно обсуждаю практику с супервизором.</p><p class="blk-abt__personal" data-field="abt_personal" data-mode="neutral">В профессию я пришла после нескольких лет работы в сфере образования. Там я часто видела, как людям не хватает места, где можно спокойно разобраться в своих чувствах. Это привело меня к учёбе в психологии, а затем к частной практике. Сегодня я работаю в гештальт-подходе, регулярно обсуждаю свои случаи с супервизором и продолжаю учиться. Для меня важно, чтобы на встречах вы чувствовали себя безопасно и могли говорить о том, что действительно беспокоит. Я не даю готовых советов: мы вместе ищем то, что подходит именно вам, и двигаемся в удобном для вас темпе. Если вы сомневаетесь, подойдёт ли вам такой формат, напишите мне: мы обсудим это до первой встречи, и вы сможете спокойно решить, начинать ли работу, без каких-либо обязательств с вашей стороны.</p></div>
+<div class="blk-abt__right"><div class="blk-abt__edu-wrap"><h3>Образование</h3><ul class="blk-abt__edu"><li data-repeat="edu_item"><span data-field="edu_year">2012–2017</span><span data-field="edu_text">Психология, специалитет — Казанский университет</span></li><li data-repeat="edu_item"><span data-field="edu_year">2018</span><span data-field="edu_text">Гештальт-подход: базовая программа — Институт практической психологии</span></li><li data-repeat="edu_item"><span data-field="edu_year">2019–2021</span><span data-field="edu_text">Гештальт-подход: углублённая программа — Институт практической психологии</span></li><li data-repeat="edu_item"><span data-field="edu_year">2020</span><span data-field="edu_text">Работа с парами: курс повышения квалификации — Центр семейной психологии</span></li><li data-repeat="edu_item"><span data-field="edu_year">2021</span><span data-field="edu_text">Онлайн-консультирование: обучающий курс — Ассоциация психологов</span></li><li data-repeat="edu_item"><span data-field="edu_year">2022</span><span data-field="edu_text">Работа с тревожными состояниями: семинар — Ассоциация психологов</span></li></ul><details class="blk-abt__more"><summary>Показать всё (12)</summary><ul class="blk-abt__edu"><li data-repeat="edu_item"><span data-field="edu_year">2023</span><span data-field="edu_text">Профессиональная переподготовка по консультированию — Образовательный центр</span></li><li data-repeat="edu_item"><span data-field="edu_year">2023</span><span data-field="edu_text">Этика и границы в практике психолога: курс — Ассоциация психологов</span></li><li data-repeat="edu_item"><span data-field="edu_year">2024</span><span data-field="edu_text">Работа с переживанием утраты: углублённый курс — Центр семейной психологии</span></li><li data-repeat="edu_item"><span data-field="edu_year">2025</span><span data-field="edu_text">Методы краткосрочной работы: семинар — Центр семейной психологии</span></li><li data-repeat="edu_item"><span data-field="edu_year">2025</span><span data-field="edu_text">Супервизорская группа для практикующих — Институт практической психологии</span></li><li data-repeat="edu_item"><span data-field="edu_year">2026</span><span data-field="edu_text">Профилактика выгорания специалиста: курс — Ассоциация психологов</span></li></ul></details></div><div class="blk-abt__dipl"><a href="#" data-repeat="diploma" data-field="diploma_image" aria-label="Открыть диплом 1 в увеличенном виде"><div class="ph" style="--ratio:3/4" role="img" aria-label="Заглушка скана диплома, пропорции 3:4">3:4</div></a><a href="#" data-repeat="diploma" data-field="diploma_image" aria-label="Открыть диплом 2 в увеличенном виде"><div class="ph" style="--ratio:3/4" role="img" aria-label="Заглушка скана диплома, пропорции 3:4">3:4</div></a><a href="#" data-repeat="diploma" data-field="diploma_image" aria-label="Открыть диплом 3 в увеличенном виде"><div class="ph" style="--ratio:3/4" role="img" aria-label="Заглушка скана диплома, пропорции 3:4">3:4</div></a><a href="#" data-repeat="diploma" data-field="diploma_image" aria-label="Открыть диплом 4 в увеличенном виде"><div class="ph" style="--ratio:3/4" role="img" aria-label="Заглушка скана диплома, пропорции 3:4">3:4</div></a><a href="#" data-repeat="diploma" data-field="diploma_image" aria-label="Открыть диплом 5 в увеличенном виде"><div class="ph" style="--ratio:3/4" role="img" aria-label="Заглушка скана диплома, пропорции 3:4">3:4</div></a><a href="#" data-repeat="diploma" data-field="diploma_image" aria-label="Открыть диплом 6 в увеличенном виде"><div class="ph" style="--ratio:3/4" role="img" aria-label="Заглушка скана диплома, пропорции 3:4">3:4</div></a></div><ul class="blk-abt__tags"><li data-repeat="sup_item"><span data-field="sup_item">Регулярная супервизия с 2016 года</span></li><li data-repeat="sup_item"><span data-field="sup_item">Личный опыт консультирования</span></li><li data-repeat="sup_item"><span data-field="sup_item">Член профессиональной ассоциации</span></li></ul><div class="link-row blk-abt__plt"><span>Я на площадках:</span><a href="#" data-repeat="plt_item" data-field="plt_name">b17.ru</a><a href="#" data-repeat="plt_item" data-field="plt_name">Профи.ру</a></div></div></div></div></section></article>
+<article class="state" id="nophoto"><p class="ref-label"><strong>Журнальный разворот: портрет, текст, образование</strong> (ABT-6) · Без фото · максимум без портрета</p><section class="blk-abt blk-abt--v6"><div class="wrap"><h2 data-field="abt_title">О психологе</h2>
+<div class="blk-abt__grid"><div class="blk-abt__left"><ul class="blk-abt__facts"><li data-repeat="abt_fact"><span data-field="abt_fact">Практика с 2015 года</span></li><li data-repeat="abt_fact"><span data-field="abt_fact">Очно в Казани и онлайн</span></li><li data-repeat="abt_fact"><span data-field="abt_fact">Взрослые и пары</span></li><li data-repeat="abt_fact"><span data-field="abt_fact">Русский и английский языки</span></li><li data-repeat="abt_fact"><span data-field="abt_fact">Высшее психологическое образование</span></li></ul></div>
+<div class="blk-abt__mid"><span class="blk-abt__name" data-field="abt_name">Анна Александровна Громова-Вознесенская</span><span class="blk-abt__role" data-field="abt_role">Психолог-консультант, работа со взрослыми и парами</span><p class="blk-abt__lead" data-field="abt_intro">Я психолог-консультант, работаю со взрослыми и парами с 2015 года. Веду приём очно в Казани и онлайн, в спокойном темпе и без оценок. Помогаю разобраться в сложных жизненных ситуациях, в отношениях с близкими и в своих внутренних состояниях. Работаю в гештальт-подходе, регулярно обсуждаю практику с супервизором.</p><p class="blk-abt__personal" data-field="abt_personal" data-mode="neutral">В профессию я пришла после нескольких лет работы в сфере образования. Там я часто видела, как людям не хватает места, где можно спокойно разобраться в своих чувствах. Это привело меня к учёбе в психологии, а затем к частной практике. Сегодня я работаю в гештальт-подходе, регулярно обсуждаю свои случаи с супервизором и продолжаю учиться. Для меня важно, чтобы на встречах вы чувствовали себя безопасно и могли говорить о том, что действительно беспокоит. Я не даю готовых советов: мы вместе ищем то, что подходит именно вам, и двигаемся в удобном для вас темпе. Если вы сомневаетесь, подойдёт ли вам такой формат, напишите мне: мы обсудим это до первой встречи, и вы сможете спокойно решить, начинать ли работу, без каких-либо обязательств с вашей стороны.</p></div>
+<div class="blk-abt__right"><div class="blk-abt__edu-wrap"><h3>Образование</h3><ul class="blk-abt__edu"><li data-repeat="edu_item"><span data-field="edu_year">2012–2017</span><span data-field="edu_text">Психология, специалитет — Казанский университет</span></li><li data-repeat="edu_item"><span data-field="edu_year">2018</span><span data-field="edu_text">Гештальт-подход: базовая программа — Институт практической психологии</span></li><li data-repeat="edu_item"><span data-field="edu_year">2019–2021</span><span data-field="edu_text">Гештальт-подход: углублённая программа — Институт практической психологии</span></li><li data-repeat="edu_item"><span data-field="edu_year">2020</span><span data-field="edu_text">Работа с парами: курс повышения квалификации — Центр семейной психологии</span></li><li data-repeat="edu_item"><span data-field="edu_year">2021</span><span data-field="edu_text">Онлайн-консультирование: обучающий курс — Ассоциация психологов</span></li><li data-repeat="edu_item"><span data-field="edu_year">2022</span><span data-field="edu_text">Работа с тревожными состояниями: семинар — Ассоциация психологов</span></li></ul><details class="blk-abt__more"><summary>Показать всё (12)</summary><ul class="blk-abt__edu"><li data-repeat="edu_item"><span data-field="edu_year">2023</span><span data-field="edu_text">Профессиональная переподготовка по консультированию — Образовательный центр</span></li><li data-repeat="edu_item"><span data-field="edu_year">2023</span><span data-field="edu_text">Этика и границы в практике психолога: курс — Ассоциация психологов</span></li><li data-repeat="edu_item"><span data-field="edu_year">2024</span><span data-field="edu_text">Работа с переживанием утраты: углублённый курс — Центр семейной психологии</span></li><li data-repeat="edu_item"><span data-field="edu_year">2025</span><span data-field="edu_text">Методы краткосрочной работы: семинар — Центр семейной психологии</span></li><li data-repeat="edu_item"><span data-field="edu_year">2025</span><span data-field="edu_text">Супервизорская группа для практикующих — Институт практической психологии</span></li><li data-repeat="edu_item"><span data-field="edu_year">2026</span><span data-field="edu_text">Профилактика выгорания специалиста: курс — Ассоциация психологов</span></li></ul></details></div><div class="blk-abt__dipl"><a href="#" data-repeat="diploma" data-field="diploma_image" aria-label="Открыть диплом 1 в увеличенном виде"><div class="ph" style="--ratio:3/4" role="img" aria-label="Заглушка скана диплома, пропорции 3:4">3:4</div></a><a href="#" data-repeat="diploma" data-field="diploma_image" aria-label="Открыть диплом 2 в увеличенном виде"><div class="ph" style="--ratio:3/4" role="img" aria-label="Заглушка скана диплома, пропорции 3:4">3:4</div></a><a href="#" data-repeat="diploma" data-field="diploma_image" aria-label="Открыть диплом 3 в увеличенном виде"><div class="ph" style="--ratio:3/4" role="img" aria-label="Заглушка скана диплома, пропорции 3:4">3:4</div></a><a href="#" data-repeat="diploma" data-field="diploma_image" aria-label="Открыть диплом 4 в увеличенном виде"><div class="ph" style="--ratio:3/4" role="img" aria-label="Заглушка скана диплома, пропорции 3:4">3:4</div></a><a href="#" data-repeat="diploma" data-field="diploma_image" aria-label="Открыть диплом 5 в увеличенном виде"><div class="ph" style="--ratio:3/4" role="img" aria-label="Заглушка скана диплома, пропорции 3:4">3:4</div></a><a href="#" data-repeat="diploma" data-field="diploma_image" aria-label="Открыть диплом 6 в увеличенном виде"><div class="ph" style="--ratio:3/4" role="img" aria-label="Заглушка скана диплома, пропорции 3:4">3:4</div></a></div><ul class="blk-abt__tags"><li data-repeat="sup_item"><span data-field="sup_item">Регулярная супервизия с 2016 года</span></li><li data-repeat="sup_item"><span data-field="sup_item">Личный опыт консультирования</span></li><li data-repeat="sup_item"><span data-field="sup_item">Член профессиональной ассоциации</span></li></ul><div class="link-row blk-abt__plt"><span>Я на площадках:</span><a href="#" data-repeat="plt_item" data-field="plt_name">b17.ru</a><a href="#" data-repeat="plt_item" data-field="plt_name">Профи.ру</a></div></div></div></div></section></article>
+</main>
+</body>
+</html>

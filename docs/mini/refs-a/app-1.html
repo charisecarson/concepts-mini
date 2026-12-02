@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Текст слева, принципы справа (APP-1) — референс</title>
+<style>
+:root{
+  --font:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --c-bg:#ffffff;
+  --c-surface:#f2f2f2;
+  --c-ph:#dcdcdc;
+  --c-border:#c4c4c4;
+  --c-border-strong:#8a8a8a;
+  --c-text:#1c1c1c;
+  --c-muted:#575757;
+  --c-accent:#2c5a85;
+  --c-on-accent:#ffffff;
+  --c-focus:#b35c00;
+  --radius:4px;
+  --s-1:4px;--s-2:8px;--s-3:16px;--s-4:24px;--s-5:40px;--s-6:64px;
+  --gutter:32px;
+  --container:1120px;
+  --tap:44px;
+  --fs-body:17px;--fs-small:14px;--fs-h3:19px;--fs-h2:38px;--fs-h1:52px;
+  --lh-tight:1.2;
+}
+@media (max-width:767px){
+  :root{--gutter:16px;--s-6:40px;--s-5:32px;--fs-body:16px;--fs-h3:17px;--fs-h2:28px;--fs-h1:30px}
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--font);font-size:var(--fs-body);line-height:1.5;color:var(--c-text);background:var(--c-bg);overflow-wrap:break-word}
+h1,h2,h3,p,ul,ol,figure{margin:0}
+ul,ol{padding:0;list-style:none}
+a{color:var(--c-accent)}
+a:focus-visible,summary:focus-visible,.btn:focus-visible{outline:3px solid var(--c-focus);outline-offset:2px}
+.wrap{max-width:var(--container);margin:0 auto;padding:0 var(--gutter)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:var(--tap);padding:0 var(--s-4);border:2px solid var(--c-accent);border-radius:var(--radius);font:inherit;font-weight:600;line-height:1.2;text-align:center;text-decoration:none;color:var(--c-accent);background:transparent}
+.btn--primary{background:var(--c-accent);color:var(--c-on-accent)}
+.ph{display:flex;align-items:center;justify-content:center;width:100%;aspect-ratio:var(--ratio,3/4);background:var(--c-ph);border:1px dashed var(--c-border-strong);border-radius:var(--radius);color:var(--c-muted);font-size:var(--fs-small);text-align:center}
+.link-row{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s-1) var(--s-3);font-size:var(--fs-small);color:var(--c-muted)}
+.link-row a{display:inline-flex;align-items:center;min-height:var(--tap)}
+
+/* --- референс-обвязка (не часть блока) --- */
+.ref-nav{display:flex;flex-wrap:wrap;gap:var(--s-2) var(--s-3);align-items:center;padding:var(--s-2) var(--gutter);background:var(--c-surface);border-bottom:1px solid var(--c-border);font-size:var(--fs-small)}
+.ref-nav a{display:inline-flex;align-items:center;min-height:var(--tap)}
+.ref-nav strong{margin-right:var(--s-3)}
+.ref-label{padding:var(--s-2) var(--gutter);background:var(--c-surface);border-top:1px solid var(--c-border);border-bottom:1px solid var(--c-border);font-size:var(--fs-small);color:var(--c-muted)}
+.state{margin-bottom:var(--s-5)}
+.ref-states:has(.state:target) .state:not(:target){display:none}
+body:has(.state:target) .ref-nav,body:has(.state:target) .ref-label{display:none}
+
+/* --- TOP: общая часть (шапка) --- */
+.blk-top__bar{display:flex;align-items:center;justify-content:space-between;gap:var(--s-3) var(--s-4);padding:var(--s-3) 0;border-bottom:1px solid var(--c-border)}
+.blk-top__brand{display:flex;flex-direction:column;min-width:0;flex:1 1 200px}
+.blk-top__name{font-weight:700;font-size:var(--fs-h3);line-height:var(--lh-tight)}
+.blk-top__role{color:var(--c-muted);font-size:var(--fs-small)}
+.blk-top__menu{flex:0 0 auto}
+.blk-top__menu ul{display:flex;flex-wrap:nowrap;justify-content:flex-end;align-items:center;gap:var(--s-1) var(--s-2)}
+.blk-top__menu li{white-space:nowrap}
+.blk-top__menu li a:not(.btn){display:inline-flex;align-items:center;min-height:var(--tap);padding:0 var(--s-2);color:var(--c-text);text-decoration:none}
+.blk-top__menu li a:not(.btn):hover{text-decoration:underline}
+.blk-top__menu summary{display:none}
+.blk-top__menu::details-content{content-visibility:visible}
+.blk-top__hero h1{font-size:var(--fs-h1);line-height:var(--lh-tight);font-weight:700}
+.blk-top__sub{margin-top:var(--s-3);color:var(--c-muted);font-size:var(--fs-body)}
+.blk-top__actions{display:flex;flex-wrap:wrap;gap:var(--s-2) var(--s-3);margin-top:var(--s-4)}
+.blk-top__facts{display:flex;flex-wrap:wrap;gap:var(--s-2);margin-top:var(--s-4)}
+.blk-top__facts li{padding:var(--s-1) var(--s-3);border:1px solid var(--c-border);border-radius:var(--radius);font-size:var(--fs-small)}
+.blk-top__plt{margin-top:var(--s-3)}
+@media (max-width:767px){
+  .blk-top__bar{flex-wrap:wrap}
+  .blk-top__menu summary{display:flex;align-items:center;min-height:var(--tap);padding:0 var(--s-3);border:1px solid var(--c-border-strong);border-radius:var(--radius);cursor:pointer;list-style:none;margin-left:auto;width:fit-content}
+  .blk-top__menu summary::-webkit-details-marker{display:none}
+  .blk-top__menu::details-content{content-visibility:hidden}
+  .blk-top__menu[open]::details-content{content-visibility:visible}
+  .blk-top__menu[open]{flex:1 0 100%}
+  .blk-top__menu ul{flex-direction:column;align-items:stretch;padding-top:var(--s-2)}
+  .blk-top__menu li a:not(.btn){width:100%;border-bottom:1px solid var(--c-border)}
+  .blk-top__menu li .btn{width:100%;margin-top:var(--s-2)}
+  .blk-top__actions .btn{width:100%}
+}
+
+.blk-app{padding:var(--s-6) 0}
+.blk-app h2{font-size:var(--fs-h2);line-height:var(--lh-tight)}
+.blk-app__grid{display:grid;grid-template-columns:1.3fr 1fr;gap:var(--s-6);margin-top:var(--s-5);align-items:start}
+.blk-app__method{margin-top:var(--s-3);font-weight:700;font-size:var(--fs-h3)}
+.blk-app__text{margin-top:var(--s-3);display:flex;flex-direction:column;gap:var(--s-3)}
+.blk-app__principles{display:flex;flex-direction:column;gap:var(--s-4)}
+.blk-app__principles li{padding-left:var(--s-3);border-left:3px solid var(--c-border-strong)}
+.blk-app__principles h3{font-size:var(--fs-h3);line-height:var(--lh-tight)}
+.blk-app__principles p{margin-top:var(--s-1);color:var(--c-muted)}
+.blk-app__insert{margin-top:var(--s-5);padding:var(--s-4);background:var(--c-surface);border-radius:var(--radius)}
+.blk-app__insert strong{display:block;margin-bottom:var(--s-2)}
+@media (max-width:767px){
+  .blk-app__grid{grid-template-columns:1fr;gap:var(--s-5)}
+}
+</style>
+</head>
+<body>
+<nav class="ref-nav" aria-label="Состояния референса"><strong>Текст слева, принципы справа <span style="font-weight:400;color:var(--c-muted)">(APP-1)</span></strong><a href="#typ">Типичное</a><a href="#min">Минимум</a><a href="#max">Максимум по лимитам</a><span>Фото-режим: нет</span></nav>
+<main class="ref-states">
+<article class="state" id="typ"><p class="ref-label"><strong>Текст слева, принципы справа</strong> (APP-1) · Типичное · текст ≥400 зн., 3 принципа, врезка</p><section class="blk-app blk-app--v1"><div class="wrap">
+<h2 data-field="app_title">Подход</h2>
+<div class="blk-app__grid"><div class="blk-app__left">
+<p class="blk-app__method" data-field="app_method">Гештальт-подход</p>
+<div class="blk-app__text"><p data-repeat="app_paragraph" data-field="app_paragraph">Я работаю в гештальт-подходе. Это способ разговора, в котором важны ваши ощущения, мысли и чувства прямо сейчас, а не только события прошлого. Мы вместе замечаем, что с вами происходит во время встречи, и осторожно это исследуем.</p><p data-repeat="app_paragraph" data-field="app_paragraph">Встречи строятся в спокойном темпе: вы сами решаете, о чём говорить и как глубоко идти. Я не даю готовых советов и не оцениваю ваши решения, а помогаю лучше слышать себя и делать собственный выбор.</p></div></div>
+<div class="blk-app__right"><ul class="blk-app__principles"><li data-repeat="app_principle"><h3 data-field="app_principle_title">Уважение к вашему темпу</h3><p data-field="app_principle_text">Вы решаете, о чём говорить и что оставить за рамками. Мы не торопимся и не давим, встреча подстраивается под вас.</p></li><li data-repeat="app_principle"><h3 data-field="app_principle_title">Опора на ваш личный опыт и ощущения</h3><p data-field="app_principle_text">Я не навязываю готовых схем. Мы исходим из вашей жизни, ваших ощущений и того, что для вас действительно важно.</p></li><li data-repeat="app_principle"><h3 data-field="app_principle_title">Бережная, но честная обратная связь</h3><p data-field="app_principle_text">Я могу делиться наблюдениями и задавать неудобные вопросы, но всегда в безопасной для вас манере.</p></li></ul><aside class="blk-app__insert"><strong>Что это значит для вас</strong><p data-field="app_insert">Вам не нужно заранее знать, что именно хочется изменить. Достаточно прийти с запросом, пусть даже неточным: на первой встрече мы вместе уточним его и обсудим, как удобнее продолжать работу.</p></aside></div></div></div></section></article>
+<article class="state" id="min"><p class="ref-label"><strong>Текст слева, принципы справа</strong> (APP-1) · Минимум · текст ≥400 зн., 3 принципа, без врезки</p><section class="blk-app blk-app--v1"><div class="wrap">
+<h2 data-field="app_title">Подход</h2>
+<div class="blk-app__grid"><div class="blk-app__left">
+<p class="blk-app__method" data-field="app_method">Гештальт-подход</p>
+<div class="blk-app__text"><p data-repeat="app_paragraph" data-field="app_paragraph">Я работаю в гештальт-подходе. Это способ разговора, в котором важны ваши ощущения, мысли и чувства прямо сейчас, а не только события прошлого. Мы вместе замечаем, что с вами происходит во время встречи, и осторожно это исследуем.</p><p data-repeat="app_paragraph" data-field="app_paragraph">Встречи строятся в спокойном темпе: вы сами решаете, о чём говорить и как глубоко идти. Я не даю готовых советов и не оцениваю ваши решения, а помогаю лучше слышать себя и делать собственный выбор.</p></div></div>
+<div class="blk-app__right"><ul class="blk-app__principles"><li data-repeat="app_principle"><h3 data-field="app_principle_title">Уважение к вашему темпу</h3><p data-field="app_principle_text">Вы решаете, о чём говорить и что оставить за рамками. Мы не торопимся и не давим, встреча подстраивается под вас.</p></li><li data-repeat="app_principle"><h3 data-field="app_principle_title">Опора на ваш личный опыт и ощущения</h3><p data-field="app_principle_text">Я не навязываю готовых схем. Мы исходим из вашей жизни, ваших ощущений и того, что для вас действительно важно.</p></li><li data-repeat="app_principle"><h3 data-field="app_principle_title">Бережная, но честная обратная связь</h3><p data-field="app_principle_text">Я могу делиться наблюдениями и задавать неудобные вопросы, но всегда в безопасной для вас манере.</p></li></ul></div></div></div></section></article>
+<article class="state" id="max"><p class="ref-label"><strong>Текст слева, принципы справа</strong> (APP-1) · Максимум по лимитам · текст ≤800 зн., 4 принципа, врезка</p><section class="blk-app blk-app--v1"><div class="wrap">
+<h2 data-field="app_title">Подход</h2>
+<div class="blk-app__grid"><div class="blk-app__left">
+<p class="blk-app__method" data-field="app_method">Гештальт-подход</p>
+<div class="blk-app__text"><p data-repeat="app_paragraph" data-field="app_paragraph">Я работаю в гештальт-подходе. Это способ разговора, в котором важны ваши ощущения, мысли и чувства прямо сейчас, а не только события прошлого. Мы вместе замечаем, что с вами происходит во время встречи, и осторожно исследуем это. Иногда достаточно просто назвать вслух то, что давно остаётся без слов: это уже меняет отношение к ситуации и открывает возможность посмотреть на неё иначе.</p><p data-repeat="app_paragraph" data-field="app_paragraph">Встречи строятся в спокойном темпе: вы сами решаете, о чём говорить и как глубоко идти. Я не даю готовых советов и не оцениваю ваши решения, а помогаю лучше слышать себя и делать собственный выбор. В работе я опираюсь на диалог, наблюдение и небольшие эксперименты, которые мы придумываем вместе и обсуждаем после, без обязательств и домашних заданий, если вы этого не хотите.</p></div></div>
+<div class="blk-app__right"><ul class="blk-app__principles"><li data-repeat="app_principle"><h3 data-field="app_principle_title">Уважение к вашему темпу</h3><p data-field="app_principle_text">Вы решаете, о чём говорить и что оставить за рамками. Мы не торопимся и не давим, встреча подстраивается под вас.</p></li><li data-repeat="app_principle"><h3 data-field="app_principle_title">Опора на ваш личный опыт и ощущения</h3><p data-field="app_principle_text">Я не навязываю готовых схем. Мы исходим из вашей жизни, ваших ощущений и того, что для вас действительно важно.</p></li><li data-repeat="app_principle"><h3 data-field="app_principle_title">Бережная, но честная обратная связь</h3><p data-field="app_principle_text">Я могу делиться наблюдениями и задавать неудобные вопросы, но всегда в безопасной для вас манере.</p></li><li data-repeat="app_principle"><h3 data-field="app_principle_title">Конфиденциальность и ясные рамки</h3><p data-field="app_principle_text">Мы заранее договариваемся о формате, длительности и правилах отмены. Содержание встреч остаётся между нами.</p></li></ul><aside class="blk-app__insert"><strong>Что это значит для вас</strong><p data-field="app_insert">Вам не нужно заранее знать, что именно хочется изменить. Достаточно прийти с запросом, пусть даже неточным: на первой встрече мы вместе уточним его и обсудим, как удобнее продолжать работу.</p></aside></div></div></div></section></article>
+</main>
+</body>
+</html>
