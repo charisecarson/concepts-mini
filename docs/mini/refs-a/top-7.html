@@ -97,29 +97,33 @@ body:has(.state:target) .ref-nav,body:has(.state:target) .ref-label{display:none
   .blk-top--v7 .blk-top__bar{flex-wrap:wrap}
 }
 
-/* --- правило «первый экран ≤ 100svh» (шапка + TOP). Проверка: docs/mini/tools/check-hero.mjs --- */
-.blk-top[class] .blk-top__hero{padding-block:clamp(12px,3.5svh,40px)}
-.blk-top[class] .blk-top__photo{max-width:min(var(--pw,400px),calc((100svh - 230px) * .75))}
-.blk-top[class] .blk-top__hero h1{font-size:min(var(--fs-h1),6.2svh)}
-.blk-top[class] .blk-top__sub{margin-top:var(--s-3)}
-.blk-top[class] .blk-top__actions{margin-top:clamp(12px,2.6svh,24px)}
-.blk-top[class] .blk-top__facts{margin-top:clamp(10px,2.4svh,24px)}
+/* --- правило «первый экран ≤ 100svh» (шапка + TOP). Проверка: docs/mini/tools/check-site.js --- */
+.blk-top[class] .blk-top__bar{padding-block:clamp(6px,1.4svh,14px)}
+.blk-top[class] .blk-top__hero{padding-block:clamp(8px,2.2svh,32px)}
+.blk-top[class] .blk-top__photo{max-width:min(var(--pw,380px),calc((100svh - 240px) * .75))}
+.blk-top[class] .blk-top__hero h1{font-size:min(var(--fs-h1),5.2svh)}
+.blk-top[class] .blk-top__sub{margin-top:clamp(8px,1.6svh,16px)}
+.blk-top[class] .blk-top__actions{margin-top:clamp(10px,2svh,22px)}
+.blk-top[class] .blk-top__facts{margin-top:clamp(8px,1.6svh,18px)}
+.blk-top[class] .blk-top__plt{margin-top:clamp(4px,1svh,12px)}
 @media (max-width:767px){
-  .blk-top[class] .blk-top__hero{padding-block:clamp(10px,2.4svh,24px)}
-  .blk-top[class] .blk-top__hero h1{font-size:min(var(--fs-h1),4.2svh)}
-  .blk-top[class] .blk-top__photo{max-width:min(var(--pw,160px),calc(15svh * .75))}
-  .blk-top[class] .blk-top__facts li:nth-child(n+3),.blk-top[class] .blk-top__plt{display:none}
+  .blk-top[class] .blk-top__bar{padding-block:8px}
+  .blk-top[class] .blk-top__hero{padding-block:clamp(8px,1.8svh,20px)}
+  .blk-top[class] .blk-top__hero h1{font-size:min(var(--fs-h1),4svh)}
+  .blk-top[class] .blk-top__photo{max-width:min(var(--pw,120px),calc(11svh * .75))}
+  .blk-top[class] .blk-top__facts,.blk-top[class] .blk-top__plt{display:none}
   .blk-top[class] .blk-top__actions .btn:nth-child(n+2){display:none}
 }
-.blk-top--v7 .blk-top__giant{font-size:min(clamp(44px,9vw,120px),12svh)}.blk-top--v7 .blk-top__grid{margin-top:clamp(12px,3svh,48px);padding-block:clamp(12px,2.6svh,32px)}.blk-top--v7 .blk-top__giantrole{margin-top:var(--s-1)}
-@media (max-width:767px){.blk-top--v7 .blk-top__photo{display:none}.blk-top--v7 .blk-top__giant{font-size:min(44px,8svh)}.blk-top--v7 .blk-top__grid{margin-top:var(--s-3)}}
-.blk-top--v7{--pw:260px}.blk-top--v7 .blk-top__giant{font-size:min(clamp(44px,9vw,120px),10svh)}
-.blk-top--v7 .blk-top__bar{padding-block:var(--s-2)}.blk-top--v7 .blk-top__grid{margin-top:clamp(8px,1.6svh,24px);padding-block:clamp(8px,1.6svh,20px)}
-@media (max-width:767px){.blk-top--v7 .blk-top__giant{font-size:min(40px,7svh)}.blk-top--v7 .blk-top__giantrole{margin-top:2px}}
+.blk-top--v7{--pw:240px}
+.blk-top--v7 .blk-top__giant{margin-top:clamp(6px,1.4svh,20px);font-size:min(clamp(40px,8vw,110px),9svh)}
+.blk-top--v7 .blk-top__giantrole{margin-top:4px}
+.blk-top--v7 .blk-top__grid{margin-top:clamp(8px,1.4svh,20px);padding-block:clamp(8px,1.4svh,18px)}
+.blk-top--v7 .blk-top__text h1{font-size:min(var(--fs-h2),4.6svh)}
+@media (max-width:767px){.blk-top--v7 .blk-top__photo{display:none}.blk-top--v7 .blk-top__giant{font-size:min(36px,6.2svh)}.blk-top--v7 .blk-top__grid{margin-top:var(--s-2)}}
 </style>
 </head>
 <body>
-<nav class="ref-nav" aria-label="Состояния референса"><strong>Огромное имя, текст сдвинут вправо <span style="font-weight:400;color:var(--c-muted)">(TOP-7)</span></strong><a href="#typ">Типичное</a><a href="#min">Минимум</a><a href="#max">Максимум по лимитам</a><a href="#nophoto">Без фото</a><span>Фото-режим: можно (малое 3:4) · вне каталога, черновик</span></nav>
+<nav class="ref-nav" aria-label="Состояния референса"><strong>Огромное имя, текст сдвинут вправо <span style="font-weight:400;color:var(--c-muted)">(TOP-7)</span></strong><a href="#typ">Типичное</a><a href="#min">Минимум</a><a href="#max">Максимум по лимитам</a><a href="#nophoto">Без фото</a><span>Фото-режим: можно (малое 3:4) · в каталоге (v0.3)</span></nav>
 <main class="ref-states">
 <article class="state" id="typ"><p class="ref-label"><strong>Огромное имя, текст сдвинут вправо</strong> (TOP-7) · Типичное · фото, 2 факта, 4 якоря</p><header class="blk-top blk-top--v7"><div class="wrap">
 <div class="blk-top__bar"><details class="blk-top__menu"><summary>Меню</summary><ul><li data-repeat="menu_item"><a data-field="menu_item" href="#">С чем я работаю</a></li><li data-repeat="menu_item"><a data-field="menu_item" href="#">Подход</a></li><li data-repeat="menu_item"><a data-field="menu_item" href="#">Обо мне</a></li><li data-repeat="menu_item"><a data-field="menu_item" href="#">Контакты</a></li><li><a class="btn btn--primary" href="#" data-field="header_cta">Написать мне</a></li></ul></details></div>

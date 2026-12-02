@@ -86,18 +86,21 @@ body:has(.state:target) .ref-nav,body:has(.state:target) .ref-label{display:none
 .blk-top--v2 .blk-top__actions,.blk-top--v2 .blk-top__facts,.blk-top--v2 .blk-top__plt{justify-content:center}
 @media (max-width:767px){.blk-top--v2 .blk-top__bar .btn--bar{margin-left:auto}}
 
-/* --- правило «первый экран ≤ 100svh» (шапка + TOP). Проверка: docs/mini/tools/check-hero.mjs --- */
-.blk-top[class] .blk-top__hero{padding-block:clamp(12px,3.5svh,40px)}
-.blk-top[class] .blk-top__photo{max-width:min(var(--pw,400px),calc((100svh - 230px) * .75))}
-.blk-top[class] .blk-top__hero h1{font-size:min(var(--fs-h1),6.2svh)}
-.blk-top[class] .blk-top__sub{margin-top:var(--s-3)}
-.blk-top[class] .blk-top__actions{margin-top:clamp(12px,2.6svh,24px)}
-.blk-top[class] .blk-top__facts{margin-top:clamp(10px,2.4svh,24px)}
+/* --- правило «первый экран ≤ 100svh» (шапка + TOP). Проверка: docs/mini/tools/check-site.js --- */
+.blk-top[class] .blk-top__bar{padding-block:clamp(6px,1.4svh,14px)}
+.blk-top[class] .blk-top__hero{padding-block:clamp(8px,2.2svh,32px)}
+.blk-top[class] .blk-top__photo{max-width:min(var(--pw,380px),calc((100svh - 240px) * .75))}
+.blk-top[class] .blk-top__hero h1{font-size:min(var(--fs-h1),5.2svh)}
+.blk-top[class] .blk-top__sub{margin-top:clamp(8px,1.6svh,16px)}
+.blk-top[class] .blk-top__actions{margin-top:clamp(10px,2svh,22px)}
+.blk-top[class] .blk-top__facts{margin-top:clamp(8px,1.6svh,18px)}
+.blk-top[class] .blk-top__plt{margin-top:clamp(4px,1svh,12px)}
 @media (max-width:767px){
-  .blk-top[class] .blk-top__hero{padding-block:clamp(10px,2.4svh,24px)}
-  .blk-top[class] .blk-top__hero h1{font-size:min(var(--fs-h1),4.2svh)}
-  .blk-top[class] .blk-top__photo{max-width:min(var(--pw,160px),calc(15svh * .75))}
-  .blk-top[class] .blk-top__facts li:nth-child(n+3),.blk-top[class] .blk-top__plt{display:none}
+  .blk-top[class] .blk-top__bar{padding-block:8px}
+  .blk-top[class] .blk-top__hero{padding-block:clamp(8px,1.8svh,20px)}
+  .blk-top[class] .blk-top__hero h1{font-size:min(var(--fs-h1),4svh)}
+  .blk-top[class] .blk-top__photo{max-width:min(var(--pw,120px),calc(11svh * .75))}
+  .blk-top[class] .blk-top__facts,.blk-top[class] .blk-top__plt{display:none}
   .blk-top[class] .blk-top__actions .btn:nth-child(n+2){display:none}
 }
 </style>

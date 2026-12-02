@@ -1,12 +1,15 @@
-# concepts
+# concepts-mini
 
-Конструктор блоков и демо-сайтов Mini («Онлайн-визитка» для психологов).
+Конструктор мини-лендингов Mini («Онлайн-визитка» для психологов, 19 900 ₽): каталог блоков, HTML-каркасы, демо-сайты, система промптов для ИИ-агентов (Antigravity, ChatGPT Work/Codex, Claude) и автопроверки.
 
-- Каталог блоков: [`docs/mini/block-catalog.md`](docs/mini/block-catalog.md)
-- Референсы вариантов: [`docs/mini/refs-README.md`](docs/mini/refs-README.md), вход `docs/mini/refs-index.html`
-- Демо-сайты: [`docs/mini/demos/README.md`](docs/mini/demos/README.md) (`calm`, `expert`, `warm`)
-- Промпты для новых чатов: [`docs/mini/prompts/README.md`](docs/mini/prompts/README.md)
-- Проверки: [`docs/mini/tools/`](docs/mini/tools) (первый экран, типографика)
-- Для ИИ-агентов любого поставщика: [`AGENTS.md`](AGENTS.md)
+## Структура
+- Правила для всех ИИ-агентов: [`AGENTS.md`](AGENTS.md) и [`docs/mini/prompts/_rules.md`](docs/mini/prompts/_rules.md)
+- Каталог блоков и правил сочетаемости: [`docs/mini/block-catalog.md`](docs/mini/block-catalog.md)
+- Каркасы вариантов (31 файл): [`docs/mini/refs-README.md`](docs/mini/refs-README.md), витрина [`docs/mini/refs-index.html`](docs/mini/refs-index.html)
+- Демо-сайты (`calm`, `expert`, `warm`): [`docs/mini/demos/README.md`](docs/mini/demos/README.md)
+- Промпты и сценарий Чата-Менеджера: [`docs/mini/prompts/README.md`](docs/mini/prompts/README.md)
+- Шпаргалка коротких триггеров для онлайн-офиса: [`docs/mini/prompts/online-office-prompts.md`](docs/mini/prompts/online-office-prompts.md)
+- Эталонный тест и сравнение моделей: [`docs/mini/experiments/README.md`](docs/mini/experiments/README.md)
+- Автопроверки: [`docs/mini/tools/`](docs/mini/tools) (`check-site.js`, `check-hero.js`, `check-type.js`)
 
-HTML-файлы открываются локально, без сборки и без внешних ресурсов.
+Все HTML-файлы открываются локально, без сборки и без внешних ресурсов.

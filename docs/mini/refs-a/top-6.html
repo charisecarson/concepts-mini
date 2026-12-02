@@ -103,7 +103,7 @@ body:has(.state:target) .ref-nav,body:has(.state:target) .ref-label{display:none
   .blk-top--v6 .blk-top__menu li a:not(.btn){padding:0 var(--s-2)}
 }
 
-/* --- правило «первый экран ≤ 100svh» (шапка + TOP). Проверка: docs/mini/tools/check-hero.mjs --- */
+/* --- правило «первый экран ≤ 100svh» (шапка + TOP). Проверка: docs/mini/tools/check-site.js --- */
 .blk-top[class] .blk-top__hero{padding-block:clamp(12px,3.5svh,40px)}
 .blk-top[class] .blk-top__photo{max-width:min(var(--pw,400px),calc((100svh - 230px) * .75))}
 .blk-top[class] .blk-top__hero h1{font-size:min(var(--fs-h1),6.2svh)}
@@ -120,7 +120,7 @@ body:has(.state:target) .ref-nav,body:has(.state:target) .ref-label{display:none
 </style>
 </head>
 <body>
-<nav class="ref-nav" aria-label="Состояния референса"><strong>Меню сбоку слева <span style="font-weight:400;color:var(--c-muted)">(TOP-6)</span></strong><a href="#typ">Типичное</a><a href="#min">Минимум</a><a href="#max">Максимум по лимитам</a><span>Фото-режим: нет · вне каталога, черновик</span></nav>
+<nav class="ref-nav" aria-label="Состояния референса"><strong>Меню сбоку слева <span style="font-weight:400;color:var(--c-muted)">(TOP-6)</span></strong><a href="#typ">Типичное</a><a href="#min">Минимум</a><a href="#max">Максимум по лимитам</a><span>Фото-режим: нет · в каталоге (v0.3)</span></nav>
 <main class="ref-states">
 <article class="state" id="typ"><p class="ref-label"><strong>Меню сбоку слева</strong> (TOP-6) · Типичное · 4 якоря, 2 факта, одна кнопка</p><header class="blk-top blk-top--v6"><div class="wrap"><div class="blk-top__layout"><div class="blk-top__bar"><div class="blk-top__brand"><span class="blk-top__name" data-field="top_name">Анна Громова</span></div><details class="blk-top__menu"><summary>Меню</summary><ul><li data-repeat="menu_item"><a data-field="menu_item" href="#">С чем я работаю</a></li><li data-repeat="menu_item"><a data-field="menu_item" href="#">Подход</a></li><li data-repeat="menu_item"><a data-field="menu_item" href="#">Обо мне</a></li><li data-repeat="menu_item"><a data-field="menu_item" href="#">Контакты</a></li><li><a class="btn btn--primary" href="#" data-field="header_cta">Написать мне</a></li></ul></details></div>
 <div class="blk-top__hero"><h1 data-field="hero_title">Психолог для взрослых: консультации в Казани и онлайн</h1>

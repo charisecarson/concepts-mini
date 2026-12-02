@@ -47,9 +47,17 @@ header.top .wrap{display:flex;justify-content:space-between;align-items:center;m
 nav.menu{display:flex;gap:6px;font-size:var(--t1)}
 nav.menu a{text-decoration:none;padding:12px 16px;border-radius:999px;transition:background .2s}
 nav.menu a:hover{background:#3a213014}
-@media(max-width:900px){nav.menu{display:none}}
+.head-act{display:flex;align-items:center;gap:10px}
+.mob-menu{display:none;position:relative}
+.mob-menu summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border:1.5px solid var(--plum);border-radius:999px;font:500 var(--t1)/1 var(--sans);color:var(--plum);background:var(--cream)}
+.mob-menu summary::-webkit-details-marker{display:none}
+.mob-menu .mob-nav{position:absolute;right:0;top:calc(100% + 10px);min-width:220px;background:var(--cream);border:1.5px solid var(--plum);border-radius:20px;padding:8px 18px;display:flex;flex-direction:column;z-index:40;box-shadow:0 10px 28px #3a21301f}
+.mob-menu .mob-nav a{display:flex;align-items:center;min-height:44px;text-decoration:none;font:500 var(--t1)/1.2 var(--sans);color:var(--plum);border-bottom:1px solid var(--line)}
+.mob-menu .mob-nav a:last-child{border-bottom:0}
+@media(max-width:900px){nav.menu{display:none}.mob-menu{display:block}}
+@media(max-width:480px){.btn--s{padding:0 14px}}
 
-/* hero: TOP-3-like, no photo block needed */
+/* hero: TOP-3-like */
 .hero{background:var(--peach);position:relative;overflow:hidden;padding-top:clamp(120px,14vw,190px);padding-bottom:clamp(64px,8vw,120px)}
 .hero .wrap{position:relative;z-index:2}
 .hero h1{font-size:var(--t6);line-height:.9;letter-spacing:-.03em;margin:26px 0 clamp(28px,4vw,48px);max-width:9.5em}
@@ -60,12 +68,11 @@ nav.menu a:hover{background:#3a213014}
 .b1{width:clamp(280px,38vw,560px);aspect-ratio:1;right:max(-60px,calc((100vw - var(--max))/2 - 20px));top:clamp(90px,10vw,150px);background:var(--sage);display:grid;place-items:center;overflow:hidden}
 .b1 svg{position:absolute;inset:0;width:100%;height:100%}
 .b1 span{position:relative;align-self:end;padding-bottom:9%;font:italic 500 var(--t5)/1 var(--disp);color:var(--cream)}
-.b2{width:clamp(70px,9vw,130px);aspect-ratio:1;right:clamp(10px,38vw,520px);bottom:clamp(30px,6vw,90px);background:var(--butter)}
 .sticker{position:absolute;z-index:3;right:clamp(16px,6vw,100px);bottom:clamp(40px,7vw,100px);width:clamp(120px,13vw,170px);aspect-ratio:1;border-radius:50%;background:var(--butter);display:grid;place-items:center;text-align:center;font:500 var(--t1)/1.2 var(--sans);transform:rotate(-8deg);padding:16px}
 .sticker b{display:block;font:italic 500 var(--t3)/1 var(--disp)}
 .plt{margin-top:28px;font-size:var(--t1);display:flex;gap:6px 16px;flex-wrap:wrap}
 .plt a{display:inline-block;padding:11px 0;text-underline-offset:4px}
-@media(max-width:860px){.b1{opacity:.5;top:110px}.b2{display:none}.sticker{position:static;transform:rotate(-4deg);margin-top:30px}.hero h1{max-width:none}}
+@media(max-width:860px){.b1{opacity:.5;top:110px}.sticker{position:static;transform:rotate(-4deg);margin-top:30px}.hero h1{max-width:none}}
 
 /* help: HELP-4 */
 .help .wrap{max-width:1100px}
@@ -90,7 +97,7 @@ nav.menu a:hover{background:#3a213014}
 .app li span{font-size:var(--t1);color:var(--plum2)}
 @media(max-width:860px){.app .wrap{grid-template-columns:1fr}}
 
-/* about: ABT-4 */
+/* about: ABT-1 */
 .about .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(36px,7vw,110px)}
 .photo{aspect-ratio:4/5;border-radius:999px 999px 24px 24px;position:relative;overflow:hidden;background:linear-gradient(160deg,var(--peach),#e6a98c 60%,var(--coral));margin:0}
 .photo svg{position:absolute;inset:0;width:100%;height:100%}
@@ -152,20 +159,13 @@ nav.menu a:hover{background:#3a213014}
 .card .meta{margin:20px 0 0;font-size:var(--t1);color:var(--plum2)}
 @media(max-width:700px){.card{grid-template-columns:1fr;text-align:left}.ph{width:110px}}
 
-footer{padding-block:44px 120px;font-size:var(--t1);color:var(--plum2)}
+footer{padding-block:44px 56px;font-size:var(--t1);color:var(--plum2)}
 footer .wrap{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:26px 48px}
 footer b{display:block;color:var(--plum);font-weight:500;margin-bottom:6px}
 footer p{margin:0 0 6px}
 footer .demo{grid-column:1/-1;padding-top:22px;border-top:1px solid var(--line)}
 @media(max-width:760px){footer .wrap{grid-template-columns:1fr}}
 
-.cookie{position:fixed;left:16px;right:16px;bottom:16px;max-width:560px;margin:0 auto;z-index:60;background:var(--plum);color:var(--cream);padding:16px 20px;border-radius:24px;display:flex;gap:14px;align-items:center;flex-wrap:wrap;font-size:var(--t1)}
-.cookie p{margin:0;flex:1 1 260px}
-.cookie a{color:var(--butter)}
-.cookie .b{display:flex;gap:8px}
-.cookie .b a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid #fbf3ea66;border-radius:999px;color:var(--cream);text-decoration:none;font-weight:500}
-.cookie .b a:first-child{background:var(--cream);color:var(--plum)}
-#cookie-off:target~.cookie{display:none}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 
 /* первый экран ≤ 100svh */
@@ -187,12 +187,17 @@ footer .demo{grid-column:1/-1;padding-top:22px;border-top:1px solid var(--line)}
 </style>
 </head>
 <body>
-<span id="cookie-off"></span>
 <header class="top">
   <div class="wrap">
     <a class="brand" href="#top" data-field="site_name">Дарья <i>Светлова</i></a>
     <nav class="menu" aria-label="Разделы"><a href="#help">Узнаёшь себя?</a><a href="#about">Обо мне</a><a href="#how">Как проходит</a><a href="#price">Цены</a></nav>
-    <a class="btn btn--p btn--s" href="#contact" data-field="header_cta">Написать</a>
+    <div class="head-act">
+      <a class="btn btn--p btn--s" href="#contact" data-field="header_cta">Написать</a>
+      <details class="mob-menu">
+        <summary>Меню</summary>
+        <div class="mob-nav" aria-label="Разделы"><a href="#help">Узнаёшь себя?</a><a href="#approach">Подход</a><a href="#about">Обо мне</a><a href="#how">Как проходит</a><a href="#price">Цены</a><a href="#contact">Контакты</a></div>
+      </details>
+    </div>
   </div>
 </header>
 
@@ -202,7 +207,6 @@ footer .demo{grid-column:1/-1;padding-top:22px;border-top:1px solid var(--line)}
     <!-- <img src="" alt=""> фото клиента, круг -->
     <svg viewBox="0 0 400 400" aria-hidden="true"><g fill="none" stroke="#fbf3ea" stroke-opacity=".4" stroke-dasharray="2 8" stroke-width="2"><circle cx="200" cy="200" r="150"/><circle cx="200" cy="200" r="110"/><circle cx="200" cy="200" r="70"/></g></svg>
   </div>
-  <div class="blob b2" aria-hidden="true"></div>
   <div class="wrap">
     <span class="kick" data-field="hero_eyebrow">Психолог онлайн · консультации для взрослых</span>
     <h1 data-field="hero_title">Здесь можно <em>выдохнуть</em> и разобраться, что с тобой происходит</h1>
@@ -237,7 +241,7 @@ footer .demo{grid-column:1/-1;padding-top:22px;border-top:1px solid var(--line)}
       <p class="big" data-field="approach_lead">Я работаю в гуманистическом подходе: для меня важно, что чувствуешь ты, а не то, что «положено» чувствовать.</p>
       <p data-field="approach_text">На встречах мы разбираем твои ситуации, замечаем, где ты себя не слышишь, и пробуем новые способы быть с собой и другими. Иногда это разговор, иногда пауза, иногда смех.</p>
       <ul data-repeat="principles">
-        <li><b data-field="principle_title">Ты решаешь, о чём говорить</b><span data-field="principle_text">Я не торопляю и не оцениваю.</span></li>
+        <li><b data-field="principle_title">Ты решаешь, о чём говорить</b><span data-field="principle_text">Я не тороплю и не оцениваю.</span></li>
         <li><b>Опора на твои чувства</b><span>Они подсказывают, что для тебя важно.</span></li>
         <li><b>Честно и бережно</b><span>Говорю прямо, но не давлю.</span></li>
       </ul>
@@ -308,7 +312,7 @@ footer .demo{grid-column:1/-1;padding-top:22px;border-top:1px solid var(--line)}
 <section class="sec cta" id="contact">
   <div class="wrap">
     <div class="card">
-      <div class="ph" role="img" aria-label="Место для фото">ДС</div>
+      <div class="ph" aria-hidden="true">ДС</div>
       <div>
         <span class="kick">Контакты</span>
         <h2 data-field="cta_title">Напиши мне, <em>не откладывай</em></h2>
@@ -325,12 +329,11 @@ footer .demo{grid-column:1/-1;padding-top:22px;border-top:1px solid var(--line)}
 <footer>
   <div class="wrap">
     <div><b data-field="owner">Самозанятая Светлова Дарья Андреевна</b><p>ИНН 000000000000</p></div>
-    <div><b>Документы</b><p><a href="#">Политика обработки данных</a></p><p><a href="#">Cookie</a></p></div>
+    <div><b>Документы</b><p><a href="#">Политика обработки данных</a></p></div>
     <div><b>Важно</b><p data-field="disclaimer">Консультации не являются медицинской услугой и не заменяют экстренную помощь. В остром кризисе звони 112.</p></div>
-    <p class="demo">Демо-страница сайта-визитки Mini. Персонаж, тексты, реквизиты и организации вымышлены. Сайт сделан в <a href="#">Mini</a>.</p>
+    <p class="demo">Демо-страница сайта-визитки Mini. Персонаж, тексты, реквизиты и организации вымышлены. Сайт сделан <a href="https://psy.greendiz.ru" rel="noopener">Greendiz</a>.</p>
   </div>
 </footer>
-
-<aside class="cookie" aria-label="Cookie"><p>Сайт использует cookie для аналитики. Подробнее в <a href="#">политике</a>.</p><div class="b"><a href="#cookie-off">Принять</a><a href="#cookie-off">Отклонить</a></div></aside>
+<script>document.querySelectorAll('.mob-menu a').forEach(a=>a.addEventListener('click',()=>a.closest('details').removeAttribute('open')));</script>
 </body>
 </html>

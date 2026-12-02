@@ -1,10 +1,13 @@
 {
   "name": "mini-tools",
   "private": true,
-  "description": "Проверки первого экрана и типографики для референсов и демо Mini",
+  "description": "Автопроверки Mini: первый экран, типографика, скролл, мобильное меню, подвал, слова, ресурсы",
   "scripts": {
+    "check": "node check-site.js",
     "check:hero": "node check-hero.js",
     "check:type": "node check-type.js"
   },
-  "dependencies": { "playwright": "*" }
+  "dependencies": {
+    "playwright": "^1.50.0"
+  }
 }

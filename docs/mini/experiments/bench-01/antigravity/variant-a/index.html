@@ -1,0 +1,1416 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Елена Соколова — психолог-консультант, ACT-подход (Екатеринбург и онлайн)</title>
+<meta name="description" content="Индивидуальные консультации для взрослых в ACT-подходе при тревоге, перфекционизме и выгорании. Очно в центре Екатеринбурга и онлайн по всему миру.">
+<style>
+@font-face{font-family:"Spectral";font-weight:400;font-style:normal;font-display:swap;src:url(../../../../demos/assets/fonts/spectral-cyrillic-400-normal.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Spectral";font-weight:400;font-style:normal;font-display:swap;src:url(../../../../demos/assets/fonts/spectral-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Spectral";font-weight:400;font-style:italic;font-display:swap;src:url(../../../../demos/assets/fonts/spectral-cyrillic-400-italic.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Spectral";font-weight:400;font-style:italic;font-display:swap;src:url(../../../../demos/assets/fonts/spectral-latin-400-italic.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Spectral";font-weight:500;font-style:normal;font-display:swap;src:url(../../../../demos/assets/fonts/spectral-cyrillic-500-normal.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Spectral";font-weight:500;font-style:normal;font-display:swap;src:url(../../../../demos/assets/fonts/spectral-latin-500-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Onest";font-weight:400;font-style:normal;font-display:swap;src:url(../../../../demos/assets/fonts/onest-cyrillic-400-normal.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Onest";font-weight:400;font-style:normal;font-display:swap;src:url(../../../../demos/assets/fonts/onest-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Onest";font-weight:500;font-style:normal;font-display:swap;src:url(../../../../demos/assets/fonts/onest-cyrillic-500-normal.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Onest";font-weight:500;font-style:normal;font-display:swap;src:url(../../../../demos/assets/fonts/onest-latin-500-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+
+:root{
+  /* Типографика: ровно 6 ролей, минимум 14 px */
+  --t1:14px;
+  --t2:17px;
+  --t3:clamp(20px,1.75vw,23px);
+  --t4:clamp(26px,2.5vw,34px);
+  --t5:clamp(32px,3.8vw,48px);
+  --t6:clamp(36px,min(4.7vw,7svh),64px);
+
+  /* Палитра: тёплый редакционный / журнальный */
+  --bg:#f4f1ea;
+  --bg-2:#ebe6dc;
+  --ink:#1f2421;
+  --ink-2:#555c57;
+  --rule:#1f242126;
+  --rule-strong:#1f2421cc;
+  --accent:#9c4f35;
+  --accent-d:#7e3d27;
+  --dark:#232b26;
+  --dark-2:#2c3630;
+  --dark-ink:#f4f1ea;
+  --dark-muted:#c4cbc6;
+  --dark-accent:#e0967b;
+  --dark-rule:#f4f1ea29;
+
+  /* Шрифты и сетка */
+  --serif:"Spectral",Georgia,"Times New Roman",serif;
+  --sans:"Onest",system-ui,-apple-system,sans-serif;
+  --max:1200px;
+  --gut:clamp(20px,4.5vw,64px);
+  --r:4px;
+}
+
+@media(max-width:900px){
+  :root{
+    --t6:clamp(30px,min(7.8vw,5.4svh),40px);
+  }
+}
+@media(max-width:600px){
+  :root{
+    --t2:16px;
+  }
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font:400 var(--t2)/1.6 var(--sans);
+  -webkit-font-smoothing:antialiased;
+  overflow-wrap:break-word;
+}
+body::before{
+  content:"";
+  position:fixed;
+  inset:0;
+  pointer-events:none;
+  z-index:50;
+  opacity:.045;
+  mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+
+h1,h2,h3,p,ul,ol,dl,dd,figure,blockquote{margin:0}
+ul,ol{padding:0;list-style:none}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
+
+.wrap{max-width:var(--max);margin:0 auto;padding-inline:var(--gut)}
+.section{padding-block:clamp(68px,8.5vw,124px)}
+.eyebrow{
+  display:block;
+  font:500 var(--t1)/1.2 var(--sans);
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  color:var(--accent);
+}
+h1,h2,h3{
+  font-family:var(--serif);
+  font-weight:400;
+  letter-spacing:-.015em;
+  text-wrap:balance;
+}
+h2{font-size:var(--t5);line-height:1.1}
+h3{font-size:var(--t3);line-height:1.22}
+em{font-style:italic;color:var(--accent)}
+
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:.55em;
+  min-height:48px;
+  padding:0 24px;
+  border-radius:var(--r);
+  border:1px solid var(--accent);
+  font:500 var(--t2)/1 var(--sans);
+  text-decoration:none;
+  white-space:nowrap;
+  transition:background .22s,color .22s,border-color .22s;
+}
+.btn--p{background:var(--accent);color:var(--bg)}
+.btn--p:hover{background:var(--accent-d);border-color:var(--accent-d)}
+.btn--g{background:transparent;color:var(--ink);border-color:var(--rule-strong)}
+.btn--g:hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn--s{min-height:44px;padding:0 18px;font-size:var(--t1)}
+
+.todo-mark{
+  display:inline-block;
+  padding:2px 7px;
+  margin-block:2px;
+  border:1px dashed var(--accent);
+  border-radius:3px;
+  color:var(--accent);
+  font-size:var(--t1);
+  line-height:1.35;
+  font-weight:500;
+}
+.todo-mark--dark{
+  border-color:var(--dark-accent);
+  color:var(--dark-accent);
+}
+
+/* ===== HEADER ===== */
+header.top{
+  position:relative;
+  z-index:20;
+  border-bottom:1px solid var(--rule);
+}
+header.top .wrap{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+  padding-block:clamp(10px,1.8svh,18px);
+}
+.brand{
+  display:flex;
+  flex-direction:column;
+  text-decoration:none;
+  min-width:0;
+}
+.brand-name{
+  font:500 var(--t3)/1.1 var(--serif);
+  letter-spacing:-.01em;
+}
+.brand-role{
+  font:400 var(--t1)/1.3 var(--sans);
+  color:var(--ink-2);
+}
+nav.menu{
+  display:flex;
+  align-items:center;
+  gap:28px;
+}
+nav.menu a{
+  display:inline-flex;
+  align-items:center;
+  min-height:44px;
+  font:400 var(--t1)/1 var(--sans);
+  color:var(--ink-2);
+  text-decoration:none;
+  background:linear-gradient(currentColor,currentColor) 0 82%/0 1px no-repeat;
+  transition:background-size .25s,color .2s;
+}
+nav.menu a:hover{color:var(--ink);background-size:100% 1px}
+.head-act{display:flex;align-items:center;gap:10px;flex-shrink:0}
+
+.mob-menu{display:none;position:relative}
+.mob-menu summary{
+  list-style:none;
+  cursor:pointer;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-height:44px;
+  padding:0 16px;
+  border:1px solid var(--rule-strong);
+  border-radius:var(--r);
+  font:500 var(--t1)/1 var(--sans);
+  color:var(--ink);
+}
+.mob-menu summary::-webkit-details-marker{display:none}
+.mob-menu .mob-nav{
+  position:absolute;
+  right:0;
+  top:calc(100% + 8px);
+  min-width:220px;
+  background:var(--bg);
+  border:1px solid var(--rule-strong);
+  border-radius:var(--r);
+  padding:6px 16px;
+  display:flex;
+  flex-direction:column;
+  z-index:40;
+  box-shadow:0 12px 30px #1f24211f;
+}
+.mob-menu .mob-nav a{
+  display:flex;
+  align-items:center;
+  min-height:44px;
+  text-decoration:none;
+  font:500 var(--t1)/1.2 var(--sans);
+  color:var(--ink);
+  border-bottom:1px solid var(--rule);
+}
+.mob-menu .mob-nav a:last-child{border-bottom:0}
+
+@media(max-width:900px){
+  nav.menu{display:none}
+  .mob-menu{display:block}
+}
+@media(max-width:480px){
+  .head-act .btn--s{display:none}
+}
+
+/* ===== TOP-5: HERO ===== */
+.hero{
+  min-height:calc(100svh - 84px);
+  padding-block:clamp(20px,3.8svh,48px) clamp(24px,4svh,56px);
+}
+.hero .eyebrow{margin-bottom:clamp(10px,1.8svh,18px)}
+.hero h1{
+  font-size:var(--t6);
+  line-height:1.05;
+  letter-spacing:-.025em;
+  max-width:19em;
+}
+.hero-row{
+  display:grid;
+  grid-template-columns:minmax(0,1.35fr) minmax(0,1fr) minmax(150px,225px);
+  gap:clamp(20px,3.4vw,48px);
+  margin-top:clamp(16px,2.8svh,34px);
+  padding-top:clamp(16px,2.8svh,30px);
+  border-top:2px solid var(--ink);
+  align-items:start;
+}
+.hero-lead{
+  font-size:var(--t2);
+  color:var(--ink-2);
+  max-width:34em;
+}
+.hero-actions{
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px 12px;
+  margin-top:clamp(16px,2.6svh,28px);
+}
+.hero-plt{
+  margin-top:clamp(12px,1.8svh,20px);
+  font-size:var(--t1);
+  color:var(--ink-2);
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:4px 12px;
+}
+.hero-plt a{
+  display:inline-flex;
+  align-items:center;
+  min-height:44px;
+  color:var(--ink);
+  text-underline-offset:4px;
+}
+.hero-plt a:hover{color:var(--accent)}
+
+.hero-facts{
+  display:flex;
+  flex-direction:column;
+}
+.hero-facts li{
+  padding-block:clamp(7px,1.15svh,12px);
+  border-bottom:1px solid var(--rule);
+  font-size:var(--t1);
+  line-height:1.4;
+}
+.hero-facts li:first-child{padding-top:0}
+.hero-facts span{
+  display:block;
+  color:var(--ink-2);
+  font-size:var(--t1);
+}
+.hero-facts strong{
+  display:block;
+  font-weight:500;
+  color:var(--ink);
+  font-size:var(--t1);
+}
+
+.hero-photo{
+  width:100%;
+  max-width:min(225px,calc((100svh - 320px) * .75));
+  justify-self:end;
+}
+.photo-frame{
+  position:relative;
+  aspect-ratio:3/4;
+  border-radius:var(--r);
+  overflow:hidden;
+  background:linear-gradient(165deg,#ded6c7 0%,#c7beae 55%,#a8a193 100%);
+  border:1px solid var(--rule);
+}
+.photo-frame svg{width:100%;height:100%}
+.hero-photo figcaption{
+  display:flex;
+  justify-content:space-between;
+  margin-top:8px;
+  font-size:var(--t1);
+  color:var(--ink-2);
+}
+
+@media(max-width:900px){
+  .hero{padding-block:clamp(14px,2.4svh,24px) clamp(18px,3svh,28px)}
+  .hero-row{
+    grid-template-columns:1fr;
+    gap:16px;
+    margin-top:clamp(14px,2.2svh,22px);
+    padding-top:clamp(14px,2.2svh,20px);
+  }
+  .hero-lead{line-height:1.5}
+  .hero-actions{margin-top:clamp(14px,2.2svh,20px)}
+  .hero-actions .btn--g{display:none}
+  .hero-actions .btn--p{width:100%}
+  .hero-plt{display:none}
+  .hero-facts{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:8px 16px;
+    padding-top:12px;
+    border-top:1px solid var(--rule);
+  }
+  .hero-facts li{padding:0;border:0}
+  .hero-facts li:nth-child(n+3){display:none}
+  .hero-photo{display:none}
+}
+
+/* ===== HELP-6: С ЧЕМ ПОМОГАЮ ===== */
+.help{
+  background:var(--bg-2);
+  border-top:1px solid var(--rule);
+}
+.help-head{
+  display:grid;
+  grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);
+  gap:clamp(20px,4vw,56px);
+  align-items:end;
+  margin-bottom:clamp(36px,5vw,60px);
+}
+.help-head h2{margin-top:12px}
+.help-intro{color:var(--ink-2);max-width:34em}
+
+.help-layout{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:clamp(28px,3.6vw,44px) clamp(24px,3.2vw,44px);
+  align-items:start;
+}
+.help-grid{display:contents}
+.help-item{
+  padding-top:20px;
+  border-top:1px solid var(--rule-strong);
+}
+.help-num{
+  display:block;
+  font:italic 400 var(--t1)/1 var(--serif);
+  color:var(--accent);
+  margin-bottom:10px;
+}
+.help-item h3{margin-bottom:10px}
+.help-item p{color:var(--ink-2);font-size:var(--t2)}
+
+.help-item:first-child{
+  grid-column:span 2;
+  border-top:3px solid var(--accent);
+  padding-top:24px;
+}
+.help-item:first-child h3{
+  font-size:var(--t4);
+  line-height:1.15;
+  margin-bottom:14px;
+}
+.help-item:first-child p{max-width:36em}
+
+.help-note{
+  grid-column:span 2;
+  padding:22px 26px;
+  background:var(--bg);
+  border-left:3px solid var(--accent);
+  border-radius:0 var(--r) var(--r) 0;
+  align-self:stretch;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+}
+.help-note strong{
+  display:block;
+  font:500 var(--t1)/1.3 var(--sans);
+  letter-spacing:.1em;
+  text-transform:uppercase;
+  color:var(--accent);
+  margin-bottom:8px;
+}
+.help-note p{font-size:var(--t1);color:var(--ink-2);max-width:52em}
+
+@media(max-width:960px){
+  .help-head{grid-template-columns:1fr;gap:14px}
+  .help-layout{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .help-item:first-child{grid-column:span 2}
+  .help-note{grid-column:span 1}
+}
+@media(max-width:640px){
+  .help-layout{grid-template-columns:1fr;gap:24px}
+  .help-item:first-child,.help-note{grid-column:auto}
+  .help-item:first-child h3{font-size:var(--t3)}
+}
+
+/* ===== APP-4: ПОДХОД (ТЁМНЫЙ ОЛИВКОВЫЙ КОНТРАСТ) ===== */
+.approach{
+  background:var(--dark);
+  color:var(--dark-ink);
+}
+.approach .eyebrow{color:var(--dark-accent)}
+.approach em{color:var(--dark-accent)}
+.approach :focus-visible{outline-color:var(--dark-accent)}
+
+.app-head{
+  display:grid;
+  grid-template-columns:minmax(0,.95fr) minmax(0,1.35fr);
+  gap:clamp(28px,5vw,76px);
+  align-items:start;
+}
+.app-head h2{margin-top:12px}
+.app-method{
+  margin-top:14px;
+  font:italic 400 var(--t3)/1.3 var(--serif);
+  color:var(--dark-muted);
+}
+.app-text{display:flex;flex-direction:column;gap:18px}
+.app-text p{color:var(--dark-muted);max-width:38em}
+.app-text p:first-child{color:var(--dark-ink);font-size:var(--t3);font-family:var(--serif);line-height:1.45}
+
+.app-principles{
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:clamp(20px,2.8vw,36px);
+  margin-top:clamp(44px,6vw,72px);
+}
+.app-principles li{
+  padding-top:20px;
+  border-top:2px solid var(--dark-accent);
+}
+.app-principles .p-idx{
+  display:block;
+  font:italic 400 var(--t1)/1 var(--serif);
+  color:var(--dark-accent);
+  margin-bottom:10px;
+}
+.app-principles h3{
+  color:var(--dark-ink);
+  margin-bottom:10px;
+}
+.app-principles p{
+  font-size:var(--t1);
+  line-height:1.55;
+  color:var(--dark-muted);
+}
+
+.app-insert{
+  margin-top:clamp(40px,5.5vw,64px);
+  padding:clamp(24px,3.2vw,36px);
+  background:var(--dark-2);
+  border-top:1px solid var(--dark-rule);
+  border-left:3px solid var(--dark-accent);
+  border-radius:0 var(--r) var(--r) 0;
+  display:grid;
+  grid-template-columns:minmax(0,.65fr) minmax(0,1.35fr);
+  gap:clamp(14px,3vw,44px);
+  align-items:baseline;
+}
+.app-insert strong{
+  font:500 var(--t1)/1.3 var(--sans);
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  color:var(--dark-accent);
+}
+.app-insert p{
+  font:400 var(--t3)/1.45 var(--serif);
+  color:var(--dark-ink);
+}
+
+@media(max-width:960px){
+  .app-head,.app-insert{grid-template-columns:1fr;gap:20px}
+  .app-principles{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:600px){
+  .app-principles{grid-template-columns:1fr;gap:24px}
+}
+
+/* ===== ABT-5: О ПСИХОЛОГЕ ===== */
+.about{background:var(--bg)}
+.about-top{
+  display:flex;
+  justify-content:space-between;
+  align-items:baseline;
+  flex-wrap:wrap;
+  gap:8px 24px;
+}
+.about-who{
+  font-size:var(--t1);
+  color:var(--ink-2);
+}
+.about-lead{
+  margin-top:clamp(18px,2.5vw,28px);
+  font:400 var(--t5)/1.16 var(--serif);
+  letter-spacing:-.015em;
+  max-width:24em;
+  text-wrap:pretty;
+}
+.about-cols{
+  display:grid;
+  grid-template-columns:minmax(0,1.05fr) minmax(0,.92fr) minmax(0,1.08fr);
+  gap:clamp(28px,4vw,52px);
+  margin-top:clamp(36px,5vw,60px);
+  padding-top:clamp(28px,3.8vw,40px);
+  border-top:2px solid var(--ink);
+  align-items:start;
+}
+.col-label{
+  display:block;
+  font:500 var(--t1)/1.2 var(--sans);
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  color:var(--accent);
+  margin-bottom:16px;
+}
+.about-quote{
+  padding-left:20px;
+  border-left:2px solid var(--accent);
+  font:italic 400 var(--t3)/1.45 var(--serif);
+  color:var(--ink);
+}
+.studio-photo{
+  margin-top:24px;
+  max-width:320px;
+}
+.studio-photo .photo-frame{
+  aspect-ratio:4/5;
+  background:linear-gradient(160deg,#e4ddd1 0%,#cfc6b7 58%,#9da499 100%);
+}
+.studio-photo figcaption{
+  display:flex;
+  justify-content:space-between;
+  margin-top:8px;
+  font-size:var(--t1);
+  color:var(--ink-2);
+}
+
+.about-facts{
+  display:flex;
+  flex-direction:column;
+}
+.about-facts li{
+  padding:12px 0;
+  border-bottom:1px solid var(--rule);
+  font-size:var(--t2);
+  color:var(--ink);
+}
+.about-facts li:first-child{padding-top:0}
+
+.about-sup{margin-top:28px}
+.chips{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+}
+.chips li{
+  padding:7px 13px;
+  background:var(--bg-2);
+  border:1px solid var(--rule);
+  border-radius:var(--r);
+  font-size:var(--t1);
+  line-height:1.35;
+  color:var(--ink);
+}
+.dipl-note{
+  margin-top:16px;
+  font-size:var(--t1);
+  color:var(--ink-2);
+}
+
+.edu-list{display:flex;flex-direction:column}
+.edu-row{
+  padding:12px 0;
+  border-bottom:1px solid var(--rule);
+}
+.edu-row:first-child{padding-top:0}
+.edu-row dt{
+  font:italic 400 var(--t1)/1.2 var(--serif);
+  color:var(--accent);
+  font-variant-numeric:tabular-nums;
+  margin-bottom:3px;
+}
+.edu-row dd{
+  font-size:var(--t1);
+  line-height:1.45;
+  color:var(--ink);
+}
+.edu-org{
+  display:block;
+  color:var(--ink-2);
+  font-size:var(--t1);
+  margin-top:2px;
+}
+.edu-more summary{
+  list-style:none;
+  cursor:pointer;
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  min-height:44px;
+  margin-top:8px;
+  font:500 var(--t1)/1 var(--sans);
+  color:var(--accent);
+}
+.edu-more summary::-webkit-details-marker{display:none}
+.edu-more summary::after{content:"+";font-size:var(--t2)}
+.edu-more[open] summary::after{content:"−"}
+.edu-more[open] .edu-row:first-child{padding-top:12px;border-top:1px solid var(--rule)}
+
+@media(max-width:960px){
+  .about-cols{grid-template-columns:1fr;gap:36px}
+  .studio-photo{max-width:280px}
+}
+
+/* ===== FP-5: ФОРМАТ И ЦЕНЫ ===== */
+.fp{
+  background:var(--bg-2);
+  border-top:1px solid var(--rule);
+}
+.fp h2{margin-top:12px;max-width:16em}
+.fp-cols{
+  display:grid;
+  grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);
+  gap:clamp(32px,5vw,72px);
+  margin-top:clamp(32px,4.5vw,52px);
+  align-items:start;
+}
+.fp-list li{
+  display:grid;
+  grid-template-columns:minmax(150px,210px) minmax(0,1fr);
+  gap:16px 28px;
+  padding:24px 0;
+  border-top:2px solid var(--ink);
+  align-items:baseline;
+}
+.fp-list li:last-child{border-bottom:1px solid var(--rule-strong)}
+.fp-price{
+  font:400 var(--t4)/1 var(--serif);
+  font-variant-numeric:tabular-nums;
+  color:var(--ink);
+  white-space:nowrap;
+}
+.fp-price--free{color:var(--accent)}
+.fp-desc h3{margin-bottom:6px}
+.fp-dur{
+  display:block;
+  font:500 var(--t1)/1.3 var(--sans);
+  color:var(--accent);
+  margin-bottom:6px;
+}
+.fp-desc p{
+  font-size:var(--t2);
+  color:var(--ink-2);
+}
+
+.fp-aside{
+  padding-left:clamp(20px,3vw,36px);
+  border-left:1px solid var(--rule-strong);
+}
+.fp-params{margin-bottom:28px}
+.fp-params div{
+  padding:11px 0;
+  border-bottom:1px solid var(--rule);
+}
+.fp-params div:first-child{padding-top:0}
+.fp-params dt{
+  font-size:var(--t1);
+  color:var(--ink-2);
+}
+.fp-params dd{
+  font-size:var(--t1);
+  font-weight:500;
+  color:var(--ink);
+  margin-top:2px;
+}
+.fp-cond{
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+}
+.fp-cond li{
+  position:relative;
+  padding-left:18px;
+  font-size:var(--t1);
+  line-height:1.5;
+  color:var(--ink-2);
+}
+.fp-cond li::before{
+  content:"—";
+  position:absolute;
+  left:0;
+  color:var(--accent);
+}
+.fp-updated{
+  margin-top:22px;
+  padding-top:14px;
+  border-top:1px solid var(--rule);
+  font-size:var(--t1);
+  color:var(--ink-2);
+}
+
+@media(max-width:960px){
+  .fp-cols{grid-template-columns:1fr;gap:36px}
+  .fp-aside{
+    padding-left:0;
+    border-left:0;
+    padding-top:28px;
+    border-top:1px solid var(--rule-strong);
+  }
+}
+@media(max-width:600px){
+  .fp-list li{grid-template-columns:1fr;gap:10px;padding:20px 0}
+}
+
+/* ===== CTA-4: КОНТАКТЫ КРУПНЫМИ СТРОКАМИ ===== */
+.cta{
+  background:var(--bg);
+  border-top:1px solid var(--rule);
+}
+.cta-head{max-width:44em}
+.cta-head h2{margin-top:12px}
+.cta-head p{margin-top:16px;color:var(--ink-2);max-width:38em}
+
+.cta-rows{
+  margin-top:clamp(32px,4.5vw,52px);
+  border-bottom:2px solid var(--ink);
+}
+.cta-rows a{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+  min-height:86px;
+  padding:16px 12px;
+  border-top:2px solid var(--ink);
+  text-decoration:none;
+  transition:background .22s,padding-inline .22s;
+}
+.cta-rows a:hover{
+  background:var(--bg-2);
+  padding-inline:20px;
+}
+.cta-ch-main{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:baseline;
+  gap:4px 20px;
+}
+.cta-ch-name{
+  font:400 var(--t4)/1.1 var(--serif);
+  color:var(--ink);
+}
+.cta-ch-note{
+  font-size:var(--t1);
+  color:var(--ink-2);
+}
+.cta-arrow{
+  font:400 var(--t4)/1 var(--serif);
+  color:var(--accent);
+  flex-shrink:0;
+  transition:transform .22s;
+}
+.cta-rows a:hover .cta-arrow{transform:translateX(6px)}
+
+.cta-meta{
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:20px 28px;
+  margin-top:clamp(28px,4vw,44px);
+}
+.cta-meta dt{
+  font-size:var(--t1);
+  color:var(--ink-2);
+  margin-bottom:4px;
+}
+.cta-meta dd{
+  font-size:var(--t1);
+  font-weight:500;
+  color:var(--ink);
+}
+.cta-plt-links{
+  display:flex;
+  flex-wrap:wrap;
+  gap:4px 14px;
+}
+.cta-plt-links a{
+  display:inline-flex;
+  align-items:center;
+  min-height:44px;
+  color:var(--accent);
+  text-underline-offset:4px;
+}
+.cta-plt-links a:hover{color:var(--accent-d)}
+
+@media(max-width:900px){
+  .cta-meta{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:600px){
+  .cta-rows a{min-height:72px;padding:14px 4px}
+  .cta-rows a:hover{padding-inline:8px}
+  .cta-ch-main{flex-direction:column;gap:4px}
+  .cta-meta{grid-template-columns:1fr;gap:16px}
+}
+
+/* ===== FTR-2: ПОДВАЛ (3 КОЛОНКИ) ===== */
+footer.ftr{
+  background:var(--bg-2);
+  border-top:1px solid var(--rule);
+  padding-block:clamp(40px,5vw,64px);
+  font-size:var(--t1);
+  color:var(--ink-2);
+}
+.ftr-grid{
+  display:grid;
+  grid-template-columns:1.1fr 1.1fr 1.2fr;
+  gap:28px 44px;
+}
+.ftr h3{
+  font:500 var(--t1)/1.3 var(--sans);
+  letter-spacing:.1em;
+  text-transform:uppercase;
+  color:var(--ink);
+  margin-bottom:10px;
+}
+.ftr p{margin-bottom:10px;line-height:1.55}
+.ftr p:last-child{margin-bottom:0}
+.ftr a{
+  color:var(--ink);
+  text-underline-offset:4px;
+}
+.ftr a:hover{color:var(--accent)}
+.ftr-made{margin-top:12px}
+
+@media(max-width:860px){
+  .ftr-grid{grid-template-columns:1fr;gap:24px}
+}
+
+/* ===== КЛИЕНТСКАЯ COOKIE-ПЛАШКА ===== */
+.cookie{
+  position:sticky;
+  bottom:0;
+  z-index:60;
+  background:var(--dark);
+  color:var(--dark-ink);
+  border-top:1px solid var(--dark-rule);
+  padding-block:14px;
+  font-size:var(--t1);
+}
+.cookie[hidden]{display:none}
+.cookie-in{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:16px 28px;
+}
+.cookie-text{
+  flex:1 1 auto;
+  color:var(--dark-muted);
+  line-height:1.5;
+}
+.cookie-btns{
+  display:flex;
+  flex-shrink:0;
+  gap:10px;
+}
+.cookie-btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-height:44px;
+  padding:0 18px;
+  border-radius:var(--r);
+  border:1px solid var(--dark-rule);
+  font:500 var(--t1)/1 var(--sans);
+  color:var(--dark-ink);
+  background:transparent;
+  transition:background .2s,border-color .2s;
+}
+.cookie-btn:hover{background:var(--dark-2);border-color:var(--dark-accent)}
+.cookie-btn--acc{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+.cookie-btn--acc:hover{background:var(--accent-d);border-color:var(--accent-d)}
+
+@media(max-width:760px){
+  .cookie-in{flex-direction:column;align-items:stretch;gap:12px}
+  .cookie-btns{display:grid;grid-template-columns:1fr 1fr}
+}
+
+@media(prefers-reduced-motion:reduce){
+  *{transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top">
+      <span class="brand-name" data-field="site_name">Елена Соколова</span>
+      <span class="brand-role" data-field="site_role">психолог-консультант</span>
+    </a>
+    <nav class="menu" aria-label="Разделы сайта">
+      <a href="#help">С&nbsp;чем помогаю</a>
+      <a href="#approach">Подход</a>
+      <a href="#about">Обо мне</a>
+      <a href="#price">Формат и&nbsp;цены</a>
+    </nav>
+    <div class="head-act">
+      <a class="btn btn--p btn--s" href="#contact" data-field="header_cta">Записаться</a>
+      <details class="mob-menu">
+        <summary>Меню</summary>
+        <div class="mob-nav" aria-label="Мобильная навигация">
+          <a href="#help">С&nbsp;чем помогаю</a>
+          <a href="#approach">Подход</a>
+          <a href="#about">Обо мне</a>
+          <a href="#price">Формат и&nbsp;цены</a>
+          <a href="#contact">Контакты</a>
+        </div>
+      </details>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- TOP-5: Крупный H1 на всю ширину, под линией 3 колонки -->
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow" data-field="hero_eyebrow">Психологическое консультирование · взрослые 25+</span>
+    <h1 data-field="hero_title">Помогаю <em>выйти из&nbsp;круга</em> тревоги, перфекционизма и&nbsp;выгорания</h1>
+
+    <div class="hero-row">
+      <div>
+        <p class="hero-lead" data-field="hero_lead">Индивидуальные консультации в&nbsp;доказательном ACT-подходе. Очно в&nbsp;центре Екатеринбурга и&nbsp;онлайн по&nbsp;всему миру — без спешки и&nbsp;оценок.</p>
+        <div class="hero-actions">
+          <a class="btn btn--p" href="https://t.me/sokolova_psy_demo" target="_blank" rel="noopener" data-field="hero_cta_main">Написать в&nbsp;Telegram</a>
+          <a class="btn btn--g" href="#price" data-field="hero_cta_second">Формат и&nbsp;цены</a>
+        </div>
+        <div class="hero-plt" data-repeat="hero_platforms">
+          <span>Профили:</span>
+          <a href="#" data-field="platform">b17.ru</a>
+          <a href="#" data-field="platform">Профи.ру</a>
+        </div>
+      </div>
+
+      <ul class="hero-facts" data-repeat="hero_facts">
+        <li data-field="fact"><span>Практика</span><strong>с&nbsp;2019&nbsp;года · 1&nbsp;400+ часов</strong></li>
+        <li data-field="fact"><span>Метод</span><strong>ACT (терапия принятия и&nbsp;ответственности)</strong></li>
+        <li data-field="fact"><span>Формат</span><strong>Екатеринбург и&nbsp;онлайн · 55&nbsp;мин</strong></li>
+        <li data-field="fact"><span>Знакомство</span><strong>видеозвонок 20&nbsp;мин — 0&nbsp;₽</strong></li>
+      </ul>
+
+      <figure class="hero-photo" data-alt-field="hero_photo_alt">
+        <!-- <img src="" alt="Елена Соколова, психолог-консультант"> сюда подставляется вертикальный портрет Елены, соотношение 3:4, спокойный естественный свет -->
+        <div class="photo-frame" role="img" aria-label="Место для портрета Елены Соколовой, формат 3:4">
+          <svg viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <defs>
+              <radialGradient id="gPortrait" cx="30%" cy="20%" r="85%">
+                <stop offset="0%" stop-color="#f4f1ea" stop-opacity=".9"/>
+                <stop offset="52%" stop-color="#d8d0c0" stop-opacity=".65"/>
+                <stop offset="100%" stop-color="#8b9187" stop-opacity=".55"/>
+              </radialGradient>
+            </defs>
+            <rect width="300" height="400" fill="url(#gPortrait)"/>
+            <g fill="none" stroke="#1f2421" stroke-opacity=".22" stroke-width="1">
+              <rect x="22" y="22" width="256" height="356"/>
+              <path d="M84 378 V208 A66 66 0 0 1 216 208 V378"/>
+              <circle cx="150" cy="144" r="32"/>
+            </g>
+            <line x1="22" y1="336" x2="278" y2="336" stroke="#9c4f35" stroke-opacity=".5" stroke-width="1"/>
+            <text x="150" y="254" text-anchor="middle" font-family="Spectral,Georgia,serif" font-style="italic" font-size="62" fill="#1f2421" fill-opacity=".82">ЕС</text>
+          </svg>
+        </div>
+        <figcaption><span>Елена Соколова</span><span>3:4</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- HELP-6: Первый запрос крупно на 2 колонки, остальные 5 сеткой без рамок -->
+<section class="section help" id="help">
+  <div class="wrap">
+    <div class="help-head">
+      <div>
+        <span class="eyebrow">С&nbsp;чем я&nbsp;помогаю</span>
+        <h2 data-field="help_title">Запросы, с&nbsp;которыми <em>чаще всего</em> приходят на&nbsp;встречи</h2>
+      </div>
+      <p class="help-intro" data-field="help_intro">Работаю со&nbsp;взрослыми от&nbsp;25&nbsp;лет — часто с&nbsp;руководителями, предпринимателями, специалистами творческих и&nbsp;IT-профессий.</p>
+    </div>
+
+    <div class="help-layout">
+      <ul class="help-grid" data-repeat="help_items">
+        <li class="help-item">
+          <span class="help-num" aria-hidden="true">01</span>
+          <h3 data-field="help_item_title">Постоянная фоновая тревога</h3>
+          <p data-field="help_item_text">Даже когда объективно всё в&nbsp;порядке, внутри остаётся напряжение и&nbsp;ожидание подвоха. Разбираемся, как устроен этот фон, и&nbsp;ищем способы жить не&nbsp;из&nbsp;постоянного контроля.</p>
+        </li>
+        <li class="help-item">
+          <span class="help-num" aria-hidden="true">02</span>
+          <h3 data-field="help_item_title">Синдром самозванца и&nbsp;перфекционизм</h3>
+          <p data-field="help_item_text">Тяжело признавать свои результаты, страшно ошибиться и&nbsp;не&nbsp;соответствовать высокой внутренней планке.</p>
+        </li>
+        <li class="help-item">
+          <span class="help-num" aria-hidden="true">03</span>
+          <h3 data-field="help_item_title">Выгорание и&nbsp;потеря вкуса к&nbsp;работе</h3>
+          <p data-field="help_item_text">Всё строится вокруг бесконечного «надо», а&nbsp;привычные дела и&nbsp;достижения больше не&nbsp;радуют.</p>
+        </li>
+        <li class="help-item">
+          <span class="help-num" aria-hidden="true">04</span>
+          <h3 data-field="help_item_title">Трудности с&nbsp;границами</h3>
+          <p data-field="help_item_text">Неловко отказывать, из-за чего постепенно накапливается тихая злость на&nbsp;близких и&nbsp;коллег.</p>
+        </li>
+        <li class="help-item">
+          <span class="help-num" aria-hidden="true">05</span>
+          <h3 data-field="help_item_title">Сложные решения на&nbsp;развилке</h3>
+          <p data-field="help_item_text">Смена карьеры, переезд или завершение отношений, которые уже изжили себя.</p>
+        </li>
+        <li class="help-item">
+          <span class="help-num" aria-hidden="true">06</span>
+          <h3 data-field="help_item_title">Чувство одиночества среди людей</h3>
+          <p data-field="help_item_text">Много общения, встреч и&nbsp;задач, но&nbsp;мало настоящего тепла и&nbsp;близости.</p>
+        </li>
+      </ul>
+
+      <aside class="help-note" data-field="help_note">
+        <strong>С&nbsp;чем не&nbsp;работаю</strong>
+        <p>Химические зависимости, острые психиатрические состояния и&nbsp;консультирование детей до&nbsp;18&nbsp;лет. При необходимости я&nbsp;бережно сориентирую вас и&nbsp;порекомендую коллег или врача-психиатра.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- APP-4: Слева заголовок и метод ACT, справа текст, ниже лента 4 принципов и врезка (тёмный оливковый блок) -->
+<section class="section approach" id="approach">
+  <div class="wrap">
+    <div class="app-head">
+      <div>
+        <span class="eyebrow">Подход в&nbsp;работе</span>
+        <h2 data-field="app_title">Терапия принятия и&nbsp;ответственности <em>(ACT)</em></h2>
+        <p class="app-method" data-field="app_method">Acceptance and Commitment Therapy</p>
+      </div>
+      <div class="app-text" data-repeat="app_paragraphs">
+        <p data-field="app_paragraph">ACT не&nbsp;требует «выключить» тревогу или заставить себя думать позитивно. Вместо бесконечной борьбы с&nbsp;неприятными мыслями мы&nbsp;учимся замечать их, снижать их&nbsp;власть над вами и&nbsp;возвращать энергию в&nbsp;то, что действительно важно в&nbsp;вашей жизни.</p>
+        <p data-field="app_paragraph">В&nbsp;моей практике нет эзотерики, «успешного успеха», менторского тона и&nbsp;обещаний изменить жизнь за&nbsp;три сессии. Мы&nbsp;опираемся на&nbsp;доказательный метод, уважение к&nbsp;вашему опыту и&nbsp;ясный темп.</p>
+      </div>
+    </div>
+
+    <ul class="app-principles" data-repeat="app_principles">
+      <li>
+        <span class="p-idx" aria-hidden="true">01</span>
+        <h3 data-field="app_principle_title">Без борьбы с&nbsp;собой</h3>
+        <p data-field="app_principle_text">Тревога и&nbsp;сомнения не&nbsp;делают вас «сломанными» — с&nbsp;ними можно научиться обращаться бережно.</p>
+      </li>
+      <li>
+        <span class="p-idx" aria-hidden="true">02</span>
+        <h3 data-field="app_principle_title">Опора на&nbsp;ваши ценности</h3>
+        <p data-field="app_principle_text">Решения ищем не&nbsp;из&nbsp;«как правильно», а&nbsp;из&nbsp;того, какой жизнью вы&nbsp;действительно хотите жить.</p>
+      </li>
+      <li>
+        <span class="p-idx" aria-hidden="true">03</span>
+        <h3 data-field="app_principle_title">Конкретные маленькие шаги</h3>
+        <p data-field="app_principle_text">Между встречами пробуем посильные действия в&nbsp;реальной жизни, без давления и&nbsp;гонки.</p>
+      </li>
+      <li>
+        <span class="p-idx" aria-hidden="true">04</span>
+        <h3 data-field="app_principle_title">Прозрачные договорённости</h3>
+        <p data-field="app_principle_text">Вместе обсуждаем цель, темп работы и&nbsp;регулярно сверяемся, помогает ли вам наш процесс.</p>
+      </li>
+    </ul>
+
+    <aside class="app-insert">
+      <strong>Что это значит для вас</strong>
+      <p data-field="app_insert">Вам не&nbsp;нужно заранее приносить идеально сформулированный запрос. Можно прийти с&nbsp;усталостью или ощущением тупика — на&nbsp;первых встречах мы&nbsp;вместе назовём главное и&nbsp;наметим спокойный маршрут.</p>
+    </aside>
+  </div>
+</section>
+
+<!-- ABT-5: Представление крупно + 3 колонки (личная история и фото 4:5, факты и супервизия, образование со свёрнутым details) -->
+<section class="section about" id="about">
+  <div class="wrap">
+    <div class="about-top">
+      <span class="eyebrow">О&nbsp;психологе</span>
+      <span class="about-who" data-field="about_role">Елена Соколова · психолог-консультант</span>
+    </div>
+
+    <p class="about-lead" data-field="about_intro">Я&nbsp;Елена Соколова, психолог-консультант. Помогаю взрослым выходить из&nbsp;круга тревоги, перфекционизма и&nbsp;выгорания — опираясь на&nbsp;<em>доказательный ACT-подход</em> и&nbsp;живой человеческий контакт.</p>
+
+    <div class="about-cols">
+      <div>
+        <span class="col-label">Личный опыт</span>
+        <blockquote class="about-quote" data-field="about_personal">
+          «В&nbsp;психологию я&nbsp;пришла после десяти лет в&nbsp;корпоративном управлении. Я&nbsp;хорошо знаю изнутри, как выглядит жизнь, в&nbsp;которой снаружи всё успешно, а&nbsp;внутри — хроническая усталость и&nbsp;страх не&nbsp;справиться.»
+        </blockquote>
+
+        <figure class="studio-photo" data-alt-field="about_photo_alt">
+          <!-- <img src="" alt="Кабинет психолога Елены Соколовой в центре Екатеринбурга"> сюда подставляется атмосферное фото кабинета / рабочего пространства, соотношение 4:5 -->
+          <div class="photo-frame" role="img" aria-label="Место для фото кабинета в центре Екатеринбурга, формат 4:5">
+            <svg viewBox="0 0 320 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <defs>
+                <linearGradient id="gStudio" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#f4f1ea" stop-opacity=".92"/>
+                  <stop offset="56%" stop-color="#dbd3c5" stop-opacity=".6"/>
+                  <stop offset="100%" stop-color="#8b948a" stop-opacity=".42"/>
+                </linearGradient>
+              </defs>
+              <rect width="320" height="400" fill="url(#gStudio)"/>
+              <polygon points="56,56 180,56 264,304 128,304" fill="#f4f1ea" fill-opacity=".35"/>
+              <g fill="none" stroke="#1f2421" stroke-opacity=".24" stroke-width="1">
+                <rect x="24" y="24" width="272" height="352"/>
+                <rect x="56" y="56" width="124" height="196"/>
+                <line x1="118" y1="56" x2="118" y2="252"/>
+                <line x1="56" y1="154" x2="180" y2="154"/>
+                <path d="M186 286 H260 V346 H186 Z"/>
+                <path d="M198 286 V258 A25 25 0 0 1 248 258 V286"/>
+              </g>
+              <line x1="24" y1="304" x2="296" y2="304" stroke="#9c4f35" stroke-opacity=".5" stroke-width="1"/>
+            </svg>
+          </div>
+          <figcaption><span>Кабинет в&nbsp;центре Екатеринбурга</span><span>4:5</span></figcaption>
+        </figure>
+      </div>
+
+      <div>
+        <span class="col-label">Практика</span>
+        <ul class="about-facts" data-repeat="about_facts">
+          <li data-field="about_fact">Частная практика с&nbsp;2019&nbsp;года</li>
+          <li data-field="about_fact">Более 1&nbsp;400&nbsp;часов консультаций</li>
+          <li data-field="about_fact">Очно в&nbsp;Екатеринбурге и&nbsp;онлайн</li>
+          <li data-field="about_fact">Работа со&nbsp;взрослыми от&nbsp;25&nbsp;лет</li>
+        </ul>
+
+        <div class="about-sup">
+          <span class="col-label">Супервизия и&nbsp;сообщество</span>
+          <ul class="chips" data-repeat="about_supervision">
+            <li data-field="sup_item">Индивидуальная супервизия раз в&nbsp;2&nbsp;недели</li>
+            <li data-field="sup_item">Регулярная личная терапия</li>
+            <li data-field="sup_item">Член ассоциации контекстуально-поведенческой науки</li>
+          </ul>
+          <p class="dipl-note" data-field="about_diplomas_note">Сканы дипломов и&nbsp;сертификатов не&nbsp;публикую открыто — показываю по&nbsp;запросу.</p>
+        </div>
+      </div>
+
+      <div>
+        <span class="col-label">Образование</span>
+        <dl class="edu-list" data-repeat="about_education">
+          <div class="edu-row">
+            <dt data-field="edu_year">2023</dt>
+            <dd>
+              <span data-field="edu_program">Терапия принятия и&nbsp;ответственности (ACT), продвинутый курс</span>
+              <span class="edu-org" data-field="edu_org">Институт контекстуально-поведенческих наук</span>
+            </dd>
+          </div>
+          <div class="edu-row">
+            <dt data-field="edu_year">2021</dt>
+            <dd>
+              <span data-field="edu_program">Базовый курс по&nbsp;ACT</span>
+              <span class="edu-org" data-field="edu_org">Центр доказательной психологии</span>
+            </dd>
+          </div>
+          <div class="edu-row">
+            <dt data-field="edu_year">2019</dt>
+            <dd>
+              <span data-field="edu_program">Профессиональная переподготовка «Психологическое консультирование»</span>
+              <span class="edu-org" data-field="edu_org">Уральский институт психологии</span>
+            </dd>
+          </div>
+        </dl>
+
+        <details class="edu-more">
+          <summary>Показать всё образование (ещё 2)</summary>
+          <dl class="edu-list" data-repeat="about_education_more">
+            <div class="edu-row">
+              <dt data-field="edu_year">2018</dt>
+              <dd>
+                <span data-field="edu_program">Курс «Работа с&nbsp;эмоциональным выгоранием и&nbsp;стрессом»</span>
+                <span class="edu-org" data-field="edu_org">Школа практической психологии</span>
+              </dd>
+            </div>
+            <div class="edu-row">
+              <dt data-field="edu_year">2011</dt>
+              <dd>
+                <span data-field="edu_program">Высшее образование, психология (специалитет)</span>
+                <span class="edu-org" data-field="edu_org">Уральский государственный университет</span>
+              </dd>
+            </div>
+          </dl>
+        </details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FP-5: Слева 4 позиции с крупной ценой, справа на полях формат и условия -->
+<section class="section fp" id="price">
+  <div class="wrap">
+    <span class="eyebrow">Формат и&nbsp;цены</span>
+    <h2 data-field="fp_title">Условия работы <em>и&nbsp;стоимость</em> консультаций</h2>
+
+    <div class="fp-cols">
+      <ul class="fp-list" data-repeat="price_items">
+        <li>
+          <span class="fp-price fp-price--free" data-field="price_amount">0&nbsp;₽</span>
+          <div class="fp-desc">
+            <h3 data-field="price_title">Знакомство (видеозвонок)</h3>
+            <span class="fp-dur" data-field="price_duration">20&nbsp;минут</span>
+            <p data-field="price_text">Познакомиться, уточнить запрос и&nbsp;понять, комфортно ли нам работать вместе.</p>
+          </div>
+        </li>
+        <li>
+          <span class="fp-price" data-field="price_amount">4&nbsp;500&nbsp;₽</span>
+          <div class="fp-desc">
+            <h3 data-field="price_title">Индивидуальная консультация онлайн</h3>
+            <span class="fp-dur" data-field="price_duration">55&nbsp;минут</span>
+            <p data-field="price_text">Видеосвязь в&nbsp;удобном мессенджере из&nbsp;любой точки мира.</p>
+          </div>
+        </li>
+        <li>
+          <span class="fp-price" data-field="price_amount">5&nbsp;000&nbsp;₽</span>
+          <div class="fp-desc">
+            <h3 data-field="price_title">Индивидуальная консультация очно</h3>
+            <span class="fp-dur" data-field="price_duration">55&nbsp;минут</span>
+            <p data-field="price_text">Уютный кабинет в&nbsp;центре Екатеринбурга; точный адрес сообщается после записи.</p>
+          </div>
+        </li>
+        <li>
+          <span class="fp-price" data-field="price_amount">16&nbsp;800&nbsp;₽</span>
+          <div class="fp-desc">
+            <h3 data-field="price_title">Тариф «Четыре встречи»</h3>
+            <span class="fp-dur" data-field="price_duration">4&nbsp;×&nbsp;55&nbsp;минут · онлайн</span>
+            <p data-field="price_text">Вместо 18&nbsp;000&nbsp;₽, при оплате четырёх встреч вперёд.</p>
+          </div>
+        </li>
+      </ul>
+
+      <aside class="fp-aside">
+        <span class="col-label">Формат</span>
+        <dl class="fp-params" data-repeat="format_params">
+          <div>
+            <dt>Где проходят встречи</dt>
+            <dd data-field="format_value">Онлайн (видеосвязь) или очно в&nbsp;центре Екатеринбурга</dd>
+          </div>
+          <div>
+            <dt>Длительность</dt>
+            <dd data-field="format_value">55&nbsp;минут</dd>
+          </div>
+          <div>
+            <dt>Регулярность</dt>
+            <dd data-field="format_value">Обычно 1&nbsp;раз в&nbsp;неделю</dd>
+          </div>
+          <div>
+            <dt>Ближайшие окна</dt>
+            <dd data-field="format_value">Через 2–4&nbsp;дня</dd>
+          </div>
+        </dl>
+
+        <span class="col-label">Условия</span>
+        <ul class="fp-cond" data-repeat="price_conditions">
+          <li data-field="condition">Бесплатный перенос или отмена не&nbsp;позднее чем за&nbsp;24&nbsp;часа.</li>
+          <li data-field="condition">Оплата переводом до&nbsp;начала встречи.</li>
+          <li data-field="condition">Выдаю чек от&nbsp;самозанятой.</li>
+        </ul>
+
+        <p class="fp-updated" data-field="price_updated">Цены актуальны на&nbsp;декабрь 2026&nbsp;года.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- CTA-4: Каналы связи крупными строками на всю ширину + контакты и PLT -->
+<section class="section cta" id="contact">
+  <div class="wrap">
+    <div class="cta-head">
+      <span class="eyebrow">Контакты и&nbsp;запись</span>
+      <h2 data-field="cta_title">Напишите, чтобы договориться <em>о&nbsp;первой встрече</em></h2>
+      <p data-field="cta_text">Коротко напишите, с&nbsp;чем вы&nbsp;хотите обратиться, или просто сообщите, что хотите записаться на&nbsp;знакомство. Я&nbsp;отвечу в&nbsp;рабочие часы и&nbsp;предложу ближайшие свободные окна.</p>
+    </div>
+
+    <ul class="cta-rows" data-repeat="contact_channels">
+      <li>
+        <a href="https://t.me/sokolova_psy_demo" target="_blank" rel="noopener" data-field="channel_link">
+          <span class="cta-ch-main">
+            <span class="cta-ch-name" data-field="channel_name">Telegram</span>
+            <span class="cta-ch-note" data-field="channel_note">@sokolova_psy_demo · самый быстрый способ связи</span>
+          </span>
+          <span class="cta-arrow" aria-hidden="true">→</span>
+        </a>
+      </li>
+      <li>
+        <a href="#" data-field="channel_link">
+          <span class="cta-ch-main">
+            <span class="cta-ch-name" data-field="channel_name">Max</span>
+            <span class="cta-ch-note" data-field="channel_note">Мессенджер для записи и&nbsp;вопросов</span>
+          </span>
+          <span class="cta-arrow" aria-hidden="true">→</span>
+        </a>
+      </li>
+      <li>
+        <a href="mailto:elena.sokolova@example.ru" data-field="channel_link">
+          <span class="cta-ch-main">
+            <span class="cta-ch-name" data-field="channel_name">E-mail</span>
+            <span class="cta-ch-note" data-field="channel_note">elena.sokolova@example.ru</span>
+          </span>
+          <span class="cta-arrow" aria-hidden="true">→</span>
+        </a>
+      </li>
+    </ul>
+
+    <dl class="cta-meta">
+      <div>
+        <dt>Часы связи</dt>
+        <dd data-field="contact_hours">Пн–Пт, 10:00–19:00 (Екб / +2 к&nbsp;Мск)</dd>
+      </div>
+      <div>
+        <dt>Время ответа</dt>
+        <dd data-field="contact_reply">Отвечаю в&nbsp;течение рабочего дня</dd>
+      </div>
+      <div>
+        <dt>Город и&nbsp;формат</dt>
+        <dd data-field="contact_location">Екатеринбург (центр, адрес после записи) и&nbsp;онлайн</dd>
+      </div>
+      <div>
+        <dt>Профили на&nbsp;площадках</dt>
+        <dd class="cta-plt-links" data-repeat="cta_platforms">
+          <a href="#" data-field="platform">b17.ru</a>
+          <a href="#" data-field="platform">Профи.ру</a>
+        </dd>
+      </div>
+    </dl>
+  </div>
+</section>
+
+</main>
+
+<!-- FTR-2: 3 колонки -->
+<footer class="ftr">
+  <div class="wrap ftr-grid">
+    <div>
+      <h3>Сведения о&nbsp;специалисте</h3>
+      <p data-field="footer_owner">Самозанятая Елена Соколова · психолог-консультант</p>
+      <p>ИНН: <span class="todo-mark" data-field="footer_inn">[НУЖНО: ИНН]</span></p>
+      <p><a href="mailto:elena.sokolova@example.ru" data-field="footer_email">elena.sokolova@example.ru</a></p>
+    </div>
+
+    <div>
+      <h3>Документы и&nbsp;площадки</h3>
+      <p>Политика обработки ПДн: <span class="todo-mark" data-field="footer_policy">[НУЖНО: ссылка на&nbsp;политику ПДн]</span></p>
+      <p data-repeat="footer_platforms">Профили: <a href="#" data-field="platform">b17.ru</a> · <a href="#" data-field="platform">Профи.ру</a></p>
+      <p class="ftr-made">© 2026 Елена Соколова · Сайт сделан <a href="https://psy.greendiz.ru" target="_blank" rel="noopener">Greendiz</a></p>
+    </div>
+
+    <div>
+      <h3>Важная информация</h3>
+      <p data-field="footer_disclaimer">Консультации не&nbsp;являются медицинской услугой и&nbsp;не&nbsp;заменяют экстренную помощь. В&nbsp;остром кризисе звоните 112.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Клиентская cookie-плашка (аналитика подключена по брифу) -->
+<aside class="cookie" role="region" aria-label="Согласие на cookie" id="cookie-bar">
+  <div class="wrap cookie-in">
+    <p class="cookie-text" data-field="cookie_text">Мы&nbsp;используем файлы cookie и&nbsp;аналитику для работы сайта. Подробнее: <span class="todo-mark todo-mark--dark" data-field="cookie_policy">[НУЖНО: ссылка на&nbsp;политику ПДн]</span></p>
+    <div class="cookie-btns">
+      <button type="button" class="cookie-btn cookie-btn--acc" data-cookie="accept" data-field="cookie_accept">Принять</button>
+      <button type="button" class="cookie-btn" data-cookie="decline" data-field="cookie_decline">Отклонить</button>
+    </div>
+  </div>
+</aside>
+
+<script>
+document.querySelectorAll('.mob-nav a').forEach(a=>a.addEventListener('click',()=>{const d=a.closest('details');if(d)d.open=false}));
+(()=>{const b=document.getElementById('cookie-bar');if(!b)return;const k='sokolova_cookie_v1';const get=()=>{try{return localStorage.getItem(k)||sessionStorage.getItem(k)}catch{return null}};const set=v=>{try{localStorage.setItem(k,v)}catch{}try{sessionStorage.setItem(k,v)}catch{}};if(get())b.hidden=true;b.querySelectorAll('[data-cookie]').forEach(btn=>btn.addEventListener('click',()=>{set(btn.dataset.cookie);b.hidden=true}))})();
+</script>
+</body>
+</html>

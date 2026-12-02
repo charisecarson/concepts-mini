@@ -94,26 +94,29 @@ body:has(.state:target) .ref-nav,body:has(.state:target) .ref-label{display:none
   .blk-top--v8 .blk-top__hero h1{font-size:var(--fs-h1)}
 }
 
-/* --- правило «первый экран ≤ 100svh» (шапка + TOP). Проверка: docs/mini/tools/check-hero.mjs --- */
-.blk-top[class] .blk-top__hero{padding-block:clamp(12px,3.5svh,40px)}
-.blk-top[class] .blk-top__photo{max-width:min(var(--pw,400px),calc((100svh - 230px) * .75))}
-.blk-top[class] .blk-top__hero h1{font-size:min(var(--fs-h1),6.2svh)}
-.blk-top[class] .blk-top__sub{margin-top:var(--s-3)}
-.blk-top[class] .blk-top__actions{margin-top:clamp(12px,2.6svh,24px)}
-.blk-top[class] .blk-top__facts{margin-top:clamp(10px,2.4svh,24px)}
+/* --- правило «первый экран ≤ 100svh» (шапка + TOP). Проверка: docs/mini/tools/check-site.js --- */
+.blk-top[class] .blk-top__bar{padding-block:clamp(6px,1.4svh,14px)}
+.blk-top[class] .blk-top__hero{padding-block:clamp(8px,2.2svh,32px)}
+.blk-top[class] .blk-top__photo{max-width:min(var(--pw,380px),calc((100svh - 240px) * .75))}
+.blk-top[class] .blk-top__hero h1{font-size:min(var(--fs-h1),5.2svh)}
+.blk-top[class] .blk-top__sub{margin-top:clamp(8px,1.6svh,16px)}
+.blk-top[class] .blk-top__actions{margin-top:clamp(10px,2svh,22px)}
+.blk-top[class] .blk-top__facts{margin-top:clamp(8px,1.6svh,18px)}
+.blk-top[class] .blk-top__plt{margin-top:clamp(4px,1svh,12px)}
 @media (max-width:767px){
-  .blk-top[class] .blk-top__hero{padding-block:clamp(10px,2.4svh,24px)}
-  .blk-top[class] .blk-top__hero h1{font-size:min(var(--fs-h1),4.2svh)}
-  .blk-top[class] .blk-top__photo{max-width:min(var(--pw,160px),calc(15svh * .75))}
-  .blk-top[class] .blk-top__facts li:nth-child(n+3),.blk-top[class] .blk-top__plt{display:none}
+  .blk-top[class] .blk-top__bar{padding-block:8px}
+  .blk-top[class] .blk-top__hero{padding-block:clamp(8px,1.8svh,20px)}
+  .blk-top[class] .blk-top__hero h1{font-size:min(var(--fs-h1),4svh)}
+  .blk-top[class] .blk-top__photo{max-width:min(var(--pw,120px),calc(11svh * .75))}
+  .blk-top[class] .blk-top__facts,.blk-top[class] .blk-top__plt{display:none}
   .blk-top[class] .blk-top__actions .btn:nth-child(n+2){display:none}
 }
-.blk-top--v8 .blk-top__split{min-height:0;height:min(720px,100svh)}.blk-top--v8 .blk-top__panel{padding-bottom:clamp(12px,3svh,40px);gap:var(--s-3)}
-@media (max-width:767px){.blk-top--v8 .blk-top__split{height:auto}.blk-top--v8 .blk-top__panel{gap:var(--s-3);padding-bottom:var(--s-3)}.blk-top--v8 .blk-top__photo{height:14svh}}
+.blk-top--v8 .blk-top__split{min-height:0;height:min(720px,100svh)}.blk-top--v8 .blk-top__panel{padding-bottom:clamp(10px,2.4svh,32px);gap:var(--s-2)}
+@media (max-width:767px){.blk-top--v8 .blk-top__split{height:auto}.blk-top--v8 .blk-top__panel{gap:var(--s-2);padding-bottom:var(--s-2)}.blk-top--v8 .blk-top__photo{height:10svh}}
 </style>
 </head>
 <body>
-<nav class="ref-nav" aria-label="Состояния референса"><strong>Портрет на пол-экрана слева, текст внизу справа <span style="font-weight:400;color:var(--c-muted)">(TOP-8)</span></strong><a href="#typ">Типичное</a><a href="#min">Минимум</a><a href="#max">Максимум по лимитам</a><span>Фото-режим: нужно (версии без фото нет) · вне каталога, черновик</span></nav>
+<nav class="ref-nav" aria-label="Состояния референса"><strong>Портрет на пол-экрана слева, текст внизу справа <span style="font-weight:400;color:var(--c-muted)">(TOP-8)</span></strong><a href="#typ">Типичное</a><a href="#min">Минимум</a><a href="#max">Максимум по лимитам</a><span>Фото-режим: нужно (версии без фото нет) · в каталоге (v0.3)</span></nav>
 <main class="ref-states">
 <article class="state" id="typ"><p class="ref-label"><strong>Портрет на пол-экрана слева, текст внизу справа</strong> (TOP-8) · Типичное · 4 якоря, 2 факта</p><header class="blk-top blk-top--v8"><div class="blk-top__split"><figure class="blk-top__photo" data-field="hero_photo" data-alt-field="hero_photo_alt"><div class="ph" role="img" aria-label="Заглушка фото, пропорции 3:4" style="--ratio:3/4">Портрет, на всю высоту 3:4</div></figure>
 <div class="blk-top__panel"><div class="blk-top__bar"><div class="blk-top__brand"><span class="blk-top__name" data-field="top_name">Анна Громова</span></div><details class="blk-top__menu"><summary>Меню</summary><ul><li data-repeat="menu_item"><a data-field="menu_item" href="#">С чем я работаю</a></li><li data-repeat="menu_item"><a data-field="menu_item" href="#">Подход</a></li><li data-repeat="menu_item"><a data-field="menu_item" href="#">Обо мне</a></li><li data-repeat="menu_item"><a data-field="menu_item" href="#">Контакты</a></li><li><a class="btn btn--primary" href="#" data-field="header_cta">Написать мне</a></li></ul></details></div>

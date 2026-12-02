@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Елена Соколова — 2 варианта лендинга Mini (bench-01 · Antigravity)</title>
+<style>
+:root{
+  --bg:#f6f4ef;--surface:#ffffff;--ink:#1d221f;--muted:#5a615c;--line:#d8d5cc;--accent:#244a42;--accent-2:#9c4f35;
+  --font:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 var(--font)}
+.bar{position:sticky;top:0;z-index:20;background:var(--surface);border-bottom:1px solid var(--line);padding:12px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 20px}
+.bar h1{margin:0;font-size:18px;font-weight:600}
+.bar small{display:block;font-size:14px;color:var(--muted);font-weight:400}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.tab{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:500 14px/1 var(--font);cursor:pointer;text-decoration:none}
+.tab[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+.tab--ext{background:transparent;color:var(--accent-2);border-color:var(--accent-2)}
+.cards{max-width:1280px;margin:20px auto;padding:0 20px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:18px 20px}
+.card h2{margin:0 0 6px;font-size:18px}
+.card p{margin:0 0 10px;font-size:14px;color:var(--muted)}
+.card .meta{font-size:14px;color:var(--ink)}
+.stage{max-width:1360px;margin:0 auto 32px;padding:0 20px}
+.stage iframe{width:100%;height:78vh;min-height:620px;border:1px solid var(--line);border-radius:10px;background:#fff;display:block}
+@media(max-width:820px){.cards{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="bar">
+  <div>
+    <h1>Елена Соколова — 2 варианта лендинга</h1>
+    <small>Эталонный тест bench-01 · Antigravity (Менеджер + 2 субагента)</small>
+  </div>
+  <div class="tabs">
+    <button class="tab" type="button" data-src="variant-a/index.html" aria-pressed="true">Вариант А · Редакционный</button>
+    <button class="tab" type="button" data-src="variant-b/index.html" aria-pressed="false">Вариант Б · Архитектурный</button>
+    <a class="tab tab--ext" id="open-full" href="variant-a/index.html" target="_blank" rel="noopener">Открыть на весь экран ↗</a>
+  </div>
+</header>
+
+<section class="cards" aria-label="Сравнение вариантов">
+  <article class="card">
+    <h2>Вариант А — Тёплый редакционный</h2>
+    <p>Журнальная композиция с широким H1 на первом экране, крупным главным запросом, прайсом с акцентными ценами и крупными строками контактов.</p>
+    <div class="meta"><strong>Сборка:</strong> TOP-5 → HELP-6 → APP-4 → ABT-5 → FP-5 → CTA-4 → FTR-2 · Spectral + Onest</div>
+  </article>
+  <article class="card">
+    <h2>Вариант Б — Архитектурный спокойный</h2>
+    <p>Сплит-экран с портретом на половину ширины, нумерованное «содержание» запросов, таймлайн профессионального пути и отдельный блок «4 шага работы».</p>
+    <div class="meta"><strong>Сборка:</strong> TOP-8 → HELP-8 → APP-5 → ABT-3 → PRO-1 → FP-1 → CTA-5 → FTR-2 · Literata + Manrope</div>
+  </article>
+</section>
+
+<main class="stage">
+  <iframe id="frame" src="variant-a/index.html" title="Предпросмотр варианта лендинга"></iframe>
+</main>
+
+<script>
+const frame = document.getElementById('frame');
+const full = document.getElementById('open-full');
+document.querySelectorAll('.tab[data-src]').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.tab[data-src]').forEach(b => b.setAttribute('aria-pressed', 'false'));
+    btn.setAttribute('aria-pressed', 'true');
+    const src = btn.dataset.src;
+    frame.src = src;
+    full.href = src;
+  });
+});
+</script>
+</body>
+</html>

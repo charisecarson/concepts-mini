@@ -1,28 +1,38 @@
-# Инструкции для ИИ-агентов (Claude, GPT/Codex, Gemini и др.)
+# Инструкции для ИИ-агентов (Antigravity / Gemini, ChatGPT Work / Codex, Claude и др.)
 
-Проект: каталог контентных блоков («конструктор») и демо-сайтов для продукта Mini («Онлайн-визитка» для психологов, 19 900 ₽). Все материалы лежат в `docs/mini/`.
+Проект: конструктор контентных блоков, демо-сайтов и клиентских мини-лендингов для продукта **Mini («Онлайн-визитка» для психологов, 19 900 ₽)**. Все рабочие материалы лежат в `docs/mini/`.
 
 ## Что где
-- `docs/mini/block-catalog.md` — каталог блоков и вариантов, лимиты, сочетаемость, сборки (главный документ).
-- `docs/mini/refs-a`, `refs-b`, `refs-c` — HTML-референсы вариантов блоков; вход `docs/mini/refs-index.html`, описание `docs/mini/refs-README.md`.
-- `docs/mini/demos/` — три демо-сайта (`calm`, `expert`, `warm`), шрифты в `demos/assets/fonts`.
-- `docs/mini/prompts/` — готовые промпты для задач (`new-demo`, `improve-demo`, `edit-builder`, `add-builder-element`, `client-build`, `client-intake`, `build-from-reference`) и общие правила `_rules.md`.
-- `docs/mini/tools/` — скрипты проверок (первый экран, типографика).
+- `docs/mini/block-catalog.md` — каталог блоков и вариантов, лимиты-ориентиры, сочетаемость, сборки (источник правды).
+- `docs/mini/refs-a`, `refs-b`, `refs-c` — 31 нейтральный HTML-каркас вариантов блоков; вход `docs/mini/refs-index.html`, описание `docs/mini/refs-README.md`.
+- `docs/mini/demos/` — демо-сайты (`calm`, `expert`, `warm`), локальные шрифты в `docs/mini/demos/assets/fonts`.
+- `docs/mini/prompts/` — общие правила `_rules.md`, оркестратор `client-manager.md`, рабочие промпты (`client-build`, `client-intake`, `client-finalize`, `new-demo`, `improve-demo`, `edit-builder`, `add-builder-element`, `build-from-reference`) и короткие триггеры `online-office-prompts.md`.
+- `docs/mini/clients/` — клиентские проекты (приватный репозиторий; каждый клиент в своей папке `{slug}/`).
+- `docs/mini/experiments/` — сравнительные прогоны разных ИИ-моделей на одном эталонном брифе.
+- `docs/mini/tools/` — скрипты автопроверок (`check-site.js`, `check-hero.js`, `check-type.js`).
 
 ## Обязательно прочитать перед работой
-`docs/mini/prompts/_rules.md` (жёсткие правила, критерии качества, git) и затем нужный промпт из `docs/mini/prompts/`.
+1. `docs/mini/prompts/_rules.md` — общие правила, критерии качества, проверки, git.
+2. Нужный промпт из `docs/mini/prompts/`.
 
-## Запреты
-- Папку `concepts/` в корне репозитория и другие репозитории не читать.
-- Слово «пакет» в текстах сайта не использовать, только «тариф».
-- Не писать юридические нормы как факт: всё юридическое помечать «проверить».
+## Ключевые запреты и правила
+- Папку `concepts/` в корне репозитория **не читать и не менять** (там сырые архивные наработки).
+- Слово «пакет» в текстах сайта не использовать — только «тариф». Не использовать «лечу», «излечу», обещания/гарантии результата и диагнозы как услуги.
+- Юридические нормы не подавать как проверенный юридический факт (использовать базовые шаблоны подвала/дисклеймеров; клиент сам подтверждает свои реквизиты и документы).
+- **Cookie-плашка:** в демо-сайтах (`docs/mini/demos/`) **не показывать**; в клиентских сайтах (`docs/mini/clients/`) — обязательна при подключённой аналитике.
+- **Фото:** для демо ориентир 1 фото (допустимо `0` или `2–3`); для клиентских сайтов — строго по брифу (`0`, `1` или несколько реальных фото; ИИ-портрет вместо живого психолога запрещён).
 
-## Проверки (нужны Node 18+ и Playwright)
+## Проверки (Node 18+ и Playwright или встроенный Python Playwright)
 ```bash
-cd docs/mini/tools && npm install && npx playwright install chromium
-node check-hero.js ../demos/calm/index.html     # первый экран ≤ 100svh
-node check-type.js ../demos/calm/index.html     # ≤ 6 размеров шрифта, минимум 14 px
+# Единая проверка HTML (первый экран, типографика, скролл, мобильное меню, подвал, слова, внешние ресурсы):
+node docs/mini/tools/check-site.js docs/mini/demos/calm/index.html
+# Для демо добавляйте --demo (не требует cookie-плашку); для референсов — --ref
 ```
 
 ## Git
-Коммиты короткие, на английском. В `main` пушить так: `git fetch origin main`, `git rebase origin/main`, `git push origin HEAD:main`, без `--force`; затем сверить `git rev-parse HEAD` и `git ls-remote origin refs/heads/main`.
+Коммиты короткие, на английском. После завершения задачи:
+1. `git fetch origin main`
+2. `git rebase origin/main`
+3. `git push origin HEAD:main` (без `--force`)
+4. Сверить `git rev-parse HEAD` и `git ls-remote origin refs/heads/main` — писать «запушено» только при совпадении.
+Если среда (например, ChatGPT Work / Codex с ограничениями прав) не разрешает прямой push в `main`, запушить ветку и создать PR в `main`.
