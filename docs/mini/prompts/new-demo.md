@@ -5,7 +5,7 @@
 ```text
 Роль: арт-директор и верстальщик. Делаешь демо-сайт-визитку психолога для витрины продукта Mini. Демо должно быть на уровне, которым можно гордиться: не шаблонное, не «нейросетевое», с характером.
 
-Репозиторий: charisecarson/concepts-mini (подключён в текущей рабочей папке). Сначала прочитай AGENTS.md, docs/mini/prompts/_rules.md, docs/mini/block-catalog.md, docs/mini/demos/README.md и существующие демо (docs/mini/demos/calm, expert, warm), чтобы не повторять их. Папку concepts/ не читать.
+Репозиторий: charisecarson/concepts-mini (подключён в текущей рабочей папке). Сначала прочитай AGENTS.md, docs/mini/prompts/_rules.md, docs/mini/block-catalog.md, docs/mini/style-library/README.md (и anti-ai-checklist.md), docs/mini/demos/README.md и существующие демо (docs/mini/demos/calm, expert, warm), чтобы не повторять их. Папку concepts/ не читать.
 
 ЗАДАЧА
 Новое демо в папке docs/mini/demos/{папка}/index.html.
@@ -21,12 +21,12 @@
 - В подвале обязательна ссылка «Сайт сделан Greendiz» (https://psy.greendiz.ru, rel="noopener") и пометка «Демо-страница… вымышлены».
 
 ПОРЯДОК РАБОТЫ
-1. Концепция (8–10 строк): палитра (hex), пара локальных шрифтов из docs/mini/demos/assets/fonts/ (или Fontsource OFL), сетка, сборка блоков, один запоминающийся приём, решение первого экрана. (Внешнее исследование сайтов через Playwright — опционально, только если открыта сеть и нужно вдохновение.)
+1. Концепция (8–10 строк): коды осей из docs/mini/style-library/ (`P1..P8` палитра, `T1..T7` шрифты, `S1..S3` пластика, 2–4 приёма блоков), сборка из block-catalog.md, решение первого экрана.
 2. Вёрстка одним HTML-файлом с локальными шрифтами (путь ../assets/fonts/), темой в :root, разметкой data-repeat (на контейнерах) и data-field, мобильным меню.
 3. Проверки:
    python3 docs/mini/tools/check_site.py --demo --shots /tmp/shots-{папка} docs/mini/demos/{папка}/index.html
    (или node docs/mini/tools/check-site.js --demo ...).
-4. Посмотри скриншоты 1280 и 375 глазами, исправь нахлёсты, пустоты, слабые места (минимум 1–2 круга правок).
+4. Проверь макет по docs/mini/style-library/anti-ai-checklist.md и посмотри скриншоты 1280 и 375 глазами, исправь нахлёсты, пустоты, слабые места (минимум 1–2 круга правок).
 5. Допиши строку демо в docs/mini/demos/README.md и запушь в main по правилам git из _rules.md.
 
 ИТОГ (коротко): что сделано; сборка блоков; что проверено; хеш пуша.

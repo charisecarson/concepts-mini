@@ -21,8 +21,9 @@
 ## Что где
 - `docs/mini/PROJECT_STATUS.md` — короткая память проекта для Чата-Менеджера.
 - `docs/mini/block-catalog.md` — каталог блоков и вариантов, лимиты-ориентиры, сочетаемость, сборки (источник правды).
+- `docs/mini/style-library/` — библиотека дизайн-осей (`palettes.md`, `typography.md`, `surfaces-and-patterns.md`), анти-ИИ чек-лист (`anti-ai-checklist.md`) и визуальная интерактивная витрина `preview.html`.
 - `docs/mini/refs-a`, `refs-b`, `refs-c` — 31 нейтральный HTML-каркас вариантов блоков; вход `docs/mini/refs-index.html`, описание `docs/mini/refs-README.md`.
-- `docs/mini/demos/` — демо-сайты (`calm`, `expert`, `warm`), локальные шрифты в `docs/mini/demos/assets/fonts`.
+- `docs/mini/demos/` — демо-сайты (`calm`, `expert`, `warm`), 12 семейств локальных OFL-шрифтов в `docs/mini/demos/assets/fonts`.
 - `docs/mini/prompts/` — общие правила `_rules.md`, оркестратор `client-manager.md`, рабочие промпты (`client-build`, `client-intake`, `client-finalize`, `new-demo`, `improve-demo`, `edit-builder`, `add-builder-element`, `build-from-reference`) и короткие триггеры `online-office-prompts.md`.
 - `docs/mini/clients/` — клиентские проекты (приватный репозиторий; каждый клиент в своей папке `{slug}/`).
 - `docs/mini/experiments/` — сравнительные прогоны разных ИИ-моделей на одном эталонном брифе (`benchmark-brief.md`).
