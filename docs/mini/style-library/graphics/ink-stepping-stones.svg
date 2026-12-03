@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 315" fill="none" role="img" aria-label="Камни-опоры и спокойная вода">
+  <rect width="420" height="315" fill="#F3F7F5"/>
+  <ellipse cx="222" cy="196" rx="136" ry="30" stroke="#132B24" stroke-width="1" opacity="0.22"/>
+  <ellipse cx="222" cy="196" rx="92" ry="19" stroke="#132B24" stroke-width="1" opacity="0.32"/>
+  <path d="M74 196 C74 176, 108 168, 134 176 C156 183, 158 206, 132 212 C102 218, 74 214, 74 196 Z" fill="#E2ECE7" stroke="#132B24" stroke-width="1.8"/>
+  <path d="M174 172 C178 148, 218 136, 250 148 C278 158, 276 192, 244 198 C206 205, 170 194, 174 172 Z" fill="#0D6A44" opacity="0.18"/>
+  <path d="M168 176 C172 152, 214 140, 246 152 C272 162, 270 194, 238 200 C202 206, 164 198, 168 176 Z" stroke="#132B24" stroke-width="1.9"/>
+  <path d="M286 150 C288 134, 316 128, 336 136 C352 142, 352 162, 332 168 C310 174, 284 164, 286 150 Z" fill="#F3F7F5" stroke="#132B24" stroke-width="1.8"/>
+  <path d="M62 238 L358 238" stroke="#132B24" stroke-width="1" opacity="0.2"/>
+</svg>

@@ -11,7 +11,7 @@
   - Починены `#max`-состояния в `refs-a/top-*`.
   - Собран сценарий Чата-Менеджера (`client-manager.md`), финализации под WP (`client-finalize.md`) и короткие триггеры для онлайн-офиса (`online-office-prompts.md`).
   - Добавлены 5 новых локальных OFL-шрифтов (`Inter Tight`, `IBM Plex Sans`, `Geologica`, `Prata`, `IBM Plex Mono`) в `docs/mini/demos/assets/fonts/` — всего 12 семейств (включая 6 гротесков и моноширинный).
-  - Собрана собственная библиотека дизайн-осей `docs/mini/style-library/` (на базе 100 визуальных референсов из `moodboard/` и исследования 14 живых практик `research-psychologists.md`): 8 WCAG-палитр с опциональными тёмными перебивками (`palettes.md`), 7 шрифтовых систем (`typography.md`), 3 режима пластики и 12 приёмов блоков (`surfaces-and-patterns.md`), анти-ИИ чек-лист (`anti-ai-checklist.md`) и интерактивная визуальная витрина `preview.html` с живым миксером осей.
+  - Собрана собственная библиотека дизайн-осей `docs/mini/style-library/` v1.1 (на базе 100 референсов `moodboard/` и исследования 14 практик `research-psychologists.md`): 8 WCAG-палитр с опциональными тёмными перебивками (`palettes.md`), 7 шрифтовых систем (`typography.md`), 3 режима пластики + 4 сильных типа карточек `C1–C4` + 12 приёмов блоков (`surfaces-and-patterns.md`), Ось 4 графика и 6 готовых редакционных иллюстраций (`graphics.md` + `graphics/`), анти-ИИ чек-лист (`anti-ai-checklist.md`) и интерактивная витрина `preview.html`.
   - Анти-ИИ чек-лист и выбор по 4 дизайн-осям вшиты в `_rules.md`, `client-manager.md`, `client-build.md`, `new-demo.md` и `AGENTS.md`.
   - Прогнан первый эталонный тест `docs/mini/experiments/bench-01/antigravity/` (Елена Соколова): Вариант А пересобран (v2) по уточнённым правилам (стал заметно лучше), Вариант Б — ещё v1.
 

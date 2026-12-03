@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 315" fill="none" role="img" aria-label="Арочное окно и линия горизонта">
+  <rect width="420" height="315" fill="#F5ECE9"/>
+  <path d="M138 258 L138 138 A72 72 0 0 1 282 138 L282 258 Z" fill="#E9DBD6"/>
+  <circle cx="232" cy="128" r="24" fill="#1A3ED9" opacity="0.82"/>
+  <path d="M138 258 L138 138 A72 72 0 0 1 282 138 L282 258" stroke="#232738" stroke-width="1.8"/>
+  <path d="M98 258 L322 258" stroke="#232738" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M138 196 C168 186, 198 206, 232 196 C254 190, 268 194, 282 198" stroke="#232738" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M138 224 C174 218, 210 232, 246 224 C262 220, 272 222, 282 225" stroke="#232738" stroke-width="1.2" opacity="0.55" stroke-linecap="round"/>
+</svg>
