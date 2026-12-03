@@ -1177,12 +1177,179 @@ body {
   background-size: 5px 5px;
 }
 
+/* 4-колоночные серии C, D, E и 10 живых редакционных приёмов */
+.illus-grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-bottom: 24px;
+}
+.ed-slips {
+  position: relative;
+  border: 1px solid #292922;
+  background: #F2EFE6;
+  padding: 18px 20px;
+  isolation: isolate;
+}
+.ed-slips::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: 7px -7px -7px 7px;
+  background: #FFFCF3;
+  border: 1px solid #292922;
+  transform: rotate(1.8deg);
+}
+.ed-letter {
+  padding-left: 18px;
+  border-left: 3px double #A34327;
+}
+.ed-ticket {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  border-block: 1px dashed #665349;
+  padding: 16px 0;
+}
+.ed-stamp {
+  width: 86px;
+  height: 86px;
+  flex: none;
+  display: grid;
+  place-items: center;
+  align-content: center;
+  border: 3px double #A34327;
+  border-radius: 50%;
+  color: #A34327;
+  transform: rotate(10deg);
+  text-align: center;
+}
+.ed-stamp strong { font-family: 'Prata', serif; font-size: 28px; line-height: 1; font-weight: 400; }
+.ed-stamp span { font-family: var(--ui-mono); font-size: 10px; text-transform: uppercase; letter-spacing: 0.05em; }
+.ed-ruler {
+  height: 20px;
+  margin: 14px 0 6px;
+  border-bottom: 1px solid #181817;
+  display: grid;
+  grid-template-columns: repeat(16, 1fr);
+  align-items: end;
+}
+.ed-ruler i { height: 7px; border-left: 1px solid #181817; display: block; }
+.ed-ruler i:nth-child(4n+1) { height: 15px; }
+.ed-ruler i:nth-child(9) { height: 22px; border-left: 3px solid #B3261E; }
+.ed-hinge {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+.ed-wing {
+  padding: 16px 14px;
+  background: #EDEBE4;
+  border: 1px solid #C5C8C7;
+  display: grid;
+  gap: 14px;
+  align-content: space-between;
+}
+.ed-wing.is-dark {
+  background: #0E2430;
+  color: #F2F0EC;
+  border-color: #0E2430;
+  border-left: 5px double #AEB8BB;
+}
+.ed-aside {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 14px 0 16px;
+  font-family: 'Spectral', serif;
+  font-style: italic;
+  font-size: 14px;
+  opacity: 0.9;
+}
+.ed-aside::before {
+  content: '';
+  width: 26px;
+  border-top: 1px solid currentColor;
+  flex: none;
+}
+.ed-concord {
+  list-style: none;
+  margin: 10px 0 12px;
+  padding: 0;
+  font-size: 14px;
+}
+.ed-concord li {
+  display: grid;
+  grid-template-columns: 1fr max-content 1fr;
+  align-items: baseline;
+  gap: 10px;
+  padding: 7px 0;
+  border-bottom: 1px solid #D5DDEA;
+}
+.ed-concord li span:first-child { text-align: right; color: #475570; }
+.ed-concord li b { font-family: 'Spectral', serif; font-style: italic; font-size: 19px; color: #1E40D8; }
+.ed-rev summary { cursor: pointer; list-style: none; }
+.ed-rev summary::-webkit-details-marker { display: none; }
+.ed-rev .draft { display: block; font-family: 'Spectral', serif; font-size: 20px; color: #111C33; }
+.ed-rev[open] .draft { text-decoration: line-through; text-decoration-color: #1E40D8; }
+.ed-rev .act { display: inline-block; margin-top: 6px; font-size: 13px; color: #1E40D8; border-bottom: 1px dotted #1E40D8; }
+.ed-rev .act-close, .ed-rev[open] .act-open { display: none; }
+.ed-rev[open] .act-close { display: inline; }
+.ed-rev p { margin: 12px 0 0; padding-left: 12px; border-left: 3px solid #1E40D8; font-size: 13px; color: #475570; }
+.ed-week {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  text-align: center;
+  margin: 12px 0;
+  border-block: 1px solid #D5DDEA;
+  font-size: 12px;
+}
+.ed-week span { padding: 7px 0; color: #475570; }
+.ed-week b { display: block; font-family: 'Prata', serif; font-size: 18px; font-weight: 400; color: #111C33; }
+.ed-week .chosen, .ed-week .chosen b { background: #1E40D8; color: #FFFFFF; }
+.ed-steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  counter-reset: edstep;
+}
+.ed-steps li {
+  position: relative;
+  padding: 0 0 14px 40px;
+  counter-increment: edstep;
+  font-size: 13px;
+}
+.ed-steps li:last-child { padding-bottom: 0; }
+.ed-steps li::before {
+  content: counter(edstep, decimal-leading-zero);
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 26px;
+  height: 26px;
+  border: 1px solid #F1EEE4;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-family: var(--ui-mono);
+  font-size: 11px;
+}
+.ed-steps li:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  left: 13px;
+  top: 27px;
+  bottom: 0;
+  border-left: 1px solid rgba(241, 238, 228, 0.45);
+}
+
 /* Адаптив */
 @media (max-width: 960px) {
-  .intro, .pal-grid, .type-grid, #type-grid-a:not(.mobile-view), .surf-grid, .patterns-grid, .cards-grid, .illus-grid, .accents-grid, .anti-pair,
-  .stage-hero, .stage-dark, .stage-bottom, .five-list {
+  .intro, .pal-grid, .type-grid, #type-grid-a:not(.mobile-view), .surf-grid, .patterns-grid, .cards-grid, .illus-grid, .illus-grid-4, .accents-grid, .anti-pair,
+  .stage-hero, .stage-dark, .stage-bottom, .five-list, .ed-hinge {
     grid-template-columns: 1fr;
   }
+  .ed-wing.is-dark { border-left: 1px solid #0E2430; border-top: 4px double #AEB8BB; }
   .anti-bad { border-right: none; border-bottom: 1px solid var(--ui-line); }
   .stage-dark-cta { justify-self: start; }
   .help-row { grid-template-columns: 1fr; gap: 6px; }
@@ -1205,7 +1372,7 @@ body {
   <div class="topbar-inner">
     <a class="brand" href="#mixer">
       <strong>Mini · Дизайн-оси</strong>
-      <span>style-library v1.1</span>
+      <span>style-library v1.2</span>
     </a>
     <nav class="nav">
       <a href="#mixer">Примерка</a>
@@ -1213,6 +1380,7 @@ body {
       <a href="#typography">7 шрифтов</a>
       <a href="#patterns">Пластика и приёмы</a>
       <a href="#graphics">Карточки и графика</a>
+      <a href="#editorial">Живые приёмы</a>
       <a href="#anti-ai">Анти-ИИ</a>
     </nav>
   </div>
@@ -1229,8 +1397,8 @@ body {
       <div class="stats">
         <span>8 палитр (WCAG AA)</span>
         <span>7 шрифтовых систем</span>
-        <span>4 типа карточек</span>
-        <span>6 иллюстраций + акценты</span>
+        <span>18 иллюстраций (5 серий)</span>
+        <span>22 CSS-приёма и карточки</span>
       </div>
     </div>
   </section>
@@ -1740,6 +1908,114 @@ body {
       </article>
     </div>
 
+    <div class="type-group-title">Серия C · Швейцарская синяя ризография (WebP, 32–37 КБ · под кобальт P1, сланец P5, пудру P6)</div>
+    <div class="illus-grid-4">
+      <article class="illus-card">
+        <div class="illus-media" style="background:#FBF9EE;"><img src="graphics/c-open-book.webp" alt="Раскрытая книга"></div>
+        <div class="illus-meta">
+          <strong>Раскрытая книга</strong>
+          <span>ABT · образование / заметки</span>
+          <div class="illus-file">graphics/c-open-book.webp</div>
+        </div>
+      </article>
+      <article class="illus-card">
+        <div class="illus-media" style="background:#FBF9EE;"><img src="graphics/c-park-path.webp" alt="Дорожка в парке"></div>
+        <div class="illus-meta">
+          <strong>Дорожка в парке</strong>
+          <span>PRO · этапы и темп работы</span>
+          <div class="illus-file">graphics/c-park-path.webp</div>
+        </div>
+      </article>
+      <article class="illus-card">
+        <div class="illus-media" style="background:#FBF9EE;"><img src="graphics/c-table-lamp.webp" alt="Настольная лампа"></div>
+        <div class="illus-meta">
+          <strong>Настольная лампа</strong>
+          <span>FP · формат встреч</span>
+          <div class="illus-file">graphics/c-table-lamp.webp</div>
+        </div>
+      </article>
+      <article class="illus-card">
+        <div class="illus-media" style="background:#FBF9EE;"><img src="graphics/c-window-shadow.webp" alt="Окно и тень"></div>
+        <div class="illus-meta">
+          <strong>Окно и тень</strong>
+          <span>HELP / APP · ясность</span>
+          <div class="illus-file">graphics/c-window-shadow.webp</div>
+        </div>
+      </article>
+    </div>
+
+    <div class="type-group-title">Серия D · Винная линогравюра / книжный эстамп (WebP, 38–40 КБ · под винный P2, бумагу P3, монохром P7)</div>
+    <div class="illus-grid-4">
+      <article class="illus-card">
+        <div class="illus-media" style="background:#FBF6E8;"><img src="graphics/d-armchair.webp" alt="Кресло-линогравюра"></div>
+        <div class="illus-meta">
+          <strong>Глубокое кресло</strong>
+          <span>FP · очный кабинет</span>
+          <div class="illus-file">graphics/d-armchair.webp</div>
+        </div>
+      </article>
+      <article class="illus-card">
+        <div class="illus-media" style="background:#FBF6E8;"><img src="graphics/d-coffee-cup.webp" alt="Чашка на блюдце"></div>
+        <div class="illus-meta">
+          <strong>Чашка на блюдце</strong>
+          <span>APP · первая встреча</span>
+          <div class="illus-file">graphics/d-coffee-cup.webp</div>
+        </div>
+      </article>
+      <article class="illus-card">
+        <div class="illus-media" style="background:#FBF6E8;"><img src="graphics/d-notebook.webp" alt="Блокнот с закладкой"></div>
+        <div class="illus-meta">
+          <strong>Блокнот с закладкой</strong>
+          <span>ABT · о психологе</span>
+          <div class="illus-file">graphics/d-notebook.webp</div>
+        </div>
+      </article>
+      <article class="illus-card">
+        <div class="illus-media" style="background:#FBF6E8;"><img src="graphics/d-quince-branch.webp" alt="Ветка айвы в вазе"></div>
+        <div class="illus-meta">
+          <strong>Ветка айвы</strong>
+          <span>QTE · спокойная пауза</span>
+          <div class="illus-file">graphics/d-quince-branch.webp</div>
+        </div>
+      </article>
+    </div>
+
+    <div class="type-group-title">Серия E · Мягкая журнальная пастель, пудра + олива (WebP, 29–34 КБ · под мох P4, пудру P6, глину P3)</div>
+    <div class="illus-grid-4">
+      <article class="illus-card">
+        <div class="illus-media" style="background:#F5DDD8;"><img src="graphics/e-evening-door.webp" alt="Приоткрытая дверь со светом"></div>
+        <div class="illus-meta">
+          <strong>Вечерняя дверь</strong>
+          <span>FP · вход в работу</span>
+          <div class="illus-file">graphics/e-evening-door.webp</div>
+        </div>
+      </article>
+      <article class="illus-card">
+        <div class="illus-media" style="background:#F5DDD8;"><img src="graphics/e-sunlit-stairs.webp" alt="Солнечные ступени"></div>
+        <div class="illus-meta">
+          <strong>Солнечные ступени</strong>
+          <span>PRO · шаги терапии</span>
+          <div class="illus-file">graphics/e-sunlit-stairs.webp</div>
+        </div>
+      </article>
+      <article class="illus-card">
+        <div class="illus-media" style="background:#F5DDD8;"><img src="graphics/e-window-curtain.webp" alt="Окно и лёгкая занавеска"></div>
+        <div class="illus-meta">
+          <strong>Окно и воздух</strong>
+          <span>HELP / QTE · лёгкость</span>
+          <div class="illus-file">graphics/e-window-curtain.webp</div>
+        </div>
+      </article>
+      <article class="illus-card">
+        <div class="illus-media" style="background:#F5DDD8;"><img src="graphics/e-linen-towel.webp" alt="Умывальник и льняное полотенце"></div>
+        <div class="illus-meta">
+          <strong>Тихая забота</strong>
+          <span>Точечно · отдых и пауза</span>
+          <div class="illus-file">graphics/e-linen-towel.webp</div>
+        </div>
+      </article>
+    </div>
+
     <div class="type-group-title">Живые микроакценты кодом (CSS / лаконичный SVG · 1–2 на страницу)</div>
     <div class="accents-grid">
       <div class="accent-card">
@@ -1764,6 +2040,141 @@ body {
         <div class="grain-demo">Тёплая поверхность с деликатным зерном снимает «пластиковость» экрана.</div>
         <div style="font-size:12px; color:var(--ui-muted);">Для тёплых палитр P2, P3, P4, P6, P7.</div>
       </div>
+    </div>
+  </section>
+
+  <!-- 4B. 10 ЖИВЫХ РЕДАКЦИОННЫХ CSS-ПРИЁМОВ («МЕЖДУ СТРОК») -->
+  <section class="section" id="editorial">
+    <div class="section-head">
+      <div>
+        <div class="kicker">Коллекция «Между строк» · чистый HTML + CSS</div>
+        <h2>10 живых редакционных приёмов (брать 1–2 как «изюминку»)</h2>
+      </div>
+      <p class="section-note">Отобрано из прогонов внешних моделей и адаптировано под локальные шрифты Mini. Каждый приём говорит про живого человека и снимает тревогу до записи.</p>
+    </div>
+
+    <div class="patterns-grid">
+      <article class="pat-card">
+        <div class="pat-head"><strong>01 · Два листа</strong><span>ABT · заметка из практики</span></div>
+        <div class="pat-body" style="background:#FFFCF3; padding:26px;">
+          <div class="ed-slips">
+            <div style="font-family:var(--ui-mono); font-size:11px; color:#A34327; margin-bottom:6px;">ИЗ МОЕЙ ПРАКТИКИ</div>
+            <div style="font-family:'Prata',serif; font-size:21px; margin-bottom:8px; color:#292922;">Я иногда переспрашиваю</div>
+            <div style="font-size:13px; color:#615F52;">Например, что для вас значит «у нас дома всё нормально». У каждого дома своё «нормально», и мне важно услышать ваше.</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="pat-card">
+        <div class="pat-head"><strong>02 · Письмо до встречи</strong><span>FP / PRO · снятие тревоги</span></div>
+        <div class="pat-body" style="background:#FBF8F3;">
+          <div class="ed-letter">
+            <div style="font-family:var(--ui-mono); font-size:11px; color:#A34327; margin-bottom:6px;">ПЕРЕД ПЕРВОЙ ВСТРЕЧЕЙ</div>
+            <div style="font-family:'Prata',serif; font-size:21px; margin-bottom:8px; color:#2E1F18;">Здравствуйте, это Елена.</div>
+            <div style="font-size:13px; color:#665349; margin-bottom:10px;">Нужно ли что-то готовить? Можно захватить заметки из телефона — а можно просто прийти и начать с того, как прошёл день.</div>
+            <div style="font-family:'Spectral',serif; font-style:italic; font-size:16px; color:#2E1F18;">До среды, Елена</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="pat-card">
+        <div class="pat-head"><strong>03 · Штамп на талоне</strong><span>FP · длительность</span></div>
+        <div class="pat-body" style="background:#F6F1E7;">
+          <div class="ed-ticket">
+            <div>
+              <div style="font-family:'Prata',serif; font-size:21px; margin-bottom:6px; color:#2E1F18;">Час в календаре</div>
+              <div style="font-size:13px; color:#665349;">Сам разговор длится 50 минут. Ещё десять минут оставляю на тихую паузу после звонка.</div>
+            </div>
+            <div class="ed-stamp"><strong>50</strong><span>минут</span></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="pat-card">
+        <div class="pat-head"><strong>04 · Линейка с засечкой</strong><span>APP · право на темп</span></div>
+        <div class="pat-body" style="background:#F5F4F0;">
+          <div style="font-family:'Prata',serif; font-size:21px; color:#181817;">Здесь притормозим?</div>
+          <div class="ed-ruler" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <div style="display:flex; justify-content:space-between; font-family:var(--ui-mono); font-size:11px; color:#555450; margin-bottom:10px;"><span>ПАУЗА</span><span>ПРОДОЛЖИМ</span></div>
+          <div style="font-size:13px; color:#555450;">Если вопрос застал врасплох — мы можем помолчать, вернуться на шаг назад или отложить тему.</div>
+        </div>
+      </article>
+
+      <article class="pat-card">
+        <div class="pat-head"><strong>05 · Разворот на сгибе</strong><span>HELP · внутренний конфликт</span></div>
+        <div class="pat-body" style="background:#FAF9F6;">
+          <div class="ed-hinge">
+            <div class="ed-wing">
+              <span style="font-family:var(--ui-mono); font-size:11px; color:#4A5E69;">ВСЛУХ</span>
+              <div style="font-family:'Spectral',serif; font-size:20px; line-height:1.2; color:#0E2430;">«Конечно, оставайся».</div>
+            </div>
+            <div class="ed-wing is-dark">
+              <span style="font-family:var(--ui-mono); font-size:11px; color:#AEBDC5;">ПРО СЕБЯ</span>
+              <div style="font-family:'Spectral',serif; font-size:20px; line-height:1.2;">«Я так хотела побыть одна».</div>
+            </div>
+          </div>
+          <div style="font-size:13px; color:#4A5E69; margin-top:10px;">Как уместить в одном разговоре и радость от встречи, и желание закрыть за гостями дверь?</div>
+        </div>
+      </article>
+
+      <article class="pat-card">
+        <div class="pat-head"><strong>06 · Сценическая ремарка</strong><span>FP / APP · живой диалог</span></div>
+        <div class="pat-body" style="background:#1E40D8; color:#FFFFFF;">
+          <div style="font-family:'Spectral',serif; font-size:22px; line-height:1.22;">«Я всю дорогу знала, что скажу. А теперь забыла».</div>
+          <div class="ed-aside">(Пауза. Чашка тихо звякает о блюдце.)</div>
+          <div style="font-family:var(--ui-mono); font-size:11px; opacity:0.8; margin-bottom:4px;">ПСИХОЛОГ</div>
+          <div style="font-size:14px;">Давайте посидим. Можно не вспоминать слово в слово.</div>
+        </div>
+      </article>
+
+      <article class="pat-card">
+        <div class="pat-head"><strong>07 · Слово на оси (конкорданс)</strong><span>HELP · узнавание</span></div>
+        <div class="pat-body" style="background:#F8F9FB;">
+          <div style="font-family:'Inter Tight',sans-serif; font-size:20px; font-weight:500; color:#111C33;">Кому я обещала?</div>
+          <ul class="ed-concord">
+            <li><span>К вечеру</span><b>надо</b><span>ответить всем</span></li>
+            <li><span>В выходной</span><b>надо</b><span>заехать к маме</span></li>
+            <li><span>В отпуске</span><b>надо</b><span>быть на связи</span></li>
+          </ul>
+          <div style="font-size:13px; color:#475570;">Выберем одно «надо» и посмотрим, откуда взялась эта договорённость.</div>
+        </div>
+      </article>
+
+      <article class="pat-card">
+        <div class="pat-head"><strong>08 · Редакторская правка (кликабельно)</strong><span>APP · нативный &lt;details&gt;</span></div>
+        <div class="pat-body" style="background:#F8F9FB;">
+          <div style="font-family:'Inter Tight',sans-serif; font-size:20px; font-weight:500; color:#111C33; margin-bottom:10px;">Подберём слова поточнее</div>
+          <details class="ed-rev" open>
+            <summary>
+              <span class="draft">«Я ужасная подруга».</span>
+              <span class="act"><span class="act-open">Найти конкретный эпизод ↓</span><span class="act-close">Вернуться к первой фразе ↑</span></span>
+            </summary>
+            <p>«Вчера Лена звонила три раза, и я не взяла трубку». Вот здесь можно остановиться — что вы почувствовали, увидев её имя на экране?</p>
+          </details>
+        </div>
+      </article>
+
+      <article class="pat-card">
+        <div class="pat-head"><strong>09 · Выделенный день недели</strong><span>FP · регулярность</span></div>
+        <div class="pat-body" style="background:#F8F9FB;">
+          <div style="font-family:'Inter Tight',sans-serif; font-size:20px; font-weight:500; color:#111C33;">По вторникам, в шесть</div>
+          <div class="ed-week">
+            <span>Пн<b>2</b></span><span class="chosen">Вт<b>3</b></span><span>Ср<b>4</b></span><span>Чт<b>5</b></span><span>Пт<b>6</b></span><span>Сб<b>7</b></span><span>Вс<b>8</b></span>
+          </div>
+          <div style="font-size:13px; color:#475570;">При регулярной работе закрепляем постоянное время — в конце встречи достаточно сказать «до вторника».</div>
+        </div>
+      </article>
+
+      <article class="pat-card">
+        <div class="pat-head"><strong>10 · Нить разговора</strong><span>PRO / APP · тёмная полоса</span></div>
+        <div class="pat-body" style="background:#283324; color:#F1EEE4;">
+          <ol class="ed-steps">
+            <li><strong style="display:block; font-size:15px; margin-bottom:2px;">С чего начнём</strong><span style="color:#C2CCB9;">Что привело вас именно сейчас?</span></li>
+            <li><strong style="display:block; font-size:15px; margin-bottom:2px;">Где задержимся</strong><span style="color:#C2CCB9;">Выберем один эпизод и разберём, что в нём задело.</span></li>
+            <li><strong style="display:block; font-size:15px; margin-bottom:2px;">Что заберёте с собой</strong><span style="color:#C2CCB9;">Оставим несколько минут на ваши впечатления.</span></li>
+          </ol>
+        </div>
+      </article>
     </div>
   </section>
 

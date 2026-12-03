@@ -52,4 +52,4 @@ node docs/mini/tools/check-site.js --client <файл.html>
 2. `git rebase origin/main`
 3. `git push origin HEAD:main` (без `--force`)
 4. Сверить `git rev-parse HEAD` и `git ls-remote origin refs/heads/main` — писать «запушено» только при совпадении.
-Если среда (например, GitHub-прокси Antigravity или ChatGPT Work) возвращает 403 на прямой push в `main`, запушить ветку и открыть PR в `main`.
+Если среда (например, GitHub-прокси Antigravity или ChatGPT Work) возвращает 403 на прямой push в `main` — запушить ветку, открыть PR в `main` и **самостоятельно смержить его** (`gh pr merge <PR> --merge --delete-branch`), затем синхронизировать локальный `main` (`git checkout main && git pull --ff-only`) и сверить хеш с `origin/main`. Владелице не нужно мержить PR вручную.

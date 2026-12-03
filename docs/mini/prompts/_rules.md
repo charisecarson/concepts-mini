@@ -59,5 +59,5 @@
 ## Git
 Коммиты короткие, на английском. После работы:
 `git fetch origin main && git rebase origin/main && git push origin HEAD:main` (без `--force`).
-Сверить `git rev-parse HEAD` и `git ls-remote origin refs/heads/main`: писать «запушено» только при совпадении. Если права среды запрещают прямой push в `main` (например, в некоторых конфигурациях ChatGPT Work / Codex), запушить ветку и открыть PR в `main`.
+Сверить `git rev-parse HEAD` и `git ls-remote origin refs/heads/main`: писать «запушено» только при совпадении. Если права среды запрещают прямой push в `main` (HTTP 403) — запушить ветку, открыть PR в `main` и **самостоятельно смержить его** (`gh pr merge <PR> --merge --delete-branch`), затем переключиться на `main`, сделать `git pull --ff-only` и сверить хеш с `origin/main`.
 Менять только файлы своей задачи. При HTTP 429 подождать 5 секунд и повторить один раз.
