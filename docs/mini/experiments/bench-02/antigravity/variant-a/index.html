@@ -1,0 +1,1974 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Елена Соколова — психолог-консультант · Екатеринбург и онлайн</title>
+  <meta name="description" content="Индивидуальные консультации для взрослых: тревога, перфекционизм, выгорание, границы и сложные решения. Подход ACT, онлайн и в центре Екатеринбурга.">
+  <style>
+    @font-face {
+      font-family: 'Golos Text';
+      src: url('../../../../demos/assets/fonts/golos-text-cyrillic-wght-normal.woff2') format('woff2');
+      font-weight: 400 700;
+      font-style: normal;
+      font-display: swap;
+      unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+    }
+    @font-face {
+      font-family: 'Golos Text';
+      src: url('../../../../demos/assets/fonts/golos-text-latin-wght-normal.woff2') format('woff2');
+      font-weight: 400 700;
+      font-style: normal;
+      font-display: swap;
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+    @font-face {
+      font-family: 'IBM Plex Mono';
+      src: url('../../../../demos/assets/fonts/ibm-plex-mono-cyrillic-400-normal.woff2') format('woff2');
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+      unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+    }
+    @font-face {
+      font-family: 'IBM Plex Mono';
+      src: url('../../../../demos/assets/fonts/ibm-plex-mono-latin-400-normal.woff2') format('woff2');
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+    @font-face {
+      font-family: 'IBM Plex Mono';
+      src: url('../../../../demos/assets/fonts/ibm-plex-mono-cyrillic-500-normal.woff2') format('woff2');
+      font-weight: 500;
+      font-style: normal;
+      font-display: swap;
+      unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+    }
+    @font-face {
+      font-family: 'IBM Plex Mono';
+      src: url('../../../../demos/assets/fonts/ibm-plex-mono-latin-500-normal.woff2') format('woff2');
+      font-weight: 500;
+      font-style: normal;
+      font-display: swap;
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+
+    :root {
+      --bg: #FAF9F6;
+      --surface: #ECECE7;
+      --ink: #0E2430;
+      --muted: #4A5E69;
+      --accent: #164659;
+      --accent-warm: #C8A977;
+      --on-accent: #FFFFFF;
+      --line: #D7DAD9;
+      --dark-bg: #0B2431;
+      --dark-ink: #F2F0EC;
+      --dark-muted: #AEBDC5;
+      --dark-line: #214050;
+
+      --font-sans: 'Golos Text', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+
+      --t1: 14px;
+      --t2: 16px;
+      --t3: 20px;
+      --t4: 25px;
+      --t5: 36px;
+      --t6: 50px;
+
+      --r-photo: 0px;
+      --r-card: 2px;
+      --r-btn: 3px;
+      --r-stamp: 2px;
+
+      --container: 1160px;
+      --gutter: 32px;
+      --section-y: 88px;
+    }
+
+    @media (max-width: 760px) {
+      :root {
+        --t1: 14px;
+        --t2: 15px;
+        --t3: 18px;
+        --t4: 21px;
+        --t5: 26px;
+        --t6: 33px;
+        --gutter: 20px;
+        --section-y: 56px;
+      }
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: var(--t2);
+      font-weight: 400;
+      line-height: 1.55;
+      font-synthesis: none;
+      overflow-x: clip;
+    }
+
+    img, svg {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    .band-dark :focus-visible,
+    .price-card-c4 :focus-visible {
+      outline-color: var(--accent-warm);
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container);
+      margin-inline: auto;
+      padding-inline: var(--gutter);
+    }
+
+    .mono {
+      font-family: var(--font-mono);
+      font-size: var(--t1);
+      font-variant-numeric: tabular-nums;
+      letter-spacing: 0.01em;
+    }
+
+    .num {
+      font-variant-numeric: tabular-nums;
+    }
+
+    h1, h2, h3 {
+      margin: 0;
+      font-family: var(--font-sans);
+      color: var(--ink);
+      font-style: normal;
+      text-wrap: balance;
+    }
+
+    h1 {
+      font-size: var(--t6);
+      font-weight: 500;
+      line-height: 1.08;
+      letter-spacing: -0.025em;
+    }
+
+    h2 {
+      font-size: var(--t5);
+      font-weight: 500;
+      line-height: 1.12;
+      letter-spacing: -0.02em;
+    }
+
+    h3 {
+      font-size: var(--t3);
+      font-weight: 500;
+      line-height: 1.25;
+      letter-spacing: -0.01em;
+    }
+
+    p {
+      margin: 0;
+    }
+
+    /* Buttons & links */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-height: 46px;
+      padding: 11px 22px;
+      border: 1px solid var(--accent);
+      border-radius: var(--r-btn);
+      background: var(--accent);
+      color: var(--on-accent);
+      font-family: var(--font-sans);
+      font-size: var(--t1);
+      font-weight: 500;
+      line-height: 1.2;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background-color 0.16s ease, border-color 0.16s ease;
+    }
+
+    .btn:hover {
+      background: var(--ink);
+      border-color: var(--ink);
+    }
+
+    .btn-light {
+      background: var(--dark-ink);
+      border-color: var(--dark-ink);
+      color: var(--dark-bg);
+    }
+
+    .btn-light:hover {
+      background: var(--accent-warm);
+      border-color: var(--accent-warm);
+      color: var(--dark-bg);
+    }
+
+    .link-under {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      font-size: var(--t1);
+      font-weight: 500;
+      color: var(--ink);
+      text-decoration: underline;
+      text-underline-offset: 5px;
+      text-decoration-thickness: 1px;
+      text-decoration-color: var(--muted);
+      transition: color 0.16s ease, text-decoration-color 0.16s ease;
+    }
+
+    .link-under:hover {
+      color: var(--accent);
+      text-decoration-color: var(--accent);
+    }
+
+    /* Header */
+    .site-header {
+      border-bottom: 1px solid var(--line);
+      background: var(--bg);
+      position: relative;
+      z-index: 20;
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      min-height: 64px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 12px;
+      text-decoration: none;
+      min-height: 44px;
+      padding-block: 10px;
+    }
+
+    .brand-name {
+      font-size: var(--t2);
+      font-weight: 600;
+      letter-spacing: -0.01em;
+    }
+
+    .brand-role {
+      font-family: var(--font-mono);
+      font-size: var(--t1);
+      color: var(--muted);
+    }
+
+    .nav-desktop {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+    }
+
+    .nav-desktop a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      font-size: var(--t1);
+      color: var(--muted);
+      text-decoration: none;
+      transition: color 0.16s ease;
+    }
+
+    .nav-desktop a:hover {
+      color: var(--ink);
+    }
+
+    .nav-desktop .nav-cta {
+      padding: 0 16px;
+      border: 1px solid var(--ink);
+      border-radius: var(--r-btn);
+      color: var(--ink);
+      font-weight: 500;
+    }
+
+    .nav-desktop .nav-cta:hover {
+      background: var(--ink);
+      color: var(--on-accent);
+    }
+
+    .nav-mobile {
+      display: none;
+      position: relative;
+    }
+
+    .nav-mobile summary {
+      list-style: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 0 14px;
+      border: 1px solid var(--line);
+      border-radius: var(--r-btn);
+      font-family: var(--font-mono);
+      font-size: var(--t1);
+      color: var(--ink);
+      background: var(--bg);
+      cursor: pointer;
+    }
+
+    .nav-mobile summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .nav-mobile-panel {
+      position: absolute;
+      right: 0;
+      top: calc(100% + 8px);
+      width: min(280px, calc(100vw - 40px));
+      background: var(--bg);
+      border: 1px solid var(--ink);
+      padding: 8px 0;
+      z-index: 40;
+    }
+
+    .nav-mobile-panel a {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 44px;
+      padding: 10px 18px;
+      font-size: var(--t1);
+      text-decoration: none;
+      color: var(--ink);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .nav-mobile-panel a:last-child {
+      border-bottom: none;
+      font-weight: 500;
+      color: var(--accent);
+    }
+
+    @media (max-width: 900px) {
+      .nav-desktop,
+      .brand-role {
+        display: none;
+      }
+      .nav-mobile {
+        display: block;
+      }
+      .header-inner {
+        min-height: 56px;
+      }
+    }
+
+    /* TOP-5 Hero (Pattern 3: Asymmetric Typographic Poster) */
+    .hero {
+      padding: 40px 0 44px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.38fr) minmax(260px, 340px);
+      gap: 48px;
+      align-items: end;
+    }
+
+    .hero-copy {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .stamp-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .practice-stamp {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 6px 12px;
+      border: 1px solid var(--ink);
+      border-radius: var(--r-stamp);
+      font-family: var(--font-mono);
+      font-size: var(--t1);
+      color: var(--ink);
+      background: var(--bg);
+    }
+
+    .practice-stamp-dot {
+      width: 6px;
+      height: 6px;
+      background: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .hero-meta-note {
+      font-family: var(--font-mono);
+      font-size: var(--t1);
+      color: var(--muted);
+    }
+
+    .hero-lower {
+      padding-top: 22px;
+      border-top: 1px solid var(--line);
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 24px 32px;
+      align-items: end;
+    }
+
+    .hero-lead {
+      max-width: 48ch;
+      color: var(--muted);
+      font-size: var(--t2);
+      line-height: 1.55;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px 22px;
+    }
+
+    /* Architectural photo placeholders */
+    .photo-frame {
+      margin: 0;
+      position: relative;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--r-photo);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 16px;
+    }
+
+    .photo-frame--portrait {
+      aspect-ratio: 3 / 4;
+      width: 100%;
+    }
+
+    .photo-frame--office {
+      aspect-ratio: 4 / 5;
+      width: 100%;
+    }
+
+    .photo-frame::before {
+      content: "";
+      position: absolute;
+      inset: 12px;
+      border: 1px solid var(--line);
+      pointer-events: none;
+    }
+
+    .photo-frame-top {
+      position: relative;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: var(--font-mono);
+      font-size: var(--t1);
+      color: var(--muted);
+      padding: 4px 6px;
+    }
+
+    .photo-frame-axis {
+      position: relative;
+      align-self: center;
+      width: 56px;
+      height: 1px;
+      background: var(--accent-warm);
+    }
+
+    .photo-frame-caption {
+      position: relative;
+      padding: 4px 6px;
+      font-size: var(--t1);
+      color: var(--muted);
+      line-height: 1.4;
+    }
+
+    @media (max-height: 700px) and (min-width: 761px) {
+      .hero {
+        padding: 22px 0 26px;
+      }
+      .hero-grid {
+        grid-template-columns: minmax(0, 1.45fr) 290px;
+        gap: 36px;
+      }
+      .hero-copy {
+        gap: 16px;
+      }
+      .hero-lower {
+        padding-top: 16px;
+      }
+      .photo-frame--portrait {
+        max-height: 390px;
+      }
+    }
+
+    @media (max-width: 980px) {
+      .hero-lower {
+        grid-template-columns: 1fr;
+        gap: 18px;
+      }
+    }
+
+    .hero-mobile-note {
+      display: none;
+      font-family: var(--font-mono);
+      font-size: var(--t1);
+      color: var(--muted);
+      line-height: 1.45;
+    }
+
+    @media (max-width: 760px) {
+      .hero {
+        padding: 18px 0 22px;
+      }
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+      .hero-copy {
+        gap: 14px;
+      }
+      .hero-meta-note {
+        display: none;
+      }
+      .hero-lower {
+        padding-top: 14px;
+        gap: 14px;
+      }
+      .hero-actions {
+        gap: 10px 18px;
+      }
+      .hero-portrait-wrap {
+        order: -1;
+        display: flex;
+        align-items: flex-end;
+        gap: 14px;
+      }
+      .photo-frame--portrait {
+        width: 92px;
+        flex-shrink: 0;
+        padding: 8px;
+      }
+      .photo-frame--portrait::before {
+        inset: 5px;
+      }
+      .photo-frame--portrait .photo-frame-top,
+      .photo-frame--portrait .photo-frame-caption {
+        display: none;
+      }
+      .hero-mobile-note {
+        display: block;
+      }
+    }
+
+    /* Section scaffold */
+    .section {
+      padding-block: var(--section-y);
+    }
+
+    .section--surface {
+      background: var(--surface);
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .section-head {
+      display: grid;
+      grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+      gap: 24px 48px;
+      align-items: start;
+      margin-bottom: 44px;
+    }
+
+    .section-label {
+      font-family: var(--font-mono);
+      font-size: var(--t1);
+      color: var(--muted);
+      padding-top: 8px;
+    }
+
+    .section-title-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .section-intro {
+      max-width: 58ch;
+      color: var(--muted);
+      font-size: var(--t2);
+    }
+
+    @media (max-width: 820px) {
+      .section-head {
+        grid-template-columns: 1fr;
+        gap: 10px;
+        margin-bottom: 28px;
+      }
+      .section-label {
+        padding-top: 0;
+      }
+    }
+
+    /* HELP-2 (Pattern 4: Margin topic + client words) */
+    .help-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      border-top: 1px solid var(--line);
+    }
+
+    .help-item {
+      display: grid;
+      grid-template-columns: 56px minmax(180px, 3.4fr) minmax(0, 8fr);
+      gap: 12px 32px;
+      align-items: baseline;
+      padding: 22px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .help-idx {
+      font-family: var(--font-mono);
+      font-size: var(--t1);
+      color: var(--accent);
+      font-weight: 500;
+    }
+
+    .help-topic {
+      font-size: var(--t3);
+      font-weight: 500;
+      color: var(--ink);
+      line-height: 1.3;
+    }
+
+    .help-desc {
+      max-width: 58ch;
+      color: var(--muted);
+      font-size: var(--t2);
+    }
+
+    .help-limits {
+      margin-top: 28px;
+      display: grid;
+      grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+      gap: 12px 48px;
+      padding-top: 20px;
+      border-top: 1px solid var(--ink);
+    }
+
+    .help-limits-title {
+      font-family: var(--font-mono);
+      font-size: var(--t1);
+      font-weight: 500;
+      color: var(--ink);
+    }
+
+    .help-limits-text {
+      max-width: 60ch;
+      font-size: var(--t1);
+      color: var(--muted);
+      line-height: 1.55;
+    }
+
+    @media (max-width: 820px) {
+      .help-item {
+        grid-template-columns: 40px minmax(0, 1fr);
+        gap: 6px 14px;
+        padding: 18px 0;
+      }
+      .help-desc {
+        grid-column: 2;
+      }
+      .help-limits {
+        grid-template-columns: 1fr;
+        gap: 8px;
+      }
+    }
+
+    /* APP-4 (Pattern 6 + Series B illustration + C3 Paper Note cards) */
+    .app-top {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(240px, 320px);
+      gap: 36px 56px;
+      align-items: center;
+      margin-bottom: 44px;
+    }
+
+    .app-text-col {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      max-width: 58ch;
+    }
+
+    .app-method-tag {
+      font-family: var(--font-mono);
+      font-size: var(--t1);
+      color: var(--accent);
+      font-weight: 500;
+    }
+
+    .app-avoid {
+      padding-top: 14px;
+      border-top: 1px solid var(--line);
+      font-size: var(--t1);
+      color: var(--muted);
+    }
+
+    .editorial-figure {
+      margin: 0;
+      background: var(--bg);
+      border: 1px solid var(--line);
+      padding: 14px;
+    }
+
+    .editorial-figure img {
+      width: 100%;
+      height: auto;
+      mix-blend-mode: multiply;
+    }
+
+    .editorial-figure figcaption {
+      margin-top: 10px;
+      padding-top: 8px;
+      border-top: 1px solid var(--line);
+      font-family: var(--font-mono);
+      font-size: var(--t1);
+      color: var(--muted);
+    }
+
+    .principles-grid {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .card-c3 {
+      background: var(--bg);
+      border: 1px solid var(--line);
+      border-radius: var(--r-card);
+      padding: 24px 26px 26px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .card-c3-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--line);
+      font-family: var(--font-mono);
+      font-size: var(--t1);
+      color: var(--accent);
+    }
+
+    .card-c3 p {
+      color: var(--muted);
+      max-width: 46ch;
+    }
+
+    @media (max-width: 820px) {
+      .app-top {
+        grid-template-columns: 1fr;
+        gap: 24px;
+        margin-bottom: 32px;
+      }
+      .editorial-figure {
+        max-width: 300px;
+      }
+      .principles-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+      }
+      .card-c3 {
+        padding: 20px;
+      }
+    }
+
+    /* Dark Interlude Band (Pattern 10: First Meeting + Margin Note with brass line) */
+    .band-dark {
+      background: var(--dark-bg);
+      color: var(--dark-ink);
+      padding-block: 72px;
+    }
+
+    .band-dark h2 {
+      color: var(--dark-ink);
+    }
+
+    .first-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.85fr);
+      gap: 36px 64px;
+      align-items: end;
+    }
+
+    .first-main {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .brass-label {
+      font-family: var(--font-mono);
+      font-size: var(--t1);
+      color: var(--accent-warm);
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brass-label::before {
+      content: "";
+      width: 24px;
+      height: 1px;
+      background: var(--accent-warm);
+      flex-shrink: 0;
+    }
+
+    .first-desc {
+      max-width: 52ch;
+      color: var(--dark-muted);
+      font-size: var(--t2);
+    }
+
+    .first-actions {
+      padding-top: 8px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 16px 24px;
+    }
+
+    .first-window {
+      font-family: var(--font-mono);
+      font-size: var(--t1);
+      color: var(--dark-muted);
+    }
+
+    .margin-note {
+      border-left: 2px solid var(--accent-warm);
+      padding: 6px 0 6px 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .margin-note-label {
+      font-family: var(--font-mono);
+      font-size: var(--t1);
+      color: var(--accent-warm);
+    }
+
+    .margin-note p {
+      font-size: var(--t1);
+      color: var(--dark-ink);
+      line-height: 1.55;
+      max-width: 38ch;
+    }
+
+    @media (max-width: 820px) {
+      .band-dark {
+        padding-block: 52px;
+      }
+      .first-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+      }
+      .margin-note {
+        padding-left: 16px;
+      }
+    }
+
+    /* ABT-2 (Pattern 8: Bio in two scales + Education table + details) */
+    .about-top {
+      display: grid;
+      grid-template-columns: minmax(0, 1.25fr) minmax(260px, 360px);
+      gap: 36px 56px;
+      align-items: start;
+      margin-bottom: 52px;
+    }
+
+    .about-copy {
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+
+    .about-intro {
+      font-size: var(--t3);
+      line-height: 1.42;
+      color: var(--ink);
+      max-width: 44ch;
+    }
+
+    .about-quote {
+      margin: 0;
+      padding: 6px 0 6px 22px;
+      border-left: 2px solid var(--accent);
+      font-size: var(--t2);
+      color: var(--muted);
+      line-height: 1.6;
+      max-width: 52ch;
+    }
+
+    .about-facts {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 28px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
+      font-family: var(--font-mono);
+      font-size: var(--t1);
+      color: var(--ink);
+    }
+
+    .edu-block {
+      border-top: 1px solid var(--ink);
+      padding-top: 28px;
+    }
+
+    .edu-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px 24px;
+      margin-bottom: 20px;
+    }
+
+    .edu-note {
+      font-family: var(--font-mono);
+      font-size: var(--t1);
+      color: var(--muted);
+    }
+
+    .edu-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      border-top: 1px solid var(--line);
+    }
+
+    .edu-row {
+      display: grid;
+      grid-template-columns: 96px minmax(0, 1fr);
+      gap: 8px 32px;
+      padding: 16px 0;
+      border-bottom: 1px solid var(--line);
+      align-items: baseline;
+    }
+
+    .edu-year {
+      font-family: var(--font-mono);
+      font-size: var(--t1);
+      font-weight: 500;
+      color: var(--accent);
+    }
+
+    .edu-title {
+      font-weight: 500;
+      color: var(--ink);
+    }
+
+    .edu-org {
+      display: block;
+      margin-top: 2px;
+      font-size: var(--t1);
+      color: var(--muted);
+    }
+
+    .edu-more {
+      margin-top: 14px;
+    }
+
+    .edu-more summary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 44px;
+      font-family: var(--font-mono);
+      font-size: var(--t1);
+      color: var(--accent);
+      cursor: pointer;
+      list-style: none;
+    }
+
+    .edu-more summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .edu-more summary::before {
+      content: "+";
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 22px;
+      height: 22px;
+      border: 1px solid var(--line);
+      border-radius: var(--r-stamp);
+    }
+
+    .edu-more[open] summary::before {
+      content: "−";
+    }
+
+    .supervision-bar {
+      margin-top: 24px;
+      padding: 18px 22px;
+      background: var(--surface);
+      border-left: 2px solid var(--ink);
+      display: grid;
+      grid-template-columns: minmax(0, 3.5fr) minmax(0, 8.5fr);
+      gap: 8px 32px;
+      align-items: baseline;
+    }
+
+    .supervision-label {
+      font-family: var(--font-mono);
+      font-size: var(--t1);
+      color: var(--ink);
+      font-weight: 500;
+    }
+
+    .supervision-text {
+      font-size: var(--t1);
+      color: var(--muted);
+    }
+
+    @media (max-width: 820px) {
+      .about-top {
+        grid-template-columns: 1fr;
+        gap: 28px;
+        margin-bottom: 36px;
+      }
+      .photo-frame--office {
+        max-width: 340px;
+      }
+      .edu-row {
+        grid-template-columns: 64px minmax(0, 1fr);
+        gap: 6px 16px;
+      }
+      .supervision-bar {
+        grid-template-columns: 1fr;
+        padding: 16px;
+      }
+    }
+
+    /* FP-5 (Pattern 9 + C4 Contrast Card) */
+    .fp-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1.45fr) minmax(260px, 0.75fr);
+      gap: 36px 56px;
+      align-items: start;
+    }
+
+    .price-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .price-card-c4 {
+      background: var(--dark-bg);
+      color: var(--dark-ink);
+      border-radius: var(--r-card);
+      padding: 26px 28px;
+      margin-bottom: 12px;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 10px 24px;
+      align-items: start;
+    }
+
+    .price-card-c4 .price-name {
+      color: var(--dark-ink);
+    }
+
+    .price-card-c4 .price-note {
+      color: var(--dark-muted);
+    }
+
+    .price-card-c4 .price-duration {
+      color: var(--accent-warm);
+    }
+
+    .price-card-c4 .price-amount {
+      color: var(--dark-ink);
+    }
+
+    .price-row {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 8px 24px;
+      align-items: start;
+      padding: 22px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .price-row:nth-child(2) {
+      border-top: 1px solid var(--line);
+    }
+
+    .price-name {
+      font-size: var(--t3);
+      font-weight: 500;
+      color: var(--ink);
+      line-height: 1.3;
+    }
+
+    .price-note {
+      margin-top: 6px;
+      font-size: var(--t1);
+      color: var(--muted);
+      max-width: 48ch;
+    }
+
+    .price-right {
+      text-align: right;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      align-items: flex-end;
+    }
+
+    .price-amount {
+      font-size: var(--t4);
+      font-weight: 500;
+      color: var(--ink);
+      line-height: 1.15;
+      white-space: nowrap;
+    }
+
+    .price-duration {
+      font-family: var(--font-mono);
+      font-size: var(--t1);
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    .fp-aside {
+      border-top: 1px solid var(--ink);
+      padding-top: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .fp-terms {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .fp-terms li {
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--line);
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .fp-term-k {
+      font-family: var(--font-mono);
+      font-size: var(--t1);
+      color: var(--muted);
+    }
+
+    .fp-term-v {
+      font-size: var(--t1);
+      color: var(--ink);
+    }
+
+    .fp-date {
+      font-family: var(--font-mono);
+      font-size: var(--t1);
+      color: var(--muted);
+    }
+
+    @media (max-width: 860px) {
+      .fp-layout {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+    }
+
+    @media (max-width: 540px) {
+      .price-card-c4,
+      .price-row {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+      .price-card-c4 {
+        padding: 20px;
+      }
+      .price-right {
+        flex-direction: row;
+        align-items: baseline;
+        justify-content: space-between;
+        text-align: left;
+      }
+    }
+
+    /* CTA-4 (Pattern 12: Full-width action channel rows) */
+    .cta-channels {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      border-top: 1px solid var(--ink);
+    }
+
+    .cta-channel-link {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto auto;
+      gap: 8px 28px;
+      align-items: center;
+      min-height: 76px;
+      padding: 18px 0;
+      border-bottom: 1px solid var(--line);
+      text-decoration: none;
+      color: var(--ink);
+      transition: padding-left 0.16s ease, color 0.16s ease;
+    }
+
+    .cta-channel-link:hover {
+      color: var(--accent);
+      padding-left: 8px;
+    }
+
+    .cta-channel-action {
+      font-size: var(--t4);
+      font-weight: 500;
+      letter-spacing: -0.015em;
+    }
+
+    .cta-channel-detail {
+      font-family: var(--font-mono);
+      font-size: var(--t1);
+      color: var(--muted);
+    }
+
+    .cta-channel-arrow {
+      font-family: var(--font-mono);
+      font-size: var(--t3);
+      color: var(--accent);
+    }
+
+    .cta-meta-grid {
+      margin-top: 28px;
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+      gap: 20px 48px;
+      align-items: start;
+    }
+
+    .cta-hours {
+      font-size: var(--t1);
+      color: var(--muted);
+    }
+
+    .plt-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px 20px;
+      justify-content: flex-end;
+    }
+
+    .plt-label {
+      font-family: var(--font-mono);
+      font-size: var(--t1);
+      color: var(--muted);
+    }
+
+    @media (max-width: 760px) {
+      .cta-channel-link {
+        grid-template-columns: minmax(0, 1fr) auto;
+        gap: 4px 16px;
+        min-height: 68px;
+      }
+      .cta-channel-detail {
+        grid-column: 1;
+        order: 3;
+      }
+      .cta-channel-arrow {
+        grid-row: 1 / span 2;
+        grid-column: 2;
+      }
+      .cta-meta-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+      .plt-row {
+        justify-content: flex-start;
+      }
+    }
+
+    /* Footer FTR-2 */
+    .site-footer {
+      border-top: 1px solid var(--line);
+      background: var(--bg);
+      padding: 36px 0 44px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.9fr);
+      gap: 20px 48px;
+      font-size: var(--t1);
+      color: var(--muted);
+    }
+
+    .footer-col {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .footer-col--right {
+      align-items: flex-end;
+      text-align: right;
+    }
+
+    .footer-legal {
+      color: var(--ink);
+    }
+
+    .footer-link {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      color: var(--muted);
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    .footer-link:hover {
+      color: var(--ink);
+    }
+
+    @media (max-width: 760px) {
+      .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+      .footer-col--right {
+        align-items: flex-start;
+        text-align: left;
+      }
+    }
+
+    /* Cookie banner (mandatory for client sites) */
+    .cookie {
+      position: fixed;
+      left: 20px;
+      right: 20px;
+      bottom: 20px;
+      z-index: 60;
+      max-width: 640px;
+      margin-inline: auto;
+      background: var(--dark-bg);
+      color: var(--dark-ink);
+      border: 1px solid var(--dark-line);
+      border-radius: var(--r-card);
+      padding: 16px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px 20px;
+    }
+
+    .cookie[hidden] {
+      display: none;
+    }
+
+    .cookie-text {
+      font-size: var(--t1);
+      color: var(--dark-muted);
+      line-height: 1.45;
+    }
+
+    .cookie-text a {
+      color: var(--dark-ink);
+      text-underline-offset: 3px;
+    }
+
+    .cookie-btn {
+      flex-shrink: 0;
+      min-height: 44px;
+      padding: 0 18px;
+      border: 1px solid var(--dark-ink);
+      border-radius: var(--r-btn);
+      background: var(--dark-ink);
+      color: var(--dark-bg);
+      font-family: var(--font-sans);
+      font-size: var(--t1);
+      font-weight: 500;
+      cursor: pointer;
+    }
+
+    .cookie-btn:hover {
+      background: var(--accent-warm);
+      border-color: var(--accent-warm);
+    }
+
+    @media (max-width: 560px) {
+      .cookie {
+        left: 12px;
+        right: 12px;
+        bottom: 12px;
+        flex-direction: column;
+        align-items: stretch;
+        padding: 14px 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" data-field="brand_name">
+        <span class="brand-name">Елена Соколова</span>
+        <span class="brand-role">Психолог-консультант</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Основная навигация">
+        <a href="#help">Запросы</a>
+        <a href="#approach">Подход</a>
+        <a href="#about">О&nbsp;себе</a>
+        <a href="#prices">Цены</a>
+        <a href="#contacts">Контакты</a>
+        <a class="nav-cta" href="https://t.me/sokolova_psy_demo" target="_blank" rel="noopener">Написать</a>
+      </nav>
+
+      <details class="nav-mobile" id="mobile-menu">
+        <summary>Меню</summary>
+        <div class="nav-mobile-panel" role="navigation" aria-label="Мобильная навигация">
+          <a href="#help">Запросы</a>
+          <a href="#approach">Подход</a>
+          <a href="#about">О&nbsp;себе</a>
+          <a href="#prices">Формат и&nbsp;цены</a>
+          <a href="#contacts">Контакты</a>
+          <a href="https://t.me/sokolova_psy_demo" target="_blank" rel="noopener">Написать в&nbsp;Telegram →</a>
+        </div>
+      </details>
+    </div>
+  </header>
+
+  <main>
+    <!-- TOP-5: Асимметричный шрифтовой плакат -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="stamp-row">
+            <span class="practice-stamp" data-field="hero_stamp">
+              <span class="practice-stamp-dot" aria-hidden="true"></span>
+              Екатеринбург · Онлайн
+            </span>
+            <span class="hero-meta-note" data-field="hero_experience">Практика с&nbsp;2019&nbsp;года</span>
+          </div>
+
+          <h1 data-field="hero_title">Помогаю выйти из&nbsp;круга тревоги, выгорания и&nbsp;перфекционизма</h1>
+
+          <div class="hero-lower">
+            <p class="hero-lead" data-field="hero_lead">
+              Индивидуальные консультации для&nbsp;взрослых. Спокойная и&nbsp;структурная работа без&nbsp;давления — онлайн и&nbsp;в&nbsp;центре Екатеринбурга.
+            </p>
+            <div class="hero-actions">
+              <a class="btn" href="https://t.me/sokolova_psy_demo" target="_blank" rel="noopener" data-field="hero_cta">Написать в&nbsp;Telegram</a>
+              <a class="link-under" href="#prices">Формат и&nbsp;цены</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-portrait-wrap">
+          <figure class="photo-frame photo-frame--portrait" data-alt-field="hero_portrait_alt">
+            <!-- <img src="" alt="Елена Соколова, психолог-консультант" width="600" height="800"> -->
+            <div class="photo-frame-top">
+              <span>01</span>
+              <span>3:4</span>
+            </div>
+            <div class="photo-frame-axis" aria-hidden="true"></div>
+            <figcaption class="photo-frame-caption">Портрет Елены Соколовой · спокойный естественный свет</figcaption>
+          </figure>
+          <p class="hero-mobile-note">Психолог-консультант<br>Практика с&nbsp;2019&nbsp;года</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- HELP-2: Тема на полях + живые слова клиента -->
+    <section class="section" id="help">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-label">01 / Запросы</div>
+          <div class="section-title-wrap">
+            <h2 data-field="help_title">С&nbsp;чем ко&nbsp;мне приходят</h2>
+            <p class="section-intro" data-field="help_intro">
+              Работаю со&nbsp;взрослыми от&nbsp;25&nbsp;лет — чаще всего с&nbsp;руководителями, предпринимателями, специалистами творческих и&nbsp;IT-профессий.
+            </p>
+          </div>
+        </div>
+
+        <ol class="help-list" data-repeat="help_items">
+          <li class="help-item">
+            <span class="help-idx num">01</span>
+            <span class="help-topic" data-field="help_topic">Фоновая тревога</span>
+            <p class="help-desc" data-field="help_desc">Постоянное внутреннее напряжение и&nbsp;ожидание подвоха — даже когда объективно всё в&nbsp;порядке.</p>
+          </li>
+          <li class="help-item">
+            <span class="help-idx num">02</span>
+            <span class="help-topic" data-field="help_topic">Самозванец и&nbsp;перфекционизм</span>
+            <p class="help-desc" data-field="help_desc">Тяжело признавать свои результаты, страшно ошибиться и&nbsp;оказаться «недостаточно хорошим».</p>
+          </li>
+          <li class="help-item">
+            <span class="help-idx num">03</span>
+            <span class="help-topic" data-field="help_topic">Выгорание</span>
+            <p class="help-desc" data-field="help_desc">Потеря вкуса к&nbsp;работе: список задач состоит из&nbsp;«надо», но&nbsp;ничего не&nbsp;радует.</p>
+          </li>
+          <li class="help-item">
+            <span class="help-idx num">04</span>
+            <span class="help-topic" data-field="help_topic">Границы в&nbsp;общении</span>
+            <p class="help-desc" data-field="help_desc">Неловко отказывать, из-за чего постепенно накапливается тихая злость на&nbsp;близких и&nbsp;коллег.</p>
+          </li>
+          <li class="help-item">
+            <span class="help-idx num">05</span>
+            <span class="help-topic" data-field="help_topic">Сложные решения на&nbsp;развилке</span>
+            <p class="help-desc" data-field="help_desc">Смена карьеры, переезд или завершение отношений, которые уже изжили себя.</p>
+          </li>
+          <li class="help-item">
+            <span class="help-idx num">06</span>
+            <span class="help-topic" data-field="help_topic">Одиночество среди людей</span>
+            <p class="help-desc" data-field="help_desc">Вокруг много общения и&nbsp;деловых контактов, но&nbsp;мало настоящей близости.</p>
+          </li>
+        </ol>
+
+        <div class="help-limits">
+          <div class="help-limits-title">С&nbsp;чем не&nbsp;работаю</div>
+          <p class="help-limits-text" data-field="help_limits">
+            Химические зависимости, острые психиатрические состояния и&nbsp;работа с&nbsp;детьми до&nbsp;18&nbsp;лет. Если ваш запрос в&nbsp;этой области, порекомендую профильных коллег или врача-психиатра.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- APP-4: Глагол в начале строки + графика Серии B + карточки C3 -->
+    <section class="section section--surface" id="approach">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-label">02 / Подход</div>
+          <div class="section-title-wrap">
+            <h2 data-field="app_title">Как устроена работа</h2>
+          </div>
+        </div>
+
+        <div class="app-top">
+          <div class="app-text-col">
+            <div class="app-method-tag" data-field="app_method">Терапия принятия и&nbsp;ответственности (ACT)</div>
+            <p data-field="app_desc">
+              ACT не&nbsp;требует «выключить» тревогу или заставить себя думать позитивно. Вместо бесконечной борьбы с&nbsp;неприятными мыслями мы&nbsp;учимся замечать их, снижать их&nbsp;власть над&nbsp;вами и&nbsp;возвращать энергию в&nbsp;то, что действительно важно в&nbsp;вашей жизни.
+            </p>
+            <p class="app-avoid" data-field="app_avoid">
+              В&nbsp;работе нет эзотерики, «успешного успеха», менторского тона и&nbsp;обещаний изменить жизнь за&nbsp;три сессии.
+            </p>
+          </div>
+
+          <figure class="editorial-figure" data-alt-field="app_illustration_alt">
+            <img src="../../../../style-library/graphics/ink-unwinding-thread.svg" alt="Иллюстрация: запутанная линия постепенно выравнивается в спокойную прямую" width="420" height="315">
+            <figcaption>От&nbsp;внутреннего шума — к&nbsp;ясным шагам</figcaption>
+          </figure>
+        </div>
+
+        <ol class="principles-grid" data-repeat="app_principles">
+          <li class="card-c3">
+            <div class="card-c3-meta">
+              <span class="num">01</span>
+              <span>Без борьбы</span>
+            </div>
+            <h3 data-field="principle_title">Замечаем состояние без&nbsp;борьбы с&nbsp;собой</h3>
+            <p data-field="principle_desc">Тревога и&nbsp;сомнения не&nbsp;делают вас «сломанными» — с&nbsp;ними можно научиться обращаться спокойно и&nbsp;бережно.</p>
+          </li>
+          <li class="card-c3">
+            <div class="card-c3-meta">
+              <span class="num">02</span>
+              <span>Ценности</span>
+            </div>
+            <h3 data-field="principle_title">Опираемся на&nbsp;ваши реальные ценности</h3>
+            <p data-field="principle_desc">Решения ищем не&nbsp;из&nbsp;правила «как положено», а&nbsp;из&nbsp;того, какой жизнью вы&nbsp;хотите жить.</p>
+          </li>
+          <li class="card-c3">
+            <div class="card-c3-meta">
+              <span class="num">03</span>
+              <span>Практика</span>
+            </div>
+            <h3 data-field="principle_title">Пробуем конкретные маленькие шаги</h3>
+            <p data-field="principle_desc">Между встречами тестируем посильные действия в&nbsp;обычной жизни — без&nbsp;насилия над&nbsp;собой и&nbsp;давления.</p>
+          </li>
+          <li class="card-c3">
+            <div class="card-c3-meta">
+              <span class="num">04</span>
+              <span>Прозрачность</span>
+            </div>
+            <h3 data-field="principle_title">Держим понятные договорённости</h3>
+            <p data-field="principle_desc">Вместе обсуждаем цель и&nbsp;темп, регулярно сверяемся, помогает&nbsp;ли вам наша работа.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Тёмная перебивка: Первая встреча (Приём 10 + Margin Note) -->
+    <section class="band-dark" id="first-meeting">
+      <div class="container first-grid">
+        <div class="first-main">
+          <div class="brass-label num" data-field="first_label">Первая встреча · 20&nbsp;минут · 0&nbsp;₽</div>
+          <h2 data-field="first_title">Короткое знакомство до&nbsp;начала работы</h2>
+          <p class="first-desc" data-field="first_desc">
+            Проводим 20-минутный видеозвонок, чтобы познакомиться, уточнить запрос и&nbsp;понять, комфортно&nbsp;ли нам работать вместе. После разговора вы&nbsp;спокойно решаете, подходит&nbsp;ли вам такой формат.
+          </p>
+          <div class="first-actions">
+            <a class="btn btn-light" href="https://t.me/sokolova_psy_demo" target="_blank" rel="noopener" data-field="first_cta">Выбрать время для&nbsp;знакомства</a>
+            <span class="first-window num" data-field="first_window">Ближайшие окна через 2–4&nbsp;дня</span>
+          </div>
+        </div>
+
+        <aside class="margin-note" aria-label="Заметка на полях">
+          <span class="margin-note-label">Заметка на&nbsp;полях</span>
+          <p data-field="first_margin_note">
+            Можно прийти без&nbsp;чётко сформулированного запроса — достаточно описать, что сейчас даётся тяжелее всего. На&nbsp;знакомстве спокойно наметим, с&nbsp;чего начать.
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ABT-2: Биография, личная цитата, фото кабинета 4:5 и таблица образования -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-label">03 / О&nbsp;себе</div>
+          <div class="section-title-wrap">
+            <h2 data-field="about_title">Елена Соколова</h2>
+          </div>
+        </div>
+
+        <div class="about-top">
+          <div class="about-copy">
+            <p class="about-intro" data-field="about_intro">
+              Я&nbsp;Елена Соколова, психолог-консультант. Помогаю взрослым выходить из&nbsp;круга тревоги, перфекционизма и&nbsp;выгорания — опираясь на&nbsp;доказательный ACT-подход и&nbsp;живой человеческий контакт.
+            </p>
+
+            <blockquote class="about-quote" data-field="about_quote">
+              «В&nbsp;психологию я&nbsp;пришла после десяти лет в&nbsp;корпоративном управлении. Я&nbsp;хорошо знаю изнутри, как выглядит жизнь, в&nbsp;которой снаружи всё успешно, а&nbsp;внутри — хроническая усталость и&nbsp;страх не&nbsp;справиться.»
+            </blockquote>
+
+            <div class="about-facts num" data-field="about_facts">
+              <span>Частная практика с&nbsp;2019&nbsp;года</span>
+              <span>Более 1&nbsp;400&nbsp;часов консультаций</span>
+            </div>
+          </div>
+
+          <figure class="photo-frame photo-frame--office" data-alt-field="about_office_alt">
+            <!-- <img src="" alt="Кабинет психолога Елены Соколовой в центре Екатеринбурга" width="600" height="750"> -->
+            <div class="photo-frame-top">
+              <span>02</span>
+              <span>4:5</span>
+            </div>
+            <div class="photo-frame-axis" aria-hidden="true"></div>
+            <figcaption class="photo-frame-caption">Кабинет в&nbsp;центре Екатеринбурга · спокойное рабочее пространство</figcaption>
+          </figure>
+        </div>
+
+        <div class="edu-block">
+          <div class="edu-head">
+            <h3>Образование и&nbsp;повышение квалификации</h3>
+            <span class="edu-note">Дипломы показываю по&nbsp;запросу</span>
+          </div>
+
+          <ol class="edu-list" data-repeat="education_primary">
+            <li class="edu-row">
+              <span class="edu-year num" data-field="edu_year">2023</span>
+              <div>
+                <span class="edu-title" data-field="edu_title">Терапия принятия и&nbsp;ответственности (ACT), продвинутый курс</span>
+                <span class="edu-org" data-field="edu_org">Институт контекстуально-поведенческих наук</span>
+              </div>
+            </li>
+            <li class="edu-row">
+              <span class="edu-year num" data-field="edu_year">2021</span>
+              <div>
+                <span class="edu-title" data-field="edu_title">Базовый курс по&nbsp;ACT</span>
+                <span class="edu-org" data-field="edu_org">Центр доказательной психологии</span>
+              </div>
+            </li>
+            <li class="edu-row">
+              <span class="edu-year num" data-field="edu_year">2019</span>
+              <div>
+                <span class="edu-title" data-field="edu_title">Профессиональная переподготовка «Психологическое консультирование»</span>
+                <span class="edu-org" data-field="edu_org">Уральский институт психологии</span>
+              </div>
+            </li>
+          </ol>
+
+          <details class="edu-more">
+            <summary>Показать остальные программы (2018, 2011)</summary>
+            <ol class="edu-list" data-repeat="education_extra">
+              <li class="edu-row">
+                <span class="edu-year num" data-field="edu_year">2018</span>
+                <div>
+                  <span class="edu-title" data-field="edu_title">Курс «Работа с&nbsp;эмоциональным выгоранием и&nbsp;стрессом»</span>
+                  <span class="edu-org" data-field="edu_org">Школа практической психологии</span>
+                </div>
+              </li>
+              <li class="edu-row">
+                <span class="edu-year num" data-field="edu_year">2011</span>
+                <div>
+                  <span class="edu-title" data-field="edu_title">Высшее образование, психология (специалитет)</span>
+                  <span class="edu-org" data-field="edu_org">Уральский государственный университет</span>
+                </div>
+              </li>
+            </ol>
+          </details>
+
+          <div class="supervision-bar">
+            <div class="supervision-label">Супервизия и&nbsp;сообщество</div>
+            <p class="supervision-text" data-field="about_supervision">
+              Регулярная индивидуальная супервизия раз в&nbsp;две недели, личная терапия, член ассоциации контекстуально-поведенческой науки.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FP-5: Одна встреча — одна строка + контрастная карточка C4 -->
+    <section class="section section--surface" id="prices">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-label">04 / Формат и&nbsp;цены</div>
+          <div class="section-title-wrap">
+            <h2 data-field="fp_title">Формат и&nbsp;стоимость встреч</h2>
+          </div>
+        </div>
+
+        <div class="fp-layout">
+          <ul class="price-list" data-repeat="price_items">
+            <li class="price-card-c4">
+              <div>
+                <h3 class="price-name" data-field="price_name">Знакомство (видеозвонок)</h3>
+                <p class="price-note" data-field="price_note">Познакомиться, уточнить запрос и&nbsp;понять, комфортно&nbsp;ли нам работать вместе.</p>
+              </div>
+              <div class="price-right">
+                <span class="price-amount num" data-field="price_amount">0&nbsp;₽</span>
+                <span class="price-duration num" data-field="price_duration">20&nbsp;минут</span>
+              </div>
+            </li>
+            <li class="price-row">
+              <div>
+                <h3 class="price-name" data-field="price_name">Индивидуальная консультация онлайн</h3>
+                <p class="price-note" data-field="price_note">Видеосвязь в&nbsp;удобном мессенджере, по&nbsp;всему миру.</p>
+              </div>
+              <div class="price-right">
+                <span class="price-amount num" data-field="price_amount">4&nbsp;500&nbsp;₽</span>
+                <span class="price-duration num" data-field="price_duration">55&nbsp;минут</span>
+              </div>
+            </li>
+            <li class="price-row">
+              <div>
+                <h3 class="price-name" data-field="price_name">Индивидуальная консультация очно</h3>
+                <p class="price-note" data-field="price_note">Уютный кабинет в&nbsp;центре Екатеринбурга. Точный адрес сообщаю после записи.</p>
+              </div>
+              <div class="price-right">
+                <span class="price-amount num" data-field="price_amount">5&nbsp;000&nbsp;₽</span>
+                <span class="price-duration num" data-field="price_duration">55&nbsp;минут</span>
+              </div>
+            </li>
+            <li class="price-row">
+              <div>
+                <h3 class="price-name" data-field="price_name">Тариф «Четыре встречи»</h3>
+                <p class="price-note" data-field="price_note">Онлайн, вместо 18&nbsp;000&nbsp;₽ при&nbsp;оплате вперёд.</p>
+              </div>
+              <div class="price-right">
+                <span class="price-amount num" data-field="price_amount">16&nbsp;800&nbsp;₽</span>
+                <span class="price-duration num" data-field="price_duration">4&nbsp;×&nbsp;55&nbsp;минут</span>
+              </div>
+            </li>
+          </ul>
+
+          <aside class="fp-aside">
+            <ul class="fp-terms" data-repeat="fp_terms">
+              <li>
+                <span class="fp-term-k">Ритм и&nbsp;ближайшие окна</span>
+                <span class="fp-term-v num" data-field="fp_rhythm">Обычно 1&nbsp;раз в&nbsp;неделю, 55&nbsp;минут. Ближайшие окна через 2–4&nbsp;дня.</span>
+              </li>
+              <li>
+                <span class="fp-term-k">Перенос и&nbsp;отмена</span>
+                <span class="fp-term-v num" data-field="fp_cancel">Бесплатно не&nbsp;позднее чем за&nbsp;24&nbsp;часа до&nbsp;встречи.</span>
+              </li>
+              <li>
+                <span class="fp-term-k">Оплата и&nbsp;документы</span>
+                <span class="fp-term-v" data-field="fp_payment">Переводом до&nbsp;встречи, отправляю чек от&nbsp;самозанятой.</span>
+              </li>
+            </ul>
+            <a class="btn" href="https://t.me/sokolova_psy_demo" target="_blank" rel="noopener">Записаться на&nbsp;встречу</a>
+            <div class="fp-date num" data-field="fp_updated">Цены актуальны на&nbsp;декабрь&nbsp;2026</div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA-4: Каналы связи строками по действию + PLT -->
+    <section class="section" id="contacts">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-label">05 / Контакты</div>
+          <div class="section-title-wrap">
+            <h2 data-field="cta_title">Связаться и&nbsp;выбрать время</h2>
+            <p class="section-intro" data-field="cta_intro">
+              Напишите, какой формат вам ближе — онлайн или очно в&nbsp;Екатеринбурге — и&nbsp;удобные дни. Я&nbsp;предложу ближайшие окна.
+            </p>
+          </div>
+        </div>
+
+        <ul class="cta-channels" data-repeat="contact_channels">
+          <li>
+            <a class="cta-channel-link" href="https://t.me/sokolova_psy_demo" target="_blank" rel="noopener">
+              <span class="cta-channel-action" data-field="channel_label">Написать в&nbsp;Telegram</span>
+              <span class="cta-channel-detail" data-field="channel_value">@sokolova_psy_demo</span>
+              <span class="cta-channel-arrow" aria-hidden="true">→</span>
+            </a>
+          </li>
+          <li>
+            <a class="cta-channel-link" href="#contacts">
+              <span class="cta-channel-action" data-field="channel_label">Написать в&nbsp;Max</span>
+              <span class="cta-channel-detail" data-field="channel_value">Мессенджер Max</span>
+              <span class="cta-channel-arrow" aria-hidden="true">→</span>
+            </a>
+          </li>
+          <li>
+            <a class="cta-channel-link" href="mailto:elena.sokolova@example.ru">
+              <span class="cta-channel-action" data-field="channel_label">Отправить письмо</span>
+              <span class="cta-channel-detail" data-field="channel_value">elena.sokolova@example.ru</span>
+              <span class="cta-channel-arrow" aria-hidden="true">→</span>
+            </a>
+          </li>
+        </ul>
+
+        <div class="cta-meta-grid">
+          <p class="cta-hours num" data-field="cta_hours">
+            Часы связи: Пн–Пт, 10:00–19:00 (Екатеринбург, +2&nbsp;к&nbsp;Мск). Отвечаю в&nbsp;течение рабочего дня.
+          </p>
+          <div class="plt-row" data-repeat="platforms">
+            <span class="plt-label">Профили на&nbsp;площадках:</span>
+            <a class="link-under" href="#contacts" data-field="plt_name">b17.ru</a>
+            <a class="link-under" href="#contacts" data-field="plt_name">Профи.ру</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <p class="footer-legal" data-field="footer_legal">
+          Самозанятая Елена Соколова · ИНН: [НУЖНО: ИНН самозанятой] · elena.sokolova@example.ru
+        </p>
+        <p data-field="footer_disclaimer">
+          Консультации не&nbsp;являются медицинской услугой и&nbsp;не&nbsp;заменяют экстренную помощь. В&nbsp;остром кризисе звоните 112.
+        </p>
+      </div>
+      <div class="footer-col footer-col--right">
+        <a class="footer-link" href="#contacts" data-field="footer_privacy">[НУЖНО: ссылка на&nbsp;Политику обработки ПДн]</a>
+        <a class="footer-link" href="https://psy.greendiz.ru" target="_blank" rel="noopener">Сайт сделан Greendiz</a>
+      </div>
+    </div>
+  </footer>
+
+  <aside class="cookie" id="cookie-banner" role="region" aria-label="Уведомление о cookie">
+    <p class="cookie-text">
+      На&nbsp;сайте используются файлы cookie и&nbsp;аналитика для&nbsp;корректной работы страниц. Подробнее — <a href="#contacts">[НУЖНО: ссылка на&nbsp;Политику обработки ПДн]</a>.
+    </p>
+    <button class="cookie-btn" type="button" id="cookie-accept">Понятно</button>
+  </aside>
+
+  <script>
+    (function () {
+      var banner = document.getElementById('cookie-banner');
+      var accept = document.getElementById('cookie-accept');
+      var key = 'sokolova_cookie_ok';
+      var closed = false;
+      try { closed = localStorage.getItem(key) === '1'; } catch (e) {}
+      if (!closed) {
+        try { closed = sessionStorage.getItem(key) === '1'; } catch (e) {}
+      }
+      if (closed && banner) banner.hidden = true;
+      if (accept && banner) {
+        accept.addEventListener('click', function () {
+          banner.hidden = true;
+          try { localStorage.setItem(key, '1'); } catch (e) {}
+          try { sessionStorage.setItem(key, '1'); } catch (e) {}
+        });
+      }
+      var menu = document.getElementById('mobile-menu');
+      if (menu) {
+        menu.querySelectorAll('a').forEach(function (link) {
+          link.addEventListener('click', function () { menu.open = false; });
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
